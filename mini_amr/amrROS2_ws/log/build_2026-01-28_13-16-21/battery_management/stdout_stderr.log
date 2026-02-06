@@ -1,0 +1,24 @@
+running develop
+running egg_info
+creating battery_management.egg-info
+writing battery_management.egg-info/PKG-INFO
+writing dependency_links to battery_management.egg-info/dependency_links.txt
+writing entry points to battery_management.egg-info/entry_points.txt
+writing requirements to battery_management.egg-info/requires.txt
+writing top-level names to battery_management.egg-info/top_level.txt
+writing manifest file 'battery_management.egg-info/SOURCES.txt'
+reading manifest file 'battery_management.egg-info/SOURCES.txt'
+writing manifest file 'battery_management.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management/lib/python3.12/site-packages/battery-management.egg-link (link to .)
+Installing battery_manager_node script to /home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management/lib/battery_management
+
+Installed /home/smr/workspaces/mini_amr/amrROS2_ws/build/battery_management
+running symlink_data
+creating /home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management/share/ament_index
+creating /home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management/share/ament_index/resource_index
+creating /home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management/share/ament_index/resource_index/packages
+symbolically linking /home/smr/workspaces/mini_amr/amrROS2_ws/build/battery_management/resource/battery_management -> /home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management/share/ament_index/resource_index/packages
+symbolically linking /home/smr/workspaces/mini_amr/amrROS2_ws/build/battery_management/package.xml -> /home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management/share/battery_management
+creating /home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management/share/battery_management/config
+symbolically linking /home/smr/workspaces/mini_amr/amrROS2_ws/build/battery_management/config/battery_manager.yaml -> /home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management/share/battery_management/config

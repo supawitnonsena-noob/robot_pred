@@ -1,0 +1,1 @@
+/home/smr/workspaces/mini_amr/amrROS2_ws/build/hgcr_interfaces/rosidl_typesupport_introspection_c/hgcr_interfaces/action/detail/rotate_to_pose__rosidl_typesupport_introspection_c.h

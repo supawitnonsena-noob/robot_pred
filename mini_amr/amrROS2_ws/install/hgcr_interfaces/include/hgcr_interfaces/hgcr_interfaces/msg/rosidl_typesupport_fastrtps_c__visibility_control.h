@@ -1,0 +1,1 @@
+/home/smr/workspaces/mini_amr/amrROS2_ws/build/hgcr_interfaces/rosidl_typesupport_fastrtps_c/hgcr_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h

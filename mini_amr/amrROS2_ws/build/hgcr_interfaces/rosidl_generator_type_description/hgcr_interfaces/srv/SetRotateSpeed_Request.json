@@ -1,0 +1,26 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "hgcr_interfaces/srv/SetRotateSpeed_Request",
+      "fields": [
+        {
+          "name": "speed",
+          "type": {
+            "type_id": 6,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "hgcr_interfaces/srv/SetRotateSpeed_Request",
+      "hash_string": "RIHS01_d09ede1c9aff5990d5694f38b13a20af178da5e6f77560ecf7a486883a82bdd0"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from hgcr_interfaces/action/GotoPreset.action
+// generated code does not contain a copyright notice
+
+
+module hgcr_interfaces {
+  module action {
+    struct GotoPreset_Goal {
+      int32 preset_id;
+    };
+    struct GotoPreset_Result {
+      string result;
+    };
+    struct GotoPreset_Feedback {
+      string status;
+    };
+  };
+};

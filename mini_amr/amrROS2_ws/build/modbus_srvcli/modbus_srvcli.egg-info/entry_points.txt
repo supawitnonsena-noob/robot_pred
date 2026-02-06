@@ -1,0 +1,2 @@
+[console_scripts]
+client = modbus_srvcli.modbus_client:main

@@ -1,0 +1,1 @@
+/home/smr/workspaces/mini_amr/amrROS2_ws/src/lidarslam_ros2/scanmatcher/launch/mapping_car.launch.py

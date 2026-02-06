@@ -1,0 +1,14 @@
+package.xml
+setup.cfg
+setup.py
+battery_management/__init__.py
+battery_management/battery_manager_node.py
+battery_management.egg-info/PKG-INFO
+battery_management.egg-info/SOURCES.txt
+battery_management.egg-info/dependency_links.txt
+battery_management.egg-info/entry_points.txt
+battery_management.egg-info/requires.txt
+battery_management.egg-info/top_level.txt
+battery_management.egg-info/zip-safe
+config/battery_manager.yaml
+resource/battery_management

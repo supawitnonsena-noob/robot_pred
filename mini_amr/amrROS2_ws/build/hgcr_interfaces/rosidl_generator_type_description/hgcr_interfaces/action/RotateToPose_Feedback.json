@@ -1,0 +1,26 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "hgcr_interfaces/action/RotateToPose_Feedback",
+      "fields": [
+        {
+          "name": "status",
+          "type": {
+            "type_id": 17,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "hgcr_interfaces/action/RotateToPose_Feedback",
+      "hash_string": "RIHS01_8bc1bbd1bf5da50317738a5f9a2c9e1e7b6eb5c19fe089dffa7619e05ce7791b"
+    }
+  ]
+}

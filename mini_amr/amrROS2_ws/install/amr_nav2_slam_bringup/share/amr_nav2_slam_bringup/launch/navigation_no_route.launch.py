@@ -1,0 +1,1 @@
+/home/smr/workspaces/mini_amr/amrROS2_ws/src/amr_nav2_slam_bringup/launch/navigation_no_route.launch.py

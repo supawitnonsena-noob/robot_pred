@@ -1,0 +1,41 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/hgcr_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/hgcr_interfaces/action/detail/goto_preset__type_support.c.o"
+  "CMakeFiles/hgcr_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/hgcr_interfaces/action/detail/goto_preset__type_support.c.o.d"
+  "CMakeFiles/hgcr_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/hgcr_interfaces/action/detail/ptz_relative_move__type_support.c.o"
+  "CMakeFiles/hgcr_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/hgcr_interfaces/action/detail/ptz_relative_move__type_support.c.o.d"
+  "CMakeFiles/hgcr_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/hgcr_interfaces/action/detail/rotate_to_pose__type_support.c.o"
+  "CMakeFiles/hgcr_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/hgcr_interfaces/action/detail/rotate_to_pose__type_support.c.o.d"
+  "CMakeFiles/hgcr_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/hgcr_interfaces/msg/detail/modbus_holding_regs__type_support.c.o"
+  "CMakeFiles/hgcr_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/hgcr_interfaces/msg/detail/modbus_holding_regs__type_support.c.o.d"
+  "CMakeFiles/hgcr_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/hgcr_interfaces/srv/detail/rotate__type_support.c.o"
+  "CMakeFiles/hgcr_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/hgcr_interfaces/srv/detail/rotate__type_support.c.o.d"
+  "CMakeFiles/hgcr_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/hgcr_interfaces/srv/detail/set_holding_regs__type_support.c.o"
+  "CMakeFiles/hgcr_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/hgcr_interfaces/srv/detail/set_holding_regs__type_support.c.o.d"
+  "CMakeFiles/hgcr_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/hgcr_interfaces/srv/detail/set_preset__type_support.c.o"
+  "CMakeFiles/hgcr_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/hgcr_interfaces/srv/detail/set_preset__type_support.c.o.d"
+  "CMakeFiles/hgcr_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/hgcr_interfaces/srv/detail/set_rotate_speed__type_support.c.o"
+  "CMakeFiles/hgcr_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/hgcr_interfaces/srv/detail/set_rotate_speed__type_support.c.o.d"
+  "libhgcr_interfaces__rosidl_typesupport_introspection_c.pdb"
+  "libhgcr_interfaces__rosidl_typesupport_introspection_c.so"
+  "rosidl_typesupport_introspection_c/hgcr_interfaces/action/detail/goto_preset__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/hgcr_interfaces/action/detail/goto_preset__type_support.c"
+  "rosidl_typesupport_introspection_c/hgcr_interfaces/action/detail/ptz_relative_move__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/hgcr_interfaces/action/detail/ptz_relative_move__type_support.c"
+  "rosidl_typesupport_introspection_c/hgcr_interfaces/action/detail/rotate_to_pose__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/hgcr_interfaces/action/detail/rotate_to_pose__type_support.c"
+  "rosidl_typesupport_introspection_c/hgcr_interfaces/msg/detail/modbus_holding_regs__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/hgcr_interfaces/msg/detail/modbus_holding_regs__type_support.c"
+  "rosidl_typesupport_introspection_c/hgcr_interfaces/srv/detail/rotate__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/hgcr_interfaces/srv/detail/rotate__type_support.c"
+  "rosidl_typesupport_introspection_c/hgcr_interfaces/srv/detail/set_holding_regs__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/hgcr_interfaces/srv/detail/set_holding_regs__type_support.c"
+  "rosidl_typesupport_introspection_c/hgcr_interfaces/srv/detail/set_preset__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/hgcr_interfaces/srv/detail/set_preset__type_support.c"
+  "rosidl_typesupport_introspection_c/hgcr_interfaces/srv/detail/set_rotate_speed__rosidl_typesupport_introspection_c.h"
+  "rosidl_typesupport_introspection_c/hgcr_interfaces/srv/detail/set_rotate_speed__type_support.c"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang C)
+  include(CMakeFiles/hgcr_interfaces__rosidl_typesupport_introspection_c.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

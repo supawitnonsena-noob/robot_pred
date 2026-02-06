@@ -1,0 +1,36 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "hgcr_interfaces/srv/SetHoldingRegs_Request",
+      "fields": [
+        {
+          "name": "address",
+          "type": {
+            "type_id": 6,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        },
+        {
+          "name": "value",
+          "type": {
+            "type_id": 6,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "hgcr_interfaces/srv/SetHoldingRegs_Request",
+      "hash_string": "RIHS01_1e5d00e73eb11faec4277ad6970a4cf0b4e6de44b451bb67e6bf830048af537a"
+    }
+  ]
+}

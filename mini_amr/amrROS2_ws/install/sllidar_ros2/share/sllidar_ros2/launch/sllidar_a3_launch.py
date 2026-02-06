@@ -1,0 +1,1 @@
+/home/smr/workspaces/mini_amr/amrROS2_ws/src/sllidar_ros2/launch/sllidar_a3_launch.py

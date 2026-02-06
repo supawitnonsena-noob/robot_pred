@@ -1,0 +1,1 @@
+/home/smr/workspaces/mini_amr/amrROS2_ws/build/hgcr_interfaces/rosidl_generator_cpp/hgcr_interfaces/srv/detail/rotate__struct.hpp

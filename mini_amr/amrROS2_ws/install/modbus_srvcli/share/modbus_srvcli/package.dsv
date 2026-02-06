@@ -1,0 +1,9 @@
+source;share/modbus_srvcli/hook/pythonpath.ps1
+source;share/modbus_srvcli/hook/pythonpath.dsv
+source;share/modbus_srvcli/hook/pythonpath.sh
+source;share/modbus_srvcli/hook/ament_prefix_path.ps1
+source;share/modbus_srvcli/hook/ament_prefix_path.dsv
+source;share/modbus_srvcli/hook/ament_prefix_path.sh
+source;../../build/modbus_srvcli/share/modbus_srvcli/hook/pythonpath_develop.ps1
+source;../../build/modbus_srvcli/share/modbus_srvcli/hook/pythonpath_develop.dsv
+source;../../build/modbus_srvcli/share/modbus_srvcli/hook/pythonpath_develop.sh

@@ -1,0 +1,15 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from hgcr_interfaces/srv/SetRotateSpeed.srv
+// generated code does not contain a copyright notice
+
+
+module hgcr_interfaces {
+  module srv {
+    struct SetRotateSpeed_Request {
+      int32 speed;
+    };
+    struct SetRotateSpeed_Response {
+      string result;
+    };
+  };
+};

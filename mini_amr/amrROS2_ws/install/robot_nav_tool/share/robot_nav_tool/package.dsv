@@ -1,0 +1,9 @@
+source;share/robot_nav_tool/hook/pythonpath.ps1
+source;share/robot_nav_tool/hook/pythonpath.dsv
+source;share/robot_nav_tool/hook/pythonpath.sh
+source;share/robot_nav_tool/hook/ament_prefix_path.ps1
+source;share/robot_nav_tool/hook/ament_prefix_path.dsv
+source;share/robot_nav_tool/hook/ament_prefix_path.sh
+source;../../build/robot_nav_tool/share/robot_nav_tool/hook/pythonpath_develop.ps1
+source;../../build/robot_nav_tool/share/robot_nav_tool/hook/pythonpath_develop.dsv
+source;../../build/robot_nav_tool/share/robot_nav_tool/hook/pythonpath_develop.sh

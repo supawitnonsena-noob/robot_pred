@@ -1,0 +1,1 @@
+/home/smr/workspaces/mini_amr/amrROS2_ws/build/hgcr_interfaces/rosidl_typesupport_fastrtps_c/hgcr_interfaces/action/detail/goto_preset__rosidl_typesupport_fastrtps_c.h

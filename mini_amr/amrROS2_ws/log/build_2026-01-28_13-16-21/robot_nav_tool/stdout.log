@@ -1,0 +1,24 @@
+running develop
+running egg_info
+creating robot_nav_tool.egg-info
+writing robot_nav_tool.egg-info/PKG-INFO
+writing dependency_links to robot_nav_tool.egg-info/dependency_links.txt
+writing entry points to robot_nav_tool.egg-info/entry_points.txt
+writing requirements to robot_nav_tool.egg-info/requires.txt
+writing top-level names to robot_nav_tool.egg-info/top_level.txt
+writing manifest file 'robot_nav_tool.egg-info/SOURCES.txt'
+reading manifest file 'robot_nav_tool.egg-info/SOURCES.txt'
+writing manifest file 'robot_nav_tool.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool/lib/python3.12/site-packages/robot-nav-tool.egg-link (link to .)
+Installing nav_gui_bridge script to /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool/lib/robot_nav_tool
+
+Installed /home/smr/workspaces/mini_amr/amrROS2_ws/build/robot_nav_tool
+running symlink_data
+creating /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool/share/ament_index
+creating /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool/share/ament_index/resource_index
+creating /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool/share/ament_index/resource_index/packages
+symbolically linking /home/smr/workspaces/mini_amr/amrROS2_ws/build/robot_nav_tool/resource/robot_nav_tool -> /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool/share/ament_index/resource_index/packages
+symbolically linking /home/smr/workspaces/mini_amr/amrROS2_ws/build/robot_nav_tool/package.xml -> /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool/share/robot_nav_tool
+creating /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool/share/robot_nav_tool/launch
+symbolically linking /home/smr/workspaces/mini_amr/amrROS2_ws/build/robot_nav_tool/launch/nav_gui_bridge.launch.py -> /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool/share/robot_nav_tool/launch

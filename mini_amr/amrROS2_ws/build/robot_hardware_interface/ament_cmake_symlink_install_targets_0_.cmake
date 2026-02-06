@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/smr/workspaces/mini_amr/amrROS2_ws/build/robot_hardware_interface/robot_hardware" "TARGETS" "robot_hardware" "DESTINATION" "lib/robot_hardware_interface")

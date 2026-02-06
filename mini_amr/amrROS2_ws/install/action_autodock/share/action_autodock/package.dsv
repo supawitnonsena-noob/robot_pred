@@ -1,0 +1,9 @@
+source;share/action_autodock/hook/pythonpath.ps1
+source;share/action_autodock/hook/pythonpath.dsv
+source;share/action_autodock/hook/pythonpath.sh
+source;share/action_autodock/hook/ament_prefix_path.ps1
+source;share/action_autodock/hook/ament_prefix_path.dsv
+source;share/action_autodock/hook/ament_prefix_path.sh
+source;../../build/action_autodock/share/action_autodock/hook/pythonpath_develop.ps1
+source;../../build/action_autodock/share/action_autodock/hook/pythonpath_develop.dsv
+source;../../build/action_autodock/share/action_autodock/hook/pythonpath_develop.sh

@@ -1,0 +1,1 @@
+/home/smr/workspaces/mini_amr/amrROS2_ws/build/hgcr_interfaces/rosidl_typesupport_introspection_cpp/hgcr_interfaces/msg/detail/modbus_holding_regs__rosidl_typesupport_introspection_cpp.hpp

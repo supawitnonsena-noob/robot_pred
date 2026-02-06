@@ -1,0 +1,242 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-f2cf51f7e2a3572b05ce.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "hgcr_interfaces__py",
+					"jsonFile" : "directory-hgcr_interfaces__py-dbcfbb35b9c2f2de1b1b.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/smr/workspaces/mini_amr/amrROS2_ws/build/hgcr_interfaces/hgcr_interfaces__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "hgcr_interfaces",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_hgcr_interfaces_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_hgcr_interfaces_egg-d5885530940bdaedcf3f.json",
+					"name" : "ament_cmake_python_build_hgcr_interfaces_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_symlink_hgcr_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_symlink_hgcr_interfaces-15fe06c7173ddf378c65.json",
+					"name" : "ament_cmake_python_symlink_hgcr_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "hgcr_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-hgcr_interfaces-23b8e078b8586b1fd879.json",
+					"name" : "hgcr_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "hgcr_interfaces__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-hgcr_interfaces__cpp-7b313af722922eebe16f.json",
+					"name" : "hgcr_interfaces__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "hgcr_interfaces__py::@9e89e228bd761caf8935",
+					"jsonFile" : "target-hgcr_interfaces__py-eb1a477b712c03918f9e.json",
+					"name" : "hgcr_interfaces__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "hgcr_interfaces__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-hgcr_interfaces__rosidl_generator_c-9f84a6f859c32657382c.json",
+					"name" : "hgcr_interfaces__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "hgcr_interfaces__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-hgcr_interfaces__rosidl_generator_py-f196722988e0585c98b2.json",
+					"name" : "hgcr_interfaces__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "hgcr_interfaces__rosidl_generator_type_description::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-hgcr_interfaces__rosidl_generator_type_description-7650780de5c82197947f.json",
+					"name" : "hgcr_interfaces__rosidl_generator_type_description",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "hgcr_interfaces__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-hgcr_interfaces__rosidl_typesupport_c-f5c635b7aa92cf0e40cd.json",
+					"name" : "hgcr_interfaces__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "hgcr_interfaces__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-hgcr_interfaces__rosidl_typesupport_cpp-229f59dcf66314473165.json",
+					"name" : "hgcr_interfaces__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "hgcr_interfaces__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-hgcr_interfaces__rosidl_typesupport_fastrtps_c-f4b16d619e6badbcd3bd.json",
+					"name" : "hgcr_interfaces__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "hgcr_interfaces__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-hgcr_interfaces__rosidl_typesupport_fastrtps_cpp-5a48226bce041bf234bb.json",
+					"name" : "hgcr_interfaces__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "hgcr_interfaces__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-hgcr_interfaces__rosidl_typesupport_introspection_c-cd9171fe17781b658708.json",
+					"name" : "hgcr_interfaces__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "hgcr_interfaces__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-hgcr_interfaces__rosidl_typesupport_introspection_cpp-6d83ee079a45a8fa554d.json",
+					"name" : "hgcr_interfaces__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "hgcr_interfaces_s__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-hgcr_interfaces_s__rosidl_typesupport_c-e536e72cd680bf38317d.json",
+					"name" : "hgcr_interfaces_s__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "hgcr_interfaces_s__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-hgcr_interfaces_s__rosidl_typesupport_fastrtps_c-f9764ff870c8bc8935c2.json",
+					"name" : "hgcr_interfaces_s__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "hgcr_interfaces_s__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-hgcr_interfaces_s__rosidl_typesupport_introspection_c-075411728eb7533f563c.json",
+					"name" : "hgcr_interfaces_s__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "hgcr_interfaces_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-hgcr_interfaces_uninstall-428dc098cc4b4d2cfa10.json",
+					"name" : "hgcr_interfaces_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-29003055ca739e1a22bc.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/smr/workspaces/mini_amr/amrROS2_ws/build/hgcr_interfaces",
+		"source" : "/home/smr/workspaces/mini_amr/amrROS2_ws/src/hgcr_interfaces"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

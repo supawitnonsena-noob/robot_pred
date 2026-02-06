@@ -1,0 +1,13 @@
+{
+  "package_name": "hgcr_interfaces",
+  "non_idl_tuples": [
+    "/home/smr/workspaces/mini_amr/amrROS2_ws/src/hgcr_interfaces:msg/ModbusHoldingRegs.msg",
+    "/home/smr/workspaces/mini_amr/amrROS2_ws/src/hgcr_interfaces:action/GotoPreset.action",
+    "/home/smr/workspaces/mini_amr/amrROS2_ws/src/hgcr_interfaces:action/PTZRelativeMove.action",
+    "/home/smr/workspaces/mini_amr/amrROS2_ws/src/hgcr_interfaces:action/RotateToPose.action",
+    "/home/smr/workspaces/mini_amr/amrROS2_ws/src/hgcr_interfaces:srv/SetPreset.srv",
+    "/home/smr/workspaces/mini_amr/amrROS2_ws/src/hgcr_interfaces:srv/Rotate.srv",
+    "/home/smr/workspaces/mini_amr/amrROS2_ws/src/hgcr_interfaces:srv/SetRotateSpeed.srv",
+    "/home/smr/workspaces/mini_amr/amrROS2_ws/src/hgcr_interfaces:srv/SetHoldingRegs.srv"
+  ]
+}

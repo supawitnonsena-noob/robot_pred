@@ -1,0 +1,1 @@
+/home/smr/workspaces/mini_amr/amrROS2_ws/src/navigation/launch/collision_monitor_node.launch.py

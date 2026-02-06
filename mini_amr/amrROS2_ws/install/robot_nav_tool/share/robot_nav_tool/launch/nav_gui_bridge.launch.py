@@ -1,0 +1,1 @@
+/home/smr/workspaces/mini_amr/amrROS2_ws/build/robot_nav_tool/launch/nav_gui_bridge.launch.py

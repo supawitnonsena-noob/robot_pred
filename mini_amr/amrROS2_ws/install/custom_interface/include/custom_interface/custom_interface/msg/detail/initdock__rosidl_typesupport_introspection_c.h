@@ -1,0 +1,1 @@
+/home/smr/workspaces/mini_amr/amrROS2_ws/build/custom_interface/rosidl_typesupport_introspection_c/custom_interface/msg/detail/initdock__rosidl_typesupport_introspection_c.h

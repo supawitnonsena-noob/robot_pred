@@ -1,0 +1,242 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-ba2be971c8fcf74c57b7.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "lidarslam_msgs__py",
+					"jsonFile" : "directory-lidarslam_msgs__py-3a3363c0d2b6f303583b.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam_msgs/lidarslam_msgs__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "lidarslam_msgs",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_lidarslam_msgs_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_lidarslam_msgs_egg-b02a007afa4e6127ce28.json",
+					"name" : "ament_cmake_python_build_lidarslam_msgs_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_symlink_lidarslam_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_symlink_lidarslam_msgs-7fc89ea9ed30318dbd91.json",
+					"name" : "ament_cmake_python_symlink_lidarslam_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lidarslam_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lidarslam_msgs-23ef058033c925556122.json",
+					"name" : "lidarslam_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lidarslam_msgs__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lidarslam_msgs__cpp-d86d9377f7506f9757b0.json",
+					"name" : "lidarslam_msgs__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "lidarslam_msgs__py::@3a17392034b5a9cad720",
+					"jsonFile" : "target-lidarslam_msgs__py-26c5ee4637d554c6a18d.json",
+					"name" : "lidarslam_msgs__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lidarslam_msgs__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lidarslam_msgs__rosidl_generator_c-2bc03823b1f6ccb7e005.json",
+					"name" : "lidarslam_msgs__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lidarslam_msgs__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lidarslam_msgs__rosidl_generator_py-70a5c82e95d11b49e5c0.json",
+					"name" : "lidarslam_msgs__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lidarslam_msgs__rosidl_generator_type_description::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lidarslam_msgs__rosidl_generator_type_description-ebfc11776e9865e5e0f6.json",
+					"name" : "lidarslam_msgs__rosidl_generator_type_description",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lidarslam_msgs__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lidarslam_msgs__rosidl_typesupport_c-89d98fc321254551a4ec.json",
+					"name" : "lidarslam_msgs__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lidarslam_msgs__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lidarslam_msgs__rosidl_typesupport_cpp-bbd74c53d2bbc38bdd7d.json",
+					"name" : "lidarslam_msgs__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lidarslam_msgs__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lidarslam_msgs__rosidl_typesupport_fastrtps_c-29af8c590b264a688a5d.json",
+					"name" : "lidarslam_msgs__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lidarslam_msgs__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lidarslam_msgs__rosidl_typesupport_fastrtps_cpp-b1fd11be2f1e47497b1b.json",
+					"name" : "lidarslam_msgs__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lidarslam_msgs__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lidarslam_msgs__rosidl_typesupport_introspection_c-e118869562a4626e708f.json",
+					"name" : "lidarslam_msgs__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lidarslam_msgs__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lidarslam_msgs__rosidl_typesupport_introspection_cpp-95a24c3f3b3c9bfc7ded.json",
+					"name" : "lidarslam_msgs__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lidarslam_msgs_s__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lidarslam_msgs_s__rosidl_typesupport_c-793fec14a15eaa6ad96c.json",
+					"name" : "lidarslam_msgs_s__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lidarslam_msgs_s__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lidarslam_msgs_s__rosidl_typesupport_fastrtps_c-b555f7329d08a198f500.json",
+					"name" : "lidarslam_msgs_s__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lidarslam_msgs_s__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lidarslam_msgs_s__rosidl_typesupport_introspection_c-f3c5e5df63ca404b8716.json",
+					"name" : "lidarslam_msgs_s__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "lidarslam_msgs_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-lidarslam_msgs_uninstall-f8bed50dc94fc3f9b5ba.json",
+					"name" : "lidarslam_msgs_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-f746b213c62be16ed85f.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam_msgs",
+		"source" : "/home/smr/workspaces/mini_amr/amrROS2_ws/src/lidarslam_ros2/lidarslam_msgs"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

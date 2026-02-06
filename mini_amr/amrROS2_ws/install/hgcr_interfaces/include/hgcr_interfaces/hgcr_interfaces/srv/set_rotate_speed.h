@@ -1,0 +1,1 @@
+/home/smr/workspaces/mini_amr/amrROS2_ws/build/hgcr_interfaces/rosidl_generator_c/hgcr_interfaces/srv/set_rotate_speed.h

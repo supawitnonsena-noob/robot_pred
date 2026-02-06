@@ -1,0 +1,70 @@
+[0.068s] Invoking command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/libros2qt': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool:/home/smr/workspaces/mini_amr/amrROS2_ws/install/python_pkg:/home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch:/home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_srvcli:/home/smr/workspaces/mini_amr/amrROS2_ws/install/delivery_robot_main_controller:/home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management:/home/smr/workspaces/mini_amr/amrROS2_ws/install/action_autodock:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake /home/smr/workspaces/mini_amr/amrROS2_ws/src/libros2qt -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt
+[1.592s] -- The C compiler identification is GNU 13.3.0
+[1.592s] -- The CXX compiler identification is GNU 13.3.0
+[1.592s] -- Detecting C compiler ABI info
+[1.592s] -- Detecting C compiler ABI info - done
+[1.592s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.592s] -- Detecting C compile features
+[1.592s] -- Detecting C compile features - done
+[1.593s] -- Detecting CXX compiler ABI info
+[1.840s] -- Detecting CXX compiler ABI info - done
+[1.904s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.912s] -- Detecting CXX compile features
+[1.915s] -- Detecting CXX compile features - done
+[1.945s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[2.267s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[2.429s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.550s] -- Found rclcpp: 28.1.13 (/opt/ros/jazzy/share/rclcpp/cmake)
+[2.656s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[2.689s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[2.735s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.778s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.997s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[3.007s] -- Found rmw_cyclonedds_cpp: 2.2.3 (/opt/ros/jazzy/share/rmw_cyclonedds_cpp/cmake)
+[3.081s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[3.307s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[3.682s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[3.683s] -- Found Threads: TRUE  
+[3.716s] -- Performing Test HAVE_STDATOMIC
+[4.022s] -- Performing Test HAVE_STDATOMIC - Success
+[4.023s] -- Found WrapAtomic: TRUE  
+[4.337s] -- Configuring done (4.2s)
+[4.420s] -- Generating done (0.0s)
+[4.449s] -- Build files have been written to: /home/smr/workspaces/mini_amr/amrROS2_ws/build/libros2qt
+[4.490s] Invoked command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/libros2qt' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool:/home/smr/workspaces/mini_amr/amrROS2_ws/install/python_pkg:/home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch:/home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_srvcli:/home/smr/workspaces/mini_amr/amrROS2_ws/install/delivery_robot_main_controller:/home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management:/home/smr/workspaces/mini_amr/amrROS2_ws/install/action_autodock:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake /home/smr/workspaces/mini_amr/amrROS2_ws/src/libros2qt -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt
+[4.492s] Invoking command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/libros2qt': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool:/home/smr/workspaces/mini_amr/amrROS2_ws/install/python_pkg:/home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch:/home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_srvcli:/home/smr/workspaces/mini_amr/amrROS2_ws/install/delivery_robot_main_controller:/home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management:/home/smr/workspaces/mini_amr/amrROS2_ws/install/action_autodock:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake --build /home/smr/workspaces/mini_amr/amrROS2_ws/build/libros2qt -- -j8 -l8
+[4.839s] [  0%] Built target libros2qt_autogen_timestamp_deps
+[4.945s] [ 20%] [34m[1mAutomatic MOC for target libros2qt[0m
+[5.641s] [ 20%] Built target libros2qt_autogen
+[5.741s] [ 40%] [32mBuilding CXX object CMakeFiles/libros2qt.dir/src/qt_executor.cpp.o[0m
+[5.760s] [ 60%] [32mBuilding CXX object CMakeFiles/libros2qt.dir/libros2qt_autogen/mocs_compilation.cpp.o[0m
+[30.223s] [ 80%] [32m[1mLinking CXX shared library liblibros2qt.so[0m
+[32.445s] [100%] Built target libros2qt
+[32.516s] Invoked command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/libros2qt' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool:/home/smr/workspaces/mini_amr/amrROS2_ws/install/python_pkg:/home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch:/home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_srvcli:/home/smr/workspaces/mini_amr/amrROS2_ws/install/delivery_robot_main_controller:/home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management:/home/smr/workspaces/mini_amr/amrROS2_ws/install/action_autodock:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake --build /home/smr/workspaces/mini_amr/amrROS2_ws/build/libros2qt -- -j8 -l8
+[32.516s] Invoking command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/libros2qt': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool:/home/smr/workspaces/mini_amr/amrROS2_ws/install/python_pkg:/home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch:/home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_srvcli:/home/smr/workspaces/mini_amr/amrROS2_ws/install/delivery_robot_main_controller:/home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management:/home/smr/workspaces/mini_amr/amrROS2_ws/install/action_autodock:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake --install /home/smr/workspaces/mini_amr/amrROS2_ws/build/libros2qt
+[34.084s] -- Install configuration: ""
+[34.084s] -- Execute custom install script
+[34.085s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/share/libros2qt/environment/library_path.sh
+[34.085s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/share/libros2qt/environment/library_path.dsv
+[34.085s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/include/libros2qt/qt_executor.h
+[34.085s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/share/ament_index/resource_index/package_run_dependencies/libros2qt
+[34.085s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/share/ament_index/resource_index/parent_prefix_path/libros2qt
+[34.085s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/share/libros2qt/environment/ament_prefix_path.sh
+[34.085s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/share/libros2qt/environment/ament_prefix_path.dsv
+[34.085s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/share/libros2qt/environment/path.sh
+[34.085s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/share/libros2qt/environment/path.dsv
+[34.085s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/share/libros2qt/local_setup.bash
+[34.086s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/share/libros2qt/local_setup.sh
+[34.086s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/share/libros2qt/local_setup.zsh
+[34.086s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/share/libros2qt/local_setup.dsv
+[34.086s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/share/libros2qt/package.dsv
+[34.086s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/share/ament_index/resource_index/packages/libros2qt
+[34.086s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/share/libros2qt/cmake/ament_cmake_export_targets-extras.cmake
+[34.086s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/share/libros2qt/cmake/libros2qtConfig.cmake
+[34.086s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/share/libros2qt/cmake/libros2qtConfig-version.cmake
+[34.086s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/share/libros2qt/package.xml
+[34.086s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/lib/liblibros2qt.so
+[34.086s] -- Set non-toolchain portion of runtime path of "/home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/lib/liblibros2qt.so" to ""
+[34.087s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/share/libros2qt/cmake/export_libros2qtExport.cmake
+[34.087s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/share/libros2qt/cmake/export_libros2qtExport-noconfig.cmake
+[34.157s] Invoked command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/libros2qt' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool:/home/smr/workspaces/mini_amr/amrROS2_ws/install/python_pkg:/home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch:/home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_srvcli:/home/smr/workspaces/mini_amr/amrROS2_ws/install/delivery_robot_main_controller:/home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management:/home/smr/workspaces/mini_amr/amrROS2_ws/install/action_autodock:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake --install /home/smr/workspaces/mini_amr/amrROS2_ws/build/libros2qt

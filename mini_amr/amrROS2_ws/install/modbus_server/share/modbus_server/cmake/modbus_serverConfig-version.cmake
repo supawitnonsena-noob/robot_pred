@@ -1,0 +1,1 @@
+/home/smr/workspaces/mini_amr/amrROS2_ws/build/modbus_server/ament_cmake_core/modbus_serverConfig-version.cmake

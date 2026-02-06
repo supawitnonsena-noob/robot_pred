@@ -1,0 +1,45 @@
+[0.382s] Invoking command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/amr_nav2_slam_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool:/home/smr/workspaces/mini_amr/amrROS2_ws/install/python_pkg:/home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch:/home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_srvcli:/home/smr/workspaces/mini_amr/amrROS2_ws/install/delivery_robot_main_controller:/home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management:/home/smr/workspaces/mini_amr/amrROS2_ws/install/action_autodock:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake /home/smr/workspaces/mini_amr/amrROS2_ws/src/amr_nav2_slam_bringup -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/smr/workspaces/mini_amr/amrROS2_ws/install/amr_nav2_slam_bringup
+[0.944s] -- The C compiler identification is GNU 13.3.0
+[0.944s] -- The CXX compiler identification is GNU 13.3.0
+[0.944s] -- Detecting C compiler ABI info
+[0.968s] -- Detecting C compiler ABI info - done
+[0.982s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.982s] -- Detecting C compile features
+[0.983s] -- Detecting C compile features - done
+[1.026s] -- Detecting CXX compiler ABI info
+[1.577s] -- Detecting CXX compiler ABI info - done
+[1.593s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.593s] -- Detecting CXX compile features
+[1.594s] -- Detecting CXX compile features - done
+[1.606s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[2.387s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[2.734s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[3.219s] -- Configuring done (2.8s)
+[3.226s] -- Generating done (0.0s)
+[3.237s] -- Build files have been written to: /home/smr/workspaces/mini_amr/amrROS2_ws/build/amr_nav2_slam_bringup
+[3.268s] Invoked command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/amr_nav2_slam_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool:/home/smr/workspaces/mini_amr/amrROS2_ws/install/python_pkg:/home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch:/home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_srvcli:/home/smr/workspaces/mini_amr/amrROS2_ws/install/delivery_robot_main_controller:/home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management:/home/smr/workspaces/mini_amr/amrROS2_ws/install/action_autodock:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake /home/smr/workspaces/mini_amr/amrROS2_ws/src/amr_nav2_slam_bringup -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/smr/workspaces/mini_amr/amrROS2_ws/install/amr_nav2_slam_bringup
+[3.268s] Invoking command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/amr_nav2_slam_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool:/home/smr/workspaces/mini_amr/amrROS2_ws/install/python_pkg:/home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch:/home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_srvcli:/home/smr/workspaces/mini_amr/amrROS2_ws/install/delivery_robot_main_controller:/home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management:/home/smr/workspaces/mini_amr/amrROS2_ws/install/action_autodock:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake --build /home/smr/workspaces/mini_amr/amrROS2_ws/build/amr_nav2_slam_bringup -- -j8 -l8
+[4.430s] Invoked command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/amr_nav2_slam_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool:/home/smr/workspaces/mini_amr/amrROS2_ws/install/python_pkg:/home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch:/home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_srvcli:/home/smr/workspaces/mini_amr/amrROS2_ws/install/delivery_robot_main_controller:/home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management:/home/smr/workspaces/mini_amr/amrROS2_ws/install/action_autodock:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake --build /home/smr/workspaces/mini_amr/amrROS2_ws/build/amr_nav2_slam_bringup -- -j8 -l8
+[4.449s] Invoking command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/amr_nav2_slam_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool:/home/smr/workspaces/mini_amr/amrROS2_ws/install/python_pkg:/home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch:/home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_srvcli:/home/smr/workspaces/mini_amr/amrROS2_ws/install/delivery_robot_main_controller:/home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management:/home/smr/workspaces/mini_amr/amrROS2_ws/install/action_autodock:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake --install /home/smr/workspaces/mini_amr/amrROS2_ws/build/amr_nav2_slam_bringup
+[4.481s] -- Install configuration: ""
+[4.483s] -- Execute custom install script
+[4.485s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/amr_nav2_slam_bringup/share/amr_nav2_slam_bringup/launch/bringup_no_route.launch.py
+[4.534s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/amr_nav2_slam_bringup/share/amr_nav2_slam_bringup/launch/nav2_amcl_with_posegraph.launch.py
+[4.576s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/amr_nav2_slam_bringup/share/amr_nav2_slam_bringup/launch/nav2_with_slam.launch.py
+[4.629s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/amr_nav2_slam_bringup/share/amr_nav2_slam_bringup/launch/navigation_no_route.launch.py
+[4.674s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/amr_nav2_slam_bringup/share/ament_index/resource_index/package_run_dependencies/amr_nav2_slam_bringup
+[4.721s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/amr_nav2_slam_bringup/share/ament_index/resource_index/parent_prefix_path/amr_nav2_slam_bringup
+[4.764s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/amr_nav2_slam_bringup/share/amr_nav2_slam_bringup/environment/ament_prefix_path.sh
+[4.807s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/amr_nav2_slam_bringup/share/amr_nav2_slam_bringup/environment/ament_prefix_path.dsv
+[4.851s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/amr_nav2_slam_bringup/share/amr_nav2_slam_bringup/environment/path.sh
+[4.897s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/amr_nav2_slam_bringup/share/amr_nav2_slam_bringup/environment/path.dsv
+[4.942s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/amr_nav2_slam_bringup/share/amr_nav2_slam_bringup/local_setup.bash
+[4.983s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/amr_nav2_slam_bringup/share/amr_nav2_slam_bringup/local_setup.sh
+[5.032s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/amr_nav2_slam_bringup/share/amr_nav2_slam_bringup/local_setup.zsh
+[5.089s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/amr_nav2_slam_bringup/share/amr_nav2_slam_bringup/local_setup.dsv
+[5.133s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/amr_nav2_slam_bringup/share/amr_nav2_slam_bringup/package.dsv
+[5.181s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/amr_nav2_slam_bringup/share/ament_index/resource_index/packages/amr_nav2_slam_bringup
+[5.224s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/amr_nav2_slam_bringup/share/amr_nav2_slam_bringup/cmake/amr_nav2_slam_bringupConfig.cmake
+[5.265s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/amr_nav2_slam_bringup/share/amr_nav2_slam_bringup/cmake/amr_nav2_slam_bringupConfig-version.cmake
+[5.309s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/amr_nav2_slam_bringup/share/amr_nav2_slam_bringup/package.xml
+[5.367s] Invoked command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/amr_nav2_slam_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool:/home/smr/workspaces/mini_amr/amrROS2_ws/install/python_pkg:/home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch:/home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_srvcli:/home/smr/workspaces/mini_amr/amrROS2_ws/install/delivery_robot_main_controller:/home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management:/home/smr/workspaces/mini_amr/amrROS2_ws/install/action_autodock:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake --install /home/smr/workspaces/mini_amr/amrROS2_ws/build/amr_nav2_slam_bringup

@@ -1,0 +1,1 @@
+/home/smr/workspaces/mini_amr/amrROS2_ws/build/custom_interface/rosidl_generator_cpp/custom_interface/msg/initdock.hpp

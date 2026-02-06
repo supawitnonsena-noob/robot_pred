@@ -1,0 +1,56 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "hgcr_interfaces/action/GotoPreset_GetResult_Response",
+      "fields": [
+        {
+          "name": "status",
+          "type": {
+            "type_id": 2,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        },
+        {
+          "name": "result",
+          "type": {
+            "type_id": 1,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": "hgcr_interfaces/action/GotoPreset_Result"
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": [
+      {
+        "type_name": "hgcr_interfaces/action/GotoPreset_Result",
+        "fields": [
+          {
+            "name": "result",
+            "type": {
+              "type_id": 17,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          }
+        ]
+      }
+    ]
+  },
+  "type_hashes": [
+    {
+      "type_name": "hgcr_interfaces/action/GotoPreset_GetResult_Response",
+      "hash_string": "RIHS01_d962c26a7c833c3fb6a439470dda9b3450633b746eed7fcc0e66241eb0b04e15"
+    },
+    {
+      "type_name": "hgcr_interfaces/action/GotoPreset_Result",
+      "hash_string": "RIHS01_1c6756ee2dc8f727dd631270f8ffb2292bdb487f840941b3f530cf53834a9ae2"
+    }
+  ]
+}

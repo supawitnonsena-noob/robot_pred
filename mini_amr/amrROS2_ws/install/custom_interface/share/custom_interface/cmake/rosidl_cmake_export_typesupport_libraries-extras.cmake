@@ -1,0 +1,1 @@
+/home/smr/workspaces/mini_amr/amrROS2_ws/build/custom_interface/rosidl_cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake

@@ -1,0 +1,24 @@
+running develop
+running egg_info
+creating nectec_amr_launch.egg-info
+writing nectec_amr_launch.egg-info/PKG-INFO
+writing dependency_links to nectec_amr_launch.egg-info/dependency_links.txt
+writing requirements to nectec_amr_launch.egg-info/requires.txt
+writing top-level names to nectec_amr_launch.egg-info/top_level.txt
+writing manifest file 'nectec_amr_launch.egg-info/SOURCES.txt'
+reading manifest file 'nectec_amr_launch.egg-info/SOURCES.txt'
+writing manifest file 'nectec_amr_launch.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch/lib/python3.12/site-packages/nectec-amr-launch.egg-link (link to .)
+
+Installed /home/smr/workspaces/mini_amr/amrROS2_ws/build/nectec_amr_launch
+running symlink_data
+creating /home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch/share/ament_index
+creating /home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch/share/ament_index/resource_index
+creating /home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch/share/ament_index/resource_index/packages
+symbolically linking /home/smr/workspaces/mini_amr/amrROS2_ws/build/nectec_amr_launch/resource/nectec_amr_launch -> /home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch/share/ament_index/resource_index/packages
+symbolically linking /home/smr/workspaces/mini_amr/amrROS2_ws/build/nectec_amr_launch/package.xml -> /home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch/share/nectec_amr_launch
+creating /home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch/share/nectec_amr_launch/launch
+symbolically linking /home/smr/workspaces/mini_amr/amrROS2_ws/build/nectec_amr_launch/launch/sequential_launch.py -> /home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch/share/nectec_amr_launch/launch
+symbolically linking /home/smr/workspaces/mini_amr/amrROS2_ws/build/nectec_amr_launch/launch/mapping_sequential_launch.py -> /home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch/share/nectec_amr_launch/launch
+symbolically linking /home/smr/workspaces/mini_amr/amrROS2_ws/build/nectec_amr_launch/launch/amcl_sequential_launch.py -> /home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch/share/nectec_amr_launch/launch

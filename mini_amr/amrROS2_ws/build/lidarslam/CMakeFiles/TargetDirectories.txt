@@ -1,0 +1,10 @@
+/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/uninstall.dir
+/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/lidarslam_uninstall.dir
+/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/lidarslam.dir
+/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/test.dir
+/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/edit_cache.dir
+/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/rebuild_cache.dir
+/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/list_install_components.dir
+/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/install.dir
+/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/install/local.dir
+/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/install/strip.dir

@@ -1,0 +1,2 @@
+[console_scripts]
+battery_manager_node = battery_management.battery_manager_node:main

@@ -1,0 +1,404 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rosidl_adapter: 4.6.6 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+-- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+-- Found PythonExtra: /usr/bin/python3  
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+-- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done (10.6s)
+-- Generating done (0.1s)
+-- Build files have been written to: /home/smr/workspaces/mini_amr/amrROS2_ws/build/hgcr_interfaces
+[  1%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[  1%] Built target ament_cmake_python_symlink_hgcr_interfaces
+running egg_info
+creating hgcr_interfaces.egg-info
+writing hgcr_interfaces.egg-info/PKG-INFO
+writing dependency_links to hgcr_interfaces.egg-info/dependency_links.txt
+writing top-level names to hgcr_interfaces.egg-info/top_level.txt
+writing manifest file 'hgcr_interfaces.egg-info/SOURCES.txt'
+[  1%] Built target hgcr_interfaces__rosidl_generator_type_description
+reading manifest file 'hgcr_interfaces.egg-info/SOURCES.txt'
+writing manifest file 'hgcr_interfaces.egg-info/SOURCES.txt'
+[  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[  2%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[  2%] Built target ament_cmake_python_build_hgcr_interfaces_egg
+[  2%] Built target hgcr_interfaces__cpp
+[  3%] [32mBuilding C object CMakeFiles/hgcr_interfaces__rosidl_generator_c.dir/rosidl_generator_c/hgcr_interfaces/action/detail/goto_preset__description.c.o[0m
+[  4%] [32mBuilding C object CMakeFiles/hgcr_interfaces__rosidl_generator_c.dir/rosidl_generator_c/hgcr_interfaces/msg/detail/modbus_holding_regs__description.c.o[0m
+[  6%] [32mBuilding C object CMakeFiles/hgcr_interfaces__rosidl_generator_c.dir/rosidl_generator_c/hgcr_interfaces/msg/detail/modbus_holding_regs__type_support.c.o[0m
+[  6%] [32mBuilding C object CMakeFiles/hgcr_interfaces__rosidl_generator_c.dir/rosidl_generator_c/hgcr_interfaces/msg/detail/modbus_holding_regs__functions.c.o[0m
+[  7%] [32mBuilding C object CMakeFiles/hgcr_interfaces__rosidl_generator_c.dir/rosidl_generator_c/hgcr_interfaces/action/detail/goto_preset__functions.c.o[0m
+[  8%] [32mBuilding C object CMakeFiles/hgcr_interfaces__rosidl_generator_c.dir/rosidl_generator_c/hgcr_interfaces/action/detail/ptz_relative_move__description.c.o[0m
+[  9%] [32mBuilding C object CMakeFiles/hgcr_interfaces__rosidl_generator_c.dir/rosidl_generator_c/hgcr_interfaces/action/detail/goto_preset__type_support.c.o[0m
+[ 10%] [32mBuilding C object CMakeFiles/hgcr_interfaces__rosidl_generator_c.dir/rosidl_generator_c/hgcr_interfaces/action/detail/ptz_relative_move__functions.c.o[0m
+[ 11%] [32mBuilding C object CMakeFiles/hgcr_interfaces__rosidl_generator_c.dir/rosidl_generator_c/hgcr_interfaces/action/detail/ptz_relative_move__type_support.c.o[0m
+[ 12%] [32mBuilding C object CMakeFiles/hgcr_interfaces__rosidl_generator_c.dir/rosidl_generator_c/hgcr_interfaces/action/detail/rotate_to_pose__description.c.o[0m
+[ 13%] [32mBuilding C object CMakeFiles/hgcr_interfaces__rosidl_generator_c.dir/rosidl_generator_c/hgcr_interfaces/action/detail/rotate_to_pose__type_support.c.o[0m
+[ 14%] [32mBuilding C object CMakeFiles/hgcr_interfaces__rosidl_generator_c.dir/rosidl_generator_c/hgcr_interfaces/action/detail/rotate_to_pose__functions.c.o[0m
+[ 15%] [32mBuilding C object CMakeFiles/hgcr_interfaces__rosidl_generator_c.dir/rosidl_generator_c/hgcr_interfaces/srv/detail/set_preset__description.c.o[0m
+[ 16%] [32mBuilding C object CMakeFiles/hgcr_interfaces__rosidl_generator_c.dir/rosidl_generator_c/hgcr_interfaces/srv/detail/set_preset__type_support.c.o[0m
+[ 17%] [32mBuilding C object CMakeFiles/hgcr_interfaces__rosidl_generator_c.dir/rosidl_generator_c/hgcr_interfaces/srv/detail/set_preset__functions.c.o[0m
+[ 18%] [32mBuilding C object CMakeFiles/hgcr_interfaces__rosidl_generator_c.dir/rosidl_generator_c/hgcr_interfaces/srv/detail/rotate__description.c.o[0m
+[ 19%] [32mBuilding C object CMakeFiles/hgcr_interfaces__rosidl_generator_c.dir/rosidl_generator_c/hgcr_interfaces/srv/detail/rotate__functions.c.o[0m
+[ 20%] [32mBuilding C object CMakeFiles/hgcr_interfaces__rosidl_generator_c.dir/rosidl_generator_c/hgcr_interfaces/srv/detail/set_rotate_speed__description.c.o[0m
+[ 21%] [32mBuilding C object CMakeFiles/hgcr_interfaces__rosidl_generator_c.dir/rosidl_generator_c/hgcr_interfaces/srv/detail/set_rotate_speed__functions.c.o[0m
+[ 22%] [32mBuilding C object CMakeFiles/hgcr_interfaces__rosidl_generator_c.dir/rosidl_generator_c/hgcr_interfaces/srv/detail/rotate__type_support.c.o[0m
+[ 23%] [32mBuilding C object CMakeFiles/hgcr_interfaces__rosidl_generator_c.dir/rosidl_generator_c/hgcr_interfaces/srv/detail/set_rotate_speed__type_support.c.o[0m
+[ 24%] [32mBuilding C object CMakeFiles/hgcr_interfaces__rosidl_generator_c.dir/rosidl_generator_c/hgcr_interfaces/srv/detail/set_holding_regs__functions.c.o[0m
+[ 25%] [32mBuilding C object CMakeFiles/hgcr_interfaces__rosidl_generator_c.dir/rosidl_generator_c/hgcr_interfaces/srv/detail/set_holding_regs__description.c.o[0m
+[ 25%] [32mBuilding C object CMakeFiles/hgcr_interfaces__rosidl_generator_c.dir/rosidl_generator_c/hgcr_interfaces/srv/detail/set_holding_regs__type_support.c.o[0m
+[ 26%] [32m[1mLinking C shared library libhgcr_interfaces__rosidl_generator_c.so[0m
+[ 26%] Built target hgcr_interfaces__rosidl_generator_c
+[ 27%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[ 28%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[ 28%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[ 29%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[ 30%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[ 31%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[ 32%] [32mBuilding CXX object CMakeFiles/hgcr_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/hgcr_interfaces/action/goto_preset__type_support.cpp.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/hgcr_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/hgcr_interfaces/msg/modbus_holding_regs__type_support.cpp.o[0m
+[ 34%] [32mBuilding CXX object CMakeFiles/hgcr_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/hgcr_interfaces/action/ptz_relative_move__type_support.cpp.o[0m
+[ 35%] [32mBuilding CXX object CMakeFiles/hgcr_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/hgcr_interfaces/action/rotate_to_pose__type_support.cpp.o[0m
+[ 36%] [32mBuilding CXX object CMakeFiles/hgcr_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/hgcr_interfaces/srv/set_preset__type_support.cpp.o[0m
+[ 37%] [32mBuilding CXX object CMakeFiles/hgcr_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/hgcr_interfaces/srv/rotate__type_support.cpp.o[0m
+[ 38%] [32mBuilding CXX object CMakeFiles/hgcr_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/hgcr_interfaces/srv/set_rotate_speed__type_support.cpp.o[0m
+[ 39%] [32mBuilding CXX object CMakeFiles/hgcr_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/hgcr_interfaces/srv/set_holding_regs__type_support.cpp.o[0m
+[ 40%] [32m[1mLinking CXX shared library libhgcr_interfaces__rosidl_typesupport_c.so[0m
+[ 41%] [32mBuilding CXX object CMakeFiles/hgcr_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/hgcr_interfaces/action/detail/goto_preset__type_support.cpp.o[0m
+[ 42%] [32mBuilding CXX object CMakeFiles/hgcr_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/hgcr_interfaces/msg/detail/modbus_holding_regs__type_support.cpp.o[0m
+[ 43%] [32mBuilding CXX object CMakeFiles/hgcr_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/hgcr_interfaces/action/detail/ptz_relative_move__type_support.cpp.o[0m
+[ 43%] Built target hgcr_interfaces__rosidl_typesupport_c
+[ 44%] [32mBuilding CXX object CMakeFiles/hgcr_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/hgcr_interfaces/action/detail/rotate_to_pose__type_support.cpp.o[0m
+[ 45%] [32mBuilding CXX object CMakeFiles/hgcr_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/hgcr_interfaces/msg/modbus_holding_regs__type_support.cpp.o[0m
+[ 46%] [32mBuilding C object CMakeFiles/hgcr_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/hgcr_interfaces/msg/detail/modbus_holding_regs__type_support.c.o[0m
+[ 47%] [32mBuilding C object CMakeFiles/hgcr_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/hgcr_interfaces/action/detail/goto_preset__type_support.c.o[0m
+[ 48%] [32mBuilding C object CMakeFiles/hgcr_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/hgcr_interfaces/action/detail/ptz_relative_move__type_support.c.o[0m
+[ 49%] [32mBuilding CXX object CMakeFiles/hgcr_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/hgcr_interfaces/srv/detail/set_preset__type_support.cpp.o[0m
+[ 50%] [32mBuilding C object CMakeFiles/hgcr_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/hgcr_interfaces/action/detail/rotate_to_pose__type_support.c.o[0m
+[ 51%] [32mBuilding C object CMakeFiles/hgcr_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/hgcr_interfaces/srv/detail/set_preset__type_support.c.o[0m
+[ 52%] [32mBuilding CXX object CMakeFiles/hgcr_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/hgcr_interfaces/action/goto_preset__type_support.cpp.o[0m
+[ 53%] [32mBuilding C object CMakeFiles/hgcr_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/hgcr_interfaces/srv/detail/rotate__type_support.c.o[0m
+[ 54%] [32mBuilding C object CMakeFiles/hgcr_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/hgcr_interfaces/srv/detail/set_rotate_speed__type_support.c.o[0m
+[ 55%] [32mBuilding C object CMakeFiles/hgcr_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/hgcr_interfaces/srv/detail/set_holding_regs__type_support.c.o[0m
+[ 56%] [32m[1mLinking C shared library libhgcr_interfaces__rosidl_typesupport_introspection_c.so[0m
+[ 57%] [32mBuilding CXX object CMakeFiles/hgcr_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/hgcr_interfaces/msg/detail/dds_fastrtps/modbus_holding_regs__type_support.cpp.o[0m
+[ 57%] Built target hgcr_interfaces__rosidl_typesupport_introspection_c
+[ 58%] [32mBuilding CXX object CMakeFiles/hgcr_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/hgcr_interfaces/srv/detail/set_rotate_speed__type_support.cpp.o[0m
+[ 59%] [32mBuilding CXX object CMakeFiles/hgcr_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/hgcr_interfaces/srv/detail/rotate__type_support.cpp.o[0m
+[ 59%] [32mBuilding CXX object CMakeFiles/hgcr_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/hgcr_interfaces/action/rotate_to_pose__type_support.cpp.o[0m
+[ 60%] [32mBuilding CXX object CMakeFiles/hgcr_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/hgcr_interfaces/action/detail/dds_fastrtps/rotate_to_pose__type_support.cpp.o[0m
+[ 61%] [32mBuilding CXX object CMakeFiles/hgcr_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/hgcr_interfaces/srv/detail/set_holding_regs__type_support.cpp.o[0m
+[ 62%] [32mBuilding CXX object CMakeFiles/hgcr_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/hgcr_interfaces/msg/detail/modbus_holding_regs__type_support_c.cpp.o[0m
+[ 63%] [32m[1mLinking CXX shared library libhgcr_interfaces__rosidl_typesupport_introspection_cpp.so[0m
+[ 63%] Built target hgcr_interfaces__rosidl_typesupport_introspection_cpp
+[ 64%] [32mBuilding CXX object CMakeFiles/hgcr_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/hgcr_interfaces/action/detail/goto_preset__type_support_c.cpp.o[0m
+[ 65%] [32mBuilding CXX object CMakeFiles/hgcr_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/hgcr_interfaces/srv/set_preset__type_support.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/hgcr_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/hgcr_interfaces/srv/detail/dds_fastrtps/rotate__type_support.cpp.o[0m
+[ 67%] [32mBuilding CXX object CMakeFiles/hgcr_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/hgcr_interfaces/srv/rotate__type_support.cpp.o[0m
+[ 68%] [32mBuilding CXX object CMakeFiles/hgcr_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/hgcr_interfaces/action/detail/ptz_relative_move__type_support_c.cpp.o[0m
+[ 69%] [32mBuilding CXX object CMakeFiles/hgcr_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/hgcr_interfaces/action/ptz_relative_move__type_support.cpp.o[0m
+[ 70%] [32mBuilding CXX object CMakeFiles/hgcr_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/hgcr_interfaces/srv/detail/dds_fastrtps/set_holding_regs__type_support.cpp.o[0m
+[ 71%] [32mBuilding CXX object CMakeFiles/hgcr_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/hgcr_interfaces/action/detail/rotate_to_pose__type_support_c.cpp.o[0m
+[ 72%] [32mBuilding CXX object CMakeFiles/hgcr_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/hgcr_interfaces/srv/set_rotate_speed__type_support.cpp.o[0m
+[ 73%] [32mBuilding CXX object CMakeFiles/hgcr_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/hgcr_interfaces/srv/set_holding_regs__type_support.cpp.o[0m
+[ 74%] [32mBuilding CXX object CMakeFiles/hgcr_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/hgcr_interfaces/srv/detail/dds_fastrtps/set_rotate_speed__type_support.cpp.o[0m
+[ 75%] [32mBuilding CXX object CMakeFiles/hgcr_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/hgcr_interfaces/srv/detail/rotate__type_support_c.cpp.o[0m
+[ 76%] [32m[1mLinking CXX shared library libhgcr_interfaces__rosidl_typesupport_cpp.so[0m
+[ 77%] [32mBuilding CXX object CMakeFiles/hgcr_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/hgcr_interfaces/srv/detail/set_rotate_speed__type_support_c.cpp.o[0m
+[ 77%] Built target hgcr_interfaces__rosidl_typesupport_cpp
+[ 78%] [32mBuilding CXX object CMakeFiles/hgcr_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/hgcr_interfaces/srv/detail/dds_fastrtps/set_preset__type_support.cpp.o[0m
+[ 79%] [32mBuilding CXX object CMakeFiles/hgcr_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/hgcr_interfaces/srv/detail/set_holding_regs__type_support_c.cpp.o[0m
+[ 80%] [32mBuilding CXX object CMakeFiles/hgcr_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/hgcr_interfaces/action/detail/dds_fastrtps/ptz_relative_move__type_support.cpp.o[0m
+[ 81%] [32mBuilding CXX object CMakeFiles/hgcr_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/hgcr_interfaces/srv/detail/set_preset__type_support_c.cpp.o[0m
+[ 82%] [32m[1mLinking CXX shared library libhgcr_interfaces__rosidl_typesupport_fastrtps_c.so[0m
+[ 82%] Built target hgcr_interfaces__rosidl_typesupport_fastrtps_c
+[ 83%] [32mBuilding CXX object CMakeFiles/hgcr_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/hgcr_interfaces/action/detail/dds_fastrtps/goto_preset__type_support.cpp.o[0m
+[ 84%] [32m[1mLinking CXX shared library libhgcr_interfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[ 84%] Built target hgcr_interfaces__rosidl_typesupport_fastrtps_cpp
+[ 84%] Built target hgcr_interfaces
+[ 85%] [34m[1mGenerating Python code for ROS interfaces[0m
+[ 85%] Built target hgcr_interfaces__py
+[ 86%] [32mBuilding C object CMakeFiles/hgcr_interfaces__rosidl_generator_py.dir/rosidl_generator_py/hgcr_interfaces/msg/_modbus_holding_regs_s.c.o[0m
+[ 87%] [32mBuilding C object CMakeFiles/hgcr_interfaces__rosidl_generator_py.dir/rosidl_generator_py/hgcr_interfaces/srv/_set_holding_regs_s.c.o[0m
+[ 88%] [32mBuilding C object CMakeFiles/hgcr_interfaces__rosidl_generator_py.dir/rosidl_generator_py/hgcr_interfaces/srv/_set_rotate_speed_s.c.o[0m
+[ 89%] [32mBuilding C object CMakeFiles/hgcr_interfaces__rosidl_generator_py.dir/rosidl_generator_py/hgcr_interfaces/srv/_rotate_s.c.o[0m
+[ 90%] [32mBuilding C object CMakeFiles/hgcr_interfaces__rosidl_generator_py.dir/rosidl_generator_py/hgcr_interfaces/srv/_set_preset_s.c.o[0m
+[ 91%] [32mBuilding C object CMakeFiles/hgcr_interfaces__rosidl_generator_py.dir/rosidl_generator_py/hgcr_interfaces/action/_rotate_to_pose_s.c.o[0m
+[ 92%] [32mBuilding C object CMakeFiles/hgcr_interfaces__rosidl_generator_py.dir/rosidl_generator_py/hgcr_interfaces/action/_ptz_relative_move_s.c.o[0m
+[ 93%] [32mBuilding C object CMakeFiles/hgcr_interfaces__rosidl_generator_py.dir/rosidl_generator_py/hgcr_interfaces/action/_goto_preset_s.c.o[0m
+[ 94%] [32m[1mLinking C shared library libhgcr_interfaces__rosidl_generator_py.so[0m
+[ 94%] Built target hgcr_interfaces__rosidl_generator_py
+[ 95%] [32mBuilding C object CMakeFiles/hgcr_interfaces_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/hgcr_interfaces/_hgcr_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[ 96%] [32m[1mLinking C shared module rosidl_generator_py/hgcr_interfaces/hgcr_interfaces_s__rosidl_typesupport_fastrtps_c.so[0m
+[ 96%] Built target hgcr_interfaces_s__rosidl_typesupport_fastrtps_c
+[ 97%] [32mBuilding C object CMakeFiles/hgcr_interfaces_s__rosidl_typesupport_c.dir/rosidl_generator_py/hgcr_interfaces/_hgcr_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[ 98%] [32m[1mLinking C shared module rosidl_generator_py/hgcr_interfaces/hgcr_interfaces_s__rosidl_typesupport_c.so[0m
+[ 98%] Built target hgcr_interfaces_s__rosidl_typesupport_c
+[ 99%] [32mBuilding C object CMakeFiles/hgcr_interfaces_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/hgcr_interfaces/_hgcr_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[100%] [32m[1mLinking C shared module rosidl_generator_py/hgcr_interfaces/hgcr_interfaces_s__rosidl_typesupport_introspection_c.so[0m
+[100%] Built target hgcr_interfaces_s__rosidl_typesupport_introspection_c
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/ament_index/resource_index/rosidl_interfaces/hgcr_interfaces
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/msg/ModbusHoldingRegs.json
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/action/GotoPreset.json
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/action/PTZRelativeMove.json
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/action/RotateToPose.json
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/srv/SetPreset.json
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/srv/Rotate.json
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/srv/SetRotateSpeed.json
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/srv/SetHoldingRegs.json
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/goto_preset__functions.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/goto_preset__struct.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/goto_preset__type_support.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/ptz_relative_move__functions.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/ptz_relative_move__struct.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/ptz_relative_move__type_support.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/rotate_to_pose__functions.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/rotate_to_pose__struct.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/rotate_to_pose__type_support.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/goto_preset.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/ptz_relative_move.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/rotate_to_pose.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/msg/detail/modbus_holding_regs__functions.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/msg/detail/modbus_holding_regs__struct.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/msg/detail/modbus_holding_regs__type_support.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/msg/modbus_holding_regs.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/msg/rosidl_generator_c__visibility_control.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/rotate__functions.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/rotate__struct.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/rotate__type_support.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_holding_regs__functions.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_holding_regs__struct.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_holding_regs__type_support.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_preset__functions.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_preset__struct.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_preset__type_support.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_rotate_speed__functions.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_rotate_speed__struct.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_rotate_speed__type_support.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/rotate.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/set_holding_regs.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/set_preset.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/set_rotate_speed.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/environment/library_path.sh
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/environment/library_path.dsv
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/goto_preset__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/ptz_relative_move__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/rotate_to_pose__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/msg/detail/modbus_holding_regs__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/rotate__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_holding_regs__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_preset__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_rotate_speed__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/goto_preset__rosidl_typesupport_introspection_c.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/ptz_relative_move__rosidl_typesupport_introspection_c.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/rotate_to_pose__rosidl_typesupport_introspection_c.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/msg/detail/modbus_holding_regs__rosidl_typesupport_introspection_c.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/rotate__rosidl_typesupport_introspection_c.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_holding_regs__rosidl_typesupport_introspection_c.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_preset__rosidl_typesupport_introspection_c.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_rotate_speed__rosidl_typesupport_introspection_c.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/goto_preset__builder.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/goto_preset__struct.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/goto_preset__traits.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/goto_preset__type_support.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/ptz_relative_move__builder.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/ptz_relative_move__struct.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/ptz_relative_move__traits.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/ptz_relative_move__type_support.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/rotate_to_pose__builder.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/rotate_to_pose__struct.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/rotate_to_pose__traits.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/rotate_to_pose__type_support.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/goto_preset.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/ptz_relative_move.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/rotate_to_pose.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/msg/detail/modbus_holding_regs__builder.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/msg/detail/modbus_holding_regs__struct.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/msg/detail/modbus_holding_regs__traits.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/msg/detail/modbus_holding_regs__type_support.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/msg/modbus_holding_regs.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/rotate__builder.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/rotate__struct.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/rotate__traits.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/rotate__type_support.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_holding_regs__builder.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_holding_regs__struct.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_holding_regs__traits.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_holding_regs__type_support.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_preset__builder.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_preset__struct.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_preset__traits.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_preset__type_support.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_rotate_speed__builder.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_rotate_speed__struct.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_rotate_speed__traits.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_rotate_speed__type_support.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/rotate.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/set_holding_regs.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/set_preset.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/set_rotate_speed.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/goto_preset__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/ptz_relative_move__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/rotate_to_pose__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/msg/detail/modbus_holding_regs__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/rotate__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_holding_regs__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_preset__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_rotate_speed__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/goto_preset__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/ptz_relative_move__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/rotate_to_pose__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/msg/detail/modbus_holding_regs__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/rotate__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_holding_regs__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_preset__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_rotate_speed__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/environment/pythonpath.sh
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/environment/pythonpath.dsv
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces-0.0.0-py3.12.egg-info/PKG-INFO
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces-0.0.0-py3.12.egg-info/SOURCES.txt
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces-0.0.0-py3.12.egg-info/dependency_links.txt
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces-0.0.0-py3.12.egg-info/top_level.txt
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/__init__.py
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/_hgcr_interfaces_s.ep.rosidl_typesupport_c.c
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/_hgcr_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/_hgcr_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/action/__init__.py
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/action/_goto_preset.py
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/action/_goto_preset_s.c
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/action/_ptz_relative_move.py
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/action/_ptz_relative_move_s.c
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/action/_rotate_to_pose.py
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/action/_rotate_to_pose_s.c
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/hgcr_interfaces_s__rosidl_typesupport_c.so
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/hgcr_interfaces_s__rosidl_typesupport_fastrtps_c.so
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/hgcr_interfaces_s__rosidl_typesupport_introspection_c.so
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/msg/__init__.py
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/msg/_modbus_holding_regs.py
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/msg/_modbus_holding_regs_s.c
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/srv/__init__.py
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/srv/_rotate.py
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/srv/_rotate_s.c
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/srv/_set_holding_regs.py
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/srv/_set_holding_regs_s.c
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/srv/_set_preset.py
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/srv/_set_preset_s.c
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/srv/_set_rotate_speed.py
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/srv/_set_rotate_speed_s.c
+-- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/hgcr_interfaces_s__rosidl_typesupport_fastrtps_c.so
+-- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/hgcr_interfaces_s__rosidl_typesupport_introspection_c.so
+-- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/hgcr_interfaces_s__rosidl_typesupport_c.so
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/msg/ModbusHoldingRegs.idl
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/action/GotoPreset.idl
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/action/PTZRelativeMove.idl
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/action/RotateToPose.idl
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/srv/SetPreset.idl
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/srv/Rotate.idl
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/srv/SetRotateSpeed.idl
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/srv/SetHoldingRegs.idl
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/msg/ModbusHoldingRegs.msg
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/action/GotoPreset.action
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/action/PTZRelativeMove.action
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/action/RotateToPose.action
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/srv/SetPreset.srv
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/srv/Rotate.srv
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/srv/SetRotateSpeed.srv
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/srv/SetHoldingRegs.srv
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/ament_index/resource_index/package_run_dependencies/hgcr_interfaces
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/ament_index/resource_index/parent_prefix_path/hgcr_interfaces
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/environment/ament_prefix_path.sh
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/environment/ament_prefix_path.dsv
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/environment/path.sh
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/environment/path.dsv
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/local_setup.bash
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/local_setup.sh
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/local_setup.zsh
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/local_setup.dsv
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/package.dsv
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/ament_index/resource_index/packages/hgcr_interfaces
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/rosidl_cmake-extras.cmake
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/hgcr_interfacesConfig.cmake
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/hgcr_interfacesConfig-version.cmake
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/package.xml
+-- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/libhgcr_interfaces__rosidl_generator_c.so
+-- Set non-toolchain portion of runtime path of "/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/libhgcr_interfaces__rosidl_generator_c.so" to ""
+-- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/libhgcr_interfaces__rosidl_typesupport_fastrtps_c.so
+-- Set non-toolchain portion of runtime path of "/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/libhgcr_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+-- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/libhgcr_interfaces__rosidl_typesupport_introspection_c.so
+-- Set non-toolchain portion of runtime path of "/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/libhgcr_interfaces__rosidl_typesupport_introspection_c.so" to ""
+-- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/libhgcr_interfaces__rosidl_typesupport_c.so
+-- Set non-toolchain portion of runtime path of "/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/libhgcr_interfaces__rosidl_typesupport_c.so" to ""
+-- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/libhgcr_interfaces__rosidl_typesupport_fastrtps_cpp.so
+-- Set non-toolchain portion of runtime path of "/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/libhgcr_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+-- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/libhgcr_interfaces__rosidl_typesupport_introspection_cpp.so
+-- Set non-toolchain portion of runtime path of "/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/libhgcr_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+-- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/libhgcr_interfaces__rosidl_typesupport_cpp.so
+-- Set non-toolchain portion of runtime path of "/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/libhgcr_interfaces__rosidl_typesupport_cpp.so" to ""
+Listing '/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces'...
+Compiling '/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/__init__.py'...
+Listing '/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/action'...
+Compiling '/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/action/__init__.py'...
+Compiling '/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/action/_goto_preset.py'...
+Compiling '/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/action/_ptz_relative_move.py'...
+Compiling '/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/action/_rotate_to_pose.py'...
+Listing '/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/msg'...
+Compiling '/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/msg/__init__.py'...
+Compiling '/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/msg/_modbus_holding_regs.py'...
+Listing '/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/srv'...
+Compiling '/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/srv/__init__.py'...
+Compiling '/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/srv/_rotate.py'...
+Compiling '/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/srv/_set_holding_regs.py'...
+Compiling '/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/srv/_set_preset.py'...
+Compiling '/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/srv/_set_rotate_speed.py'...
+-- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/libhgcr_interfaces__rosidl_generator_py.so
+-- Set non-toolchain portion of runtime path of "/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/libhgcr_interfaces__rosidl_generator_py.so" to ""
+-- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/export_hgcr_interfaces__rosidl_generator_cExport.cmake
+-- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/export_hgcr_interfaces__rosidl_generator_cExport-noconfig.cmake
+-- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/export_hgcr_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+-- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/export_hgcr_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+-- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/hgcr_interfaces__rosidl_typesupport_introspection_cExport.cmake
+-- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/hgcr_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+-- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/hgcr_interfaces__rosidl_typesupport_cExport.cmake
+-- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/hgcr_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+-- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/export_hgcr_interfaces__rosidl_generator_cppExport.cmake
+-- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/export_hgcr_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+-- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/export_hgcr_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+-- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/hgcr_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+-- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/hgcr_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+-- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/hgcr_interfaces__rosidl_typesupport_cppExport.cmake
+-- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/hgcr_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+-- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/export_hgcr_interfaces__rosidl_generator_pyExport.cmake
+-- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/export_hgcr_interfaces__rosidl_generator_pyExport-noconfig.cmake

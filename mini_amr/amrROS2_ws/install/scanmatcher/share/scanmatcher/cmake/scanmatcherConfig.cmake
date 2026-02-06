@@ -1,0 +1,1 @@
+/home/smr/workspaces/mini_amr/amrROS2_ws/build/scanmatcher/ament_cmake_core/scanmatcherConfig.cmake

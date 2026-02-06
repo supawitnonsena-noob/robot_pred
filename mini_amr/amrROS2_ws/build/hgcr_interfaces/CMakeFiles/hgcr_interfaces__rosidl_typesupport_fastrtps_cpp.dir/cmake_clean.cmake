@@ -1,0 +1,41 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/hgcr_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/hgcr_interfaces/action/detail/dds_fastrtps/goto_preset__type_support.cpp.o"
+  "CMakeFiles/hgcr_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/hgcr_interfaces/action/detail/dds_fastrtps/goto_preset__type_support.cpp.o.d"
+  "CMakeFiles/hgcr_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/hgcr_interfaces/action/detail/dds_fastrtps/ptz_relative_move__type_support.cpp.o"
+  "CMakeFiles/hgcr_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/hgcr_interfaces/action/detail/dds_fastrtps/ptz_relative_move__type_support.cpp.o.d"
+  "CMakeFiles/hgcr_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/hgcr_interfaces/action/detail/dds_fastrtps/rotate_to_pose__type_support.cpp.o"
+  "CMakeFiles/hgcr_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/hgcr_interfaces/action/detail/dds_fastrtps/rotate_to_pose__type_support.cpp.o.d"
+  "CMakeFiles/hgcr_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/hgcr_interfaces/msg/detail/dds_fastrtps/modbus_holding_regs__type_support.cpp.o"
+  "CMakeFiles/hgcr_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/hgcr_interfaces/msg/detail/dds_fastrtps/modbus_holding_regs__type_support.cpp.o.d"
+  "CMakeFiles/hgcr_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/hgcr_interfaces/srv/detail/dds_fastrtps/rotate__type_support.cpp.o"
+  "CMakeFiles/hgcr_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/hgcr_interfaces/srv/detail/dds_fastrtps/rotate__type_support.cpp.o.d"
+  "CMakeFiles/hgcr_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/hgcr_interfaces/srv/detail/dds_fastrtps/set_holding_regs__type_support.cpp.o"
+  "CMakeFiles/hgcr_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/hgcr_interfaces/srv/detail/dds_fastrtps/set_holding_regs__type_support.cpp.o.d"
+  "CMakeFiles/hgcr_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/hgcr_interfaces/srv/detail/dds_fastrtps/set_preset__type_support.cpp.o"
+  "CMakeFiles/hgcr_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/hgcr_interfaces/srv/detail/dds_fastrtps/set_preset__type_support.cpp.o.d"
+  "CMakeFiles/hgcr_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/hgcr_interfaces/srv/detail/dds_fastrtps/set_rotate_speed__type_support.cpp.o"
+  "CMakeFiles/hgcr_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/hgcr_interfaces/srv/detail/dds_fastrtps/set_rotate_speed__type_support.cpp.o.d"
+  "libhgcr_interfaces__rosidl_typesupport_fastrtps_cpp.pdb"
+  "libhgcr_interfaces__rosidl_typesupport_fastrtps_cpp.so"
+  "rosidl_typesupport_fastrtps_cpp/hgcr_interfaces/action/detail/dds_fastrtps/goto_preset__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/hgcr_interfaces/action/detail/dds_fastrtps/ptz_relative_move__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/hgcr_interfaces/action/detail/dds_fastrtps/rotate_to_pose__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/hgcr_interfaces/action/detail/goto_preset__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/hgcr_interfaces/action/detail/ptz_relative_move__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/hgcr_interfaces/action/detail/rotate_to_pose__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/hgcr_interfaces/msg/detail/dds_fastrtps/modbus_holding_regs__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/hgcr_interfaces/msg/detail/modbus_holding_regs__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/hgcr_interfaces/srv/detail/dds_fastrtps/rotate__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/hgcr_interfaces/srv/detail/dds_fastrtps/set_holding_regs__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/hgcr_interfaces/srv/detail/dds_fastrtps/set_preset__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/hgcr_interfaces/srv/detail/dds_fastrtps/set_rotate_speed__type_support.cpp"
+  "rosidl_typesupport_fastrtps_cpp/hgcr_interfaces/srv/detail/rotate__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/hgcr_interfaces/srv/detail/set_holding_regs__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/hgcr_interfaces/srv/detail/set_preset__rosidl_typesupport_fastrtps_cpp.hpp"
+  "rosidl_typesupport_fastrtps_cpp/hgcr_interfaces/srv/detail/set_rotate_speed__rosidl_typesupport_fastrtps_cpp.hpp"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/hgcr_interfaces__rosidl_typesupport_fastrtps_cpp.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

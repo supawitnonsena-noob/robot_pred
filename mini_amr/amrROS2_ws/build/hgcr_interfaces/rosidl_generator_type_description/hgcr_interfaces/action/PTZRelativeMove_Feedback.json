@@ -1,0 +1,26 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "hgcr_interfaces/action/PTZRelativeMove_Feedback",
+      "fields": [
+        {
+          "name": "status",
+          "type": {
+            "type_id": 17,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "hgcr_interfaces/action/PTZRelativeMove_Feedback",
+      "hash_string": "RIHS01_e9e3253d097c154f2a256e630acf99fb40e811cee94a7a119784b28fcdbbbca2"
+    }
+  ]
+}

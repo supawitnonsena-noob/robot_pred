@@ -1,0 +1,97 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-c1a020f112ed1de09da3.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "libros2qt",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "libros2qt::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-libros2qt-69127384df6ba913cb17.json",
+					"name" : "libros2qt",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "libros2qt_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-libros2qt_autogen-e4a50b6ca4b84c258a90.json",
+					"name" : "libros2qt_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "libros2qt_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-libros2qt_autogen_timestamp_deps-7cc8623a76a686961b83.json",
+					"name" : "libros2qt_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "libros2qt_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-libros2qt_uninstall-ad7f13c8692cb7991bdd.json",
+					"name" : "libros2qt_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-33b340ba8df742081f69.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/smr/workspaces/mini_amr/amrROS2_ws/build/libros2qt",
+		"source" : "/home/smr/workspaces/mini_amr/amrROS2_ws/src/libros2qt"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

@@ -1,0 +1,56 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "hgcr_interfaces/action/RotateToPose_GetResult_Response",
+      "fields": [
+        {
+          "name": "status",
+          "type": {
+            "type_id": 2,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        },
+        {
+          "name": "result",
+          "type": {
+            "type_id": 1,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": "hgcr_interfaces/action/RotateToPose_Result"
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": [
+      {
+        "type_name": "hgcr_interfaces/action/RotateToPose_Result",
+        "fields": [
+          {
+            "name": "result",
+            "type": {
+              "type_id": 17,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          }
+        ]
+      }
+    ]
+  },
+  "type_hashes": [
+    {
+      "type_name": "hgcr_interfaces/action/RotateToPose_GetResult_Response",
+      "hash_string": "RIHS01_681a585e505d42780ce26e63dad2795ea0fd298609efd440bdd8290c17017ea5"
+    },
+    {
+      "type_name": "hgcr_interfaces/action/RotateToPose_Result",
+      "hash_string": "RIHS01_dc1066c52fc95a03e6ca813b0ecdc1be67e502ad7ecc5f3472c759557672903e"
+    }
+  ]
+}

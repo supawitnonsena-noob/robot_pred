@@ -1,0 +1,88 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-b3ef7add7296260c8b3d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "scanmatcher",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "scanmatcher_component::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-scanmatcher_component-f6b7c8842ce333f4f47e.json",
+					"name" : "scanmatcher_component",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "scanmatcher_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-scanmatcher_node-c6c094eec53f12a6b680.json",
+					"name" : "scanmatcher_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "scanmatcher_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-scanmatcher_uninstall-d221e4e5248e5b712095.json",
+					"name" : "scanmatcher_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-5da8026cc919b179da0c.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/smr/workspaces/mini_amr/amrROS2_ws/build/scanmatcher",
+		"source" : "/home/smr/workspaces/mini_amr/amrROS2_ws/src/lidarslam_ros2/scanmatcher"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

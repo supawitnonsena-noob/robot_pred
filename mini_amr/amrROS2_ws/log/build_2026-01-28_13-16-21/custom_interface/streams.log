@@ -1,0 +1,231 @@
+[0.042s] Invoking command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/custom_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool:/home/smr/workspaces/mini_amr/amrROS2_ws/install/python_pkg:/home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch:/home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_srvcli:/home/smr/workspaces/mini_amr/amrROS2_ws/install/delivery_robot_main_controller:/home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management:/home/smr/workspaces/mini_amr/amrROS2_ws/install/action_autodock:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake /home/smr/workspaces/mini_amr/amrROS2_ws/src/autodock/custom_interface -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface
+[0.952s] -- The C compiler identification is GNU 13.3.0
+[0.952s] -- The CXX compiler identification is GNU 13.3.0
+[0.952s] -- Detecting C compiler ABI info
+[0.952s] -- Detecting C compiler ABI info - done
+[0.961s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.961s] -- Detecting C compile features
+[0.961s] -- Detecting C compile features - done
+[1.019s] -- Detecting CXX compiler ABI info
+[1.440s] -- Detecting CXX compiler ABI info - done
+[1.456s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.469s] -- Detecting CXX compile features
+[1.470s] -- Detecting CXX compile features - done
+[1.477s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.962s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[2.141s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.279s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[2.298s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.523s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.682s] -- Found rosidl_adapter: 4.6.6 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[2.724s] -- Found geometry_msgs: 5.3.6 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[5.252s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[6.364s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[8.798s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[8.807s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[9.139s] -- Found PythonExtra: /usr/bin/python3  
+[10.655s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[10.774s] -- Configuring done (10.7s)
+[10.857s] -- Generating done (0.1s)
+[10.889s] -- Build files have been written to: /home/smr/workspaces/mini_amr/amrROS2_ws/build/custom_interface
+[11.163s] Invoked command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/custom_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool:/home/smr/workspaces/mini_amr/amrROS2_ws/install/python_pkg:/home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch:/home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_srvcli:/home/smr/workspaces/mini_amr/amrROS2_ws/install/delivery_robot_main_controller:/home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management:/home/smr/workspaces/mini_amr/amrROS2_ws/install/action_autodock:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake /home/smr/workspaces/mini_amr/amrROS2_ws/src/autodock/custom_interface -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface
+[11.165s] Invoking command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/custom_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool:/home/smr/workspaces/mini_amr/amrROS2_ws/install/python_pkg:/home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch:/home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_srvcli:/home/smr/workspaces/mini_amr/amrROS2_ws/install/delivery_robot_main_controller:/home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management:/home/smr/workspaces/mini_amr/amrROS2_ws/install/action_autodock:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake --build /home/smr/workspaces/mini_amr/amrROS2_ws/build/custom_interface -- -j8 -l8
+[11.492s] [  0%] Built target ament_cmake_python_symlink_custom_interface
+[11.500s] [  2%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[12.145s] running egg_info
+[12.147s] creating custom_interface.egg-info
+[12.221s] writing custom_interface.egg-info/PKG-INFO
+[12.221s] writing dependency_links to custom_interface.egg-info/dependency_links.txt
+[12.222s] writing top-level names to custom_interface.egg-info/top_level.txt
+[12.229s] writing manifest file 'custom_interface.egg-info/SOURCES.txt'
+[12.394s] reading manifest file 'custom_interface.egg-info/SOURCES.txt'
+[12.395s] writing manifest file 'custom_interface.egg-info/SOURCES.txt'
+[12.600s] [  2%] Built target ament_cmake_python_build_custom_interface_egg
+[12.894s] [  2%] Built target custom_interface__rosidl_generator_type_description
+[13.012s] [  4%] [34m[1mGenerating C code for ROS interfaces[0m
+[13.064s] [  6%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[15.678s] [  6%] Built target custom_interface__cpp
+[17.494s] [  9%] [32mBuilding C object CMakeFiles/custom_interface__rosidl_generator_c.dir/rosidl_generator_c/custom_interface/action/detail/autodock__description.c.o[0m
+[17.513s] [ 11%] [32mBuilding C object CMakeFiles/custom_interface__rosidl_generator_c.dir/rosidl_generator_c/custom_interface/action/detail/autodock__functions.c.o[0m
+[17.513s] [ 13%] [32mBuilding C object CMakeFiles/custom_interface__rosidl_generator_c.dir/rosidl_generator_c/custom_interface/msg/detail/initdock__type_support.c.o[0m
+[17.524s] [ 15%] [32mBuilding C object CMakeFiles/custom_interface__rosidl_generator_c.dir/rosidl_generator_c/custom_interface/action/detail/autodock__type_support.c.o[0m
+[17.543s] [ 18%] [32mBuilding C object CMakeFiles/custom_interface__rosidl_generator_c.dir/rosidl_generator_c/custom_interface/msg/detail/initdock__description.c.o[0m
+[17.573s] [ 20%] [32mBuilding C object CMakeFiles/custom_interface__rosidl_generator_c.dir/rosidl_generator_c/custom_interface/msg/detail/initdock__functions.c.o[0m
+[18.387s] [ 22%] [32m[1mLinking C shared library libcustom_interface__rosidl_generator_c.so[0m
+[18.880s] [ 22%] Built target custom_interface__rosidl_generator_c
+[18.980s] [ 25%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[19.003s] [ 27%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[19.039s] [ 29%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[19.041s] [ 31%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[19.090s] [ 34%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[19.133s] [ 36%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[22.502s] [ 38%] [32mBuilding CXX object CMakeFiles/custom_interface__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_interface/action/autodock__type_support.cpp.o[0m
+[22.503s] [ 40%] [32mBuilding CXX object CMakeFiles/custom_interface__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/custom_interface/msg/initdock__type_support.cpp.o[0m
+[22.789s] [ 43%] [32mBuilding CXX object CMakeFiles/custom_interface__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_interface/msg/initdock__type_support.cpp.o[0m
+[22.797s] [ 45%] [32mBuilding CXX object CMakeFiles/custom_interface__rosidl_typesupport_c.dir/rosidl_typesupport_c/custom_interface/action/autodock__type_support.cpp.o[0m
+[22.881s] [ 47%] [32mBuilding CXX object CMakeFiles/custom_interface__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_interface/action/detail/dds_fastrtps/autodock__type_support.cpp.o[0m
+[23.054s] [ 50%] [32mBuilding CXX object CMakeFiles/custom_interface__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_interface/action/detail/autodock__type_support.cpp.o[0m
+[23.219s] [ 52%] [32mBuilding CXX object CMakeFiles/custom_interface__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/custom_interface/msg/detail/initdock__type_support.cpp.o[0m
+[23.384s] [ 54%] [32m[1mLinking CXX shared library libcustom_interface__rosidl_typesupport_c.so[0m
+[23.780s] [ 54%] Built target custom_interface__rosidl_typesupport_c
+[23.923s] [ 56%] [32mBuilding CXX object CMakeFiles/custom_interface__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/custom_interface/msg/detail/dds_fastrtps/initdock__type_support.cpp.o[0m
+[24.020s] [ 59%] [32mBuilding C object CMakeFiles/custom_interface__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_interface/action/detail/autodock__type_support.c.o[0m
+[24.086s] [ 61%] [32mBuilding CXX object CMakeFiles/custom_interface__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_interface/action/detail/autodock__type_support_c.cpp.o[0m
+[24.930s] [ 63%] [32mBuilding C object CMakeFiles/custom_interface__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/custom_interface/msg/detail/initdock__type_support.c.o[0m
+[25.324s] [ 65%] [32m[1mLinking C shared library libcustom_interface__rosidl_typesupport_introspection_c.so[0m
+[25.593s] [ 65%] Built target custom_interface__rosidl_typesupport_introspection_c
+[25.684s] [ 68%] [32mBuilding CXX object CMakeFiles/custom_interface__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/custom_interface/msg/detail/initdock__type_support_c.cpp.o[0m
+[26.402s] [ 70%] [32m[1mLinking CXX shared library libcustom_interface__rosidl_typesupport_introspection_cpp.so[0m
+[27.105s] [ 70%] Built target custom_interface__rosidl_typesupport_introspection_cpp
+[28.045s] [ 72%] [32m[1mLinking CXX shared library libcustom_interface__rosidl_typesupport_fastrtps_c.so[0m
+[28.103s] [ 75%] [32m[1mLinking CXX shared library libcustom_interface__rosidl_typesupport_cpp.so[0m
+[28.473s] [ 75%] Built target custom_interface__rosidl_typesupport_cpp
+[28.523s] [ 75%] Built target custom_interface__rosidl_typesupport_fastrtps_c
+[29.428s] [ 77%] [32m[1mLinking CXX shared library libcustom_interface__rosidl_typesupport_fastrtps_cpp.so[0m
+[30.119s] [ 77%] Built target custom_interface__rosidl_typesupport_fastrtps_cpp
+[30.251s] [ 77%] Built target custom_interface
+[30.421s] [ 79%] [34m[1mGenerating Python code for ROS interfaces[0m
+[37.297s] [ 79%] Built target custom_interface__py
+[37.483s] [ 81%] [32mBuilding C object CMakeFiles/custom_interface__rosidl_generator_py.dir/rosidl_generator_py/custom_interface/action/_autodock_s.c.o[0m
+[38.915s] [ 84%] [32mBuilding C object CMakeFiles/custom_interface__rosidl_generator_py.dir/rosidl_generator_py/custom_interface/msg/_initdock_s.c.o[0m
+[39.396s] [ 86%] [32m[1mLinking C shared library libcustom_interface__rosidl_generator_py.so[0m
+[39.697s] [ 86%] Built target custom_interface__rosidl_generator_py
+[39.940s] [ 88%] [32mBuilding C object CMakeFiles/custom_interface_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/custom_interface/_custom_interface_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[40.694s] [ 90%] [32m[1mLinking C shared module rosidl_generator_py/custom_interface/custom_interface_s__rosidl_typesupport_fastrtps_c.so[0m
+[41.006s] [ 90%] Built target custom_interface_s__rosidl_typesupport_fastrtps_c
+[41.249s] [ 93%] [32mBuilding C object CMakeFiles/custom_interface_s__rosidl_typesupport_c.dir/rosidl_generator_py/custom_interface/_custom_interface_s.ep.rosidl_typesupport_c.c.o[0m
+[41.757s] [ 95%] [32m[1mLinking C shared module rosidl_generator_py/custom_interface/custom_interface_s__rosidl_typesupport_c.so[0m
+[41.855s] [ 95%] Built target custom_interface_s__rosidl_typesupport_c
+[41.953s] [ 97%] [32mBuilding C object CMakeFiles/custom_interface_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/custom_interface/_custom_interface_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[42.571s] [100%] [32m[1mLinking C shared module rosidl_generator_py/custom_interface/custom_interface_s__rosidl_typesupport_introspection_c.so[0m
+[42.799s] [100%] Built target custom_interface_s__rosidl_typesupport_introspection_c
+[42.873s] Invoked command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/custom_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool:/home/smr/workspaces/mini_amr/amrROS2_ws/install/python_pkg:/home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch:/home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_srvcli:/home/smr/workspaces/mini_amr/amrROS2_ws/install/delivery_robot_main_controller:/home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management:/home/smr/workspaces/mini_amr/amrROS2_ws/install/action_autodock:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake --build /home/smr/workspaces/mini_amr/amrROS2_ws/build/custom_interface -- -j8 -l8
+[42.873s] Invoking command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/custom_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool:/home/smr/workspaces/mini_amr/amrROS2_ws/install/python_pkg:/home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch:/home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_srvcli:/home/smr/workspaces/mini_amr/amrROS2_ws/install/delivery_robot_main_controller:/home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management:/home/smr/workspaces/mini_amr/amrROS2_ws/install/action_autodock:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake --install /home/smr/workspaces/mini_amr/amrROS2_ws/build/custom_interface
+[42.906s] -- Install configuration: ""
+[42.907s] -- Execute custom install script
+[42.918s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/ament_index/resource_index/rosidl_interfaces/custom_interface
+[42.965s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/action/Autodock.json
+[43.026s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/msg/Initdock.json
+[43.078s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/include/custom_interface/custom_interface/action/autodock.h
+[43.127s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/include/custom_interface/custom_interface/action/detail/autodock__functions.h
+[43.171s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/include/custom_interface/custom_interface/action/detail/autodock__struct.h
+[43.262s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/include/custom_interface/custom_interface/action/detail/autodock__type_support.h
+[43.342s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/initdock__functions.h
+[43.438s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/initdock__struct.h
+[43.501s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/initdock__type_support.h
+[43.593s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/include/custom_interface/custom_interface/msg/initdock.h
+[43.637s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/include/custom_interface/custom_interface/msg/rosidl_generator_c__visibility_control.h
+[43.686s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/environment/library_path.sh
+[43.732s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/environment/library_path.dsv
+[43.773s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/include/custom_interface/custom_interface/action/detail/autodock__rosidl_typesupport_fastrtps_c.h
+[43.827s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/initdock__rosidl_typesupport_fastrtps_c.h
+[43.846s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/include/custom_interface/custom_interface/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[43.870s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/include/custom_interface/custom_interface/action/detail/autodock__rosidl_typesupport_introspection_c.h
+[43.915s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/initdock__rosidl_typesupport_introspection_c.h
+[43.962s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/include/custom_interface/custom_interface/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[44.022s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/include/custom_interface/custom_interface/action/autodock.hpp
+[44.052s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/include/custom_interface/custom_interface/action/detail/autodock__builder.hpp
+[44.070s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/include/custom_interface/custom_interface/action/detail/autodock__struct.hpp
+[44.199s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/include/custom_interface/custom_interface/action/detail/autodock__traits.hpp
+[44.240s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/include/custom_interface/custom_interface/action/detail/autodock__type_support.hpp
+[44.290s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/initdock__builder.hpp
+[44.337s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/initdock__struct.hpp
+[44.388s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/initdock__traits.hpp
+[44.436s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/initdock__type_support.hpp
+[44.481s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/include/custom_interface/custom_interface/msg/initdock.hpp
+[44.530s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/include/custom_interface/custom_interface/msg/rosidl_generator_cpp__visibility_control.hpp
+[44.580s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/include/custom_interface/custom_interface/action/detail/autodock__rosidl_typesupport_fastrtps_cpp.hpp
+[44.627s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/initdock__rosidl_typesupport_fastrtps_cpp.hpp
+[44.714s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/include/custom_interface/custom_interface/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[44.757s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/include/custom_interface/custom_interface/action/detail/autodock__rosidl_typesupport_introspection_cpp.hpp
+[44.811s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/include/custom_interface/custom_interface/msg/detail/initdock__rosidl_typesupport_introspection_cpp.hpp
+[44.861s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/environment/pythonpath.sh
+[44.908s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/environment/pythonpath.dsv
+[44.958s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/python3.12/site-packages/custom_interface-0.0.0-py3.12.egg-info/PKG-INFO
+[44.976s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/python3.12/site-packages/custom_interface-0.0.0-py3.12.egg-info/SOURCES.txt
+[44.999s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/python3.12/site-packages/custom_interface-0.0.0-py3.12.egg-info/dependency_links.txt
+[45.090s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/python3.12/site-packages/custom_interface-0.0.0-py3.12.egg-info/top_level.txt
+[45.150s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/python3.12/site-packages/custom_interface/__init__.py
+[45.197s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/python3.12/site-packages/custom_interface/_custom_interface_s.ep.rosidl_typesupport_c.c
+[45.252s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/python3.12/site-packages/custom_interface/_custom_interface_s.ep.rosidl_typesupport_fastrtps_c.c
+[45.300s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/python3.12/site-packages/custom_interface/_custom_interface_s.ep.rosidl_typesupport_introspection_c.c
+[45.352s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/python3.12/site-packages/custom_interface/action/__init__.py
+[45.396s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/python3.12/site-packages/custom_interface/action/_autodock.py
+[45.422s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/python3.12/site-packages/custom_interface/action/_autodock_s.c
+[45.465s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/python3.12/site-packages/custom_interface/custom_interface_s__rosidl_typesupport_c.so
+[45.529s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/python3.12/site-packages/custom_interface/custom_interface_s__rosidl_typesupport_fastrtps_c.so
+[45.631s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/python3.12/site-packages/custom_interface/custom_interface_s__rosidl_typesupport_introspection_c.so
+[45.684s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/python3.12/site-packages/custom_interface/msg/__init__.py
+[45.736s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/python3.12/site-packages/custom_interface/msg/_initdock.py
+[45.762s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/python3.12/site-packages/custom_interface/msg/_initdock_s.c
+[45.815s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/python3.12/site-packages/custom_interface/custom_interface_s__rosidl_typesupport_fastrtps_c.so
+[45.816s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/python3.12/site-packages/custom_interface/custom_interface_s__rosidl_typesupport_introspection_c.so
+[45.817s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/python3.12/site-packages/custom_interface/custom_interface_s__rosidl_typesupport_c.so
+[45.818s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/action/Autodock.idl
+[45.836s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/msg/Initdock.idl
+[45.853s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/action/Autodock.action
+[45.888s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/msg/Initdock.msg
+[45.926s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/ament_index/resource_index/package_run_dependencies/custom_interface
+[45.956s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/ament_index/resource_index/parent_prefix_path/custom_interface
+[45.974s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/environment/ament_prefix_path.sh
+[45.993s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/environment/ament_prefix_path.dsv
+[46.010s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/environment/path.sh
+[46.029s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/environment/path.dsv
+[46.075s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/local_setup.bash
+[46.113s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/local_setup.sh
+[46.152s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/local_setup.zsh
+[46.205s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/local_setup.dsv
+[46.252s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/package.dsv
+[46.313s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/ament_index/resource_index/packages/custom_interface
+[46.394s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/cmake/rosidl_cmake-extras.cmake
+[46.441s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/cmake/ament_cmake_export_dependencies-extras.cmake
+[46.488s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/cmake/ament_cmake_export_include_directories-extras.cmake
+[46.538s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/cmake/ament_cmake_export_libraries-extras.cmake
+[46.583s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/cmake/ament_cmake_export_targets-extras.cmake
+[46.635s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[46.694s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[46.741s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/cmake/custom_interfaceConfig.cmake
+[46.788s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/cmake/custom_interfaceConfig-version.cmake
+[46.847s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/package.xml
+[46.957s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/libcustom_interface__rosidl_generator_c.so
+[46.962s] -- Set non-toolchain portion of runtime path of "/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/libcustom_interface__rosidl_generator_c.so" to ""
+[46.963s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/libcustom_interface__rosidl_typesupport_fastrtps_c.so
+[46.968s] -- Set non-toolchain portion of runtime path of "/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/libcustom_interface__rosidl_typesupport_fastrtps_c.so" to ""
+[46.970s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/libcustom_interface__rosidl_typesupport_introspection_c.so
+[46.974s] -- Set non-toolchain portion of runtime path of "/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/libcustom_interface__rosidl_typesupport_introspection_c.so" to ""
+[46.974s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/libcustom_interface__rosidl_typesupport_c.so
+[46.977s] -- Set non-toolchain portion of runtime path of "/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/libcustom_interface__rosidl_typesupport_c.so" to ""
+[46.978s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/libcustom_interface__rosidl_typesupport_fastrtps_cpp.so
+[46.985s] -- Set non-toolchain portion of runtime path of "/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/libcustom_interface__rosidl_typesupport_fastrtps_cpp.so" to ""
+[46.986s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/libcustom_interface__rosidl_typesupport_introspection_cpp.so
+[46.992s] -- Set non-toolchain portion of runtime path of "/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/libcustom_interface__rosidl_typesupport_introspection_cpp.so" to ""
+[46.992s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/libcustom_interface__rosidl_typesupport_cpp.so
+[46.997s] -- Set non-toolchain portion of runtime path of "/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/libcustom_interface__rosidl_typesupport_cpp.so" to ""
+[47.411s] Listing '/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/python3.12/site-packages/custom_interface'...
+[47.411s] Compiling '/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/python3.12/site-packages/custom_interface/__init__.py'...
+[47.412s] Listing '/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/python3.12/site-packages/custom_interface/action'...
+[47.412s] Compiling '/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/python3.12/site-packages/custom_interface/action/__init__.py'...
+[47.412s] Compiling '/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/python3.12/site-packages/custom_interface/action/_autodock.py'...
+[47.412s] Listing '/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/python3.12/site-packages/custom_interface/msg'...
+[47.412s] Compiling '/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/python3.12/site-packages/custom_interface/msg/__init__.py'...
+[47.412s] Compiling '/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/python3.12/site-packages/custom_interface/msg/_initdock.py'...
+[47.456s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/libcustom_interface__rosidl_generator_py.so
+[47.458s] -- Set non-toolchain portion of runtime path of "/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/libcustom_interface__rosidl_generator_py.so" to ""
+[47.459s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/cmake/export_custom_interface__rosidl_generator_cExport.cmake
+[47.460s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/cmake/export_custom_interface__rosidl_generator_cExport-noconfig.cmake
+[47.460s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/cmake/export_custom_interface__rosidl_typesupport_fastrtps_cExport.cmake
+[47.465s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/cmake/export_custom_interface__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[47.471s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/cmake/custom_interface__rosidl_typesupport_introspection_cExport.cmake
+[47.477s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/cmake/custom_interface__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[47.485s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/cmake/custom_interface__rosidl_typesupport_cExport.cmake
+[47.494s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/cmake/custom_interface__rosidl_typesupport_cExport-noconfig.cmake
+[47.501s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/cmake/export_custom_interface__rosidl_generator_cppExport.cmake
+[47.509s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/cmake/export_custom_interface__rosidl_typesupport_fastrtps_cppExport.cmake
+[47.516s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/cmake/export_custom_interface__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[47.522s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/cmake/custom_interface__rosidl_typesupport_introspection_cppExport.cmake
+[47.528s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/cmake/custom_interface__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[47.534s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/cmake/custom_interface__rosidl_typesupport_cppExport.cmake
+[47.540s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/cmake/custom_interface__rosidl_typesupport_cppExport-noconfig.cmake
+[47.546s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/cmake/export_custom_interface__rosidl_generator_pyExport.cmake
+[47.551s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/cmake/export_custom_interface__rosidl_generator_pyExport-noconfig.cmake
+[47.574s] Invoked command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/custom_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool:/home/smr/workspaces/mini_amr/amrROS2_ws/install/python_pkg:/home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch:/home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_srvcli:/home/smr/workspaces/mini_amr/amrROS2_ws/install/delivery_robot_main_controller:/home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management:/home/smr/workspaces/mini_amr/amrROS2_ws/install/action_autodock:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake --install /home/smr/workspaces/mini_amr/amrROS2_ws/build/custom_interface

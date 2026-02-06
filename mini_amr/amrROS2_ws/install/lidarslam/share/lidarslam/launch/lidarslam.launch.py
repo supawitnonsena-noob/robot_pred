@@ -1,0 +1,1 @@
+/home/smr/workspaces/mini_amr/amrROS2_ws/src/lidarslam_ros2/lidarslam/launch/lidarslam.launch.py

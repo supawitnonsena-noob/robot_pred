@@ -1,0 +1,1 @@
+/home/smr/workspaces/mini_amr/amrROS2_ws/src/autodock/dock_lidar/include/dock_lidar/dock_candidate.h

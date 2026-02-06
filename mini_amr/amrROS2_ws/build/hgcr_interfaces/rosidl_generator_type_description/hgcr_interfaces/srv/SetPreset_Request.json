@@ -1,0 +1,36 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "hgcr_interfaces/srv/SetPreset_Request",
+      "fields": [
+        {
+          "name": "preset_id",
+          "type": {
+            "type_id": 6,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        },
+        {
+          "name": "name",
+          "type": {
+            "type_id": 17,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "hgcr_interfaces/srv/SetPreset_Request",
+      "hash_string": "RIHS01_9d1784b388e3e146083caa298a023861c40badd9ac61e5224a185b4eb7509a52"
+    }
+  ]
+}

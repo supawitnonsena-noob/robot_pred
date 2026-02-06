@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "hgcr_interfaces__py",
+		"source" : "/home/smr/workspaces/mini_amr/amrROS2_ws/build/hgcr_interfaces/hgcr_interfaces__py"
+	}
+}

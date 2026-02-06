@@ -1,0 +1,1 @@
+/home/smr/workspaces/mini_amr/amrROS2_ws/build/description/ament_cmake_core/descriptionConfig.cmake

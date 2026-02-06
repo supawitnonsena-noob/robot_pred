@@ -1,0 +1,1 @@
+/home/smr/workspaces/mini_amr/amrROS2_ws/build/libros2qt/ament_cmake_environment_hooks/local_setup.zsh

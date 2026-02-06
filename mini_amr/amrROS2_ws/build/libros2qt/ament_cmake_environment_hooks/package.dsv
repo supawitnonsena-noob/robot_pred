@@ -1,0 +1,4 @@
+source;share/libros2qt/local_setup.bash
+source;share/libros2qt/local_setup.dsv
+source;share/libros2qt/local_setup.sh
+source;share/libros2qt/local_setup.zsh

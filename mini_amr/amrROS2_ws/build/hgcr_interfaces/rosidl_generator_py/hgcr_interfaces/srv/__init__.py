@@ -1,0 +1,16 @@
+from hgcr_interfaces.srv._rotate import Rotate  # noqa: F401
+from hgcr_interfaces.srv._rotate import Rotate_Event  # noqa: F401
+from hgcr_interfaces.srv._rotate import Rotate_Request  # noqa: F401
+from hgcr_interfaces.srv._rotate import Rotate_Response  # noqa: F401
+from hgcr_interfaces.srv._set_holding_regs import SetHoldingRegs  # noqa: F401
+from hgcr_interfaces.srv._set_holding_regs import SetHoldingRegs_Event  # noqa: F401
+from hgcr_interfaces.srv._set_holding_regs import SetHoldingRegs_Request  # noqa: F401
+from hgcr_interfaces.srv._set_holding_regs import SetHoldingRegs_Response  # noqa: F401
+from hgcr_interfaces.srv._set_preset import SetPreset  # noqa: F401
+from hgcr_interfaces.srv._set_preset import SetPreset_Event  # noqa: F401
+from hgcr_interfaces.srv._set_preset import SetPreset_Request  # noqa: F401
+from hgcr_interfaces.srv._set_preset import SetPreset_Response  # noqa: F401
+from hgcr_interfaces.srv._set_rotate_speed import SetRotateSpeed  # noqa: F401
+from hgcr_interfaces.srv._set_rotate_speed import SetRotateSpeed_Event  # noqa: F401
+from hgcr_interfaces.srv._set_rotate_speed import SetRotateSpeed_Request  # noqa: F401
+from hgcr_interfaces.srv._set_rotate_speed import SetRotateSpeed_Response  # noqa: F401

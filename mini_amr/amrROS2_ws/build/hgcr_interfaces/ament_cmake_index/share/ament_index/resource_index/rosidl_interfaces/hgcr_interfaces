@@ -1,0 +1,16 @@
+action/GotoPreset.action
+action/GotoPreset.idl
+action/PTZRelativeMove.action
+action/PTZRelativeMove.idl
+action/RotateToPose.action
+action/RotateToPose.idl
+msg/ModbusHoldingRegs.idl
+msg/ModbusHoldingRegs.msg
+srv/Rotate.idl
+srv/Rotate.srv
+srv/SetHoldingRegs.idl
+srv/SetHoldingRegs.srv
+srv/SetPreset.idl
+srv/SetPreset.srv
+srv/SetRotateSpeed.idl
+srv/SetRotateSpeed.srv

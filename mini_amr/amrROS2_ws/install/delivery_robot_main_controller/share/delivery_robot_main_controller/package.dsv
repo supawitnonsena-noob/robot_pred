@@ -1,0 +1,9 @@
+source;share/delivery_robot_main_controller/hook/pythonpath.ps1
+source;share/delivery_robot_main_controller/hook/pythonpath.dsv
+source;share/delivery_robot_main_controller/hook/pythonpath.sh
+source;share/delivery_robot_main_controller/hook/ament_prefix_path.ps1
+source;share/delivery_robot_main_controller/hook/ament_prefix_path.dsv
+source;share/delivery_robot_main_controller/hook/ament_prefix_path.sh
+source;../../build/delivery_robot_main_controller/share/delivery_robot_main_controller/hook/pythonpath_develop.ps1
+source;../../build/delivery_robot_main_controller/share/delivery_robot_main_controller/hook/pythonpath_develop.dsv
+source;../../build/delivery_robot_main_controller/share/delivery_robot_main_controller/hook/pythonpath_develop.sh

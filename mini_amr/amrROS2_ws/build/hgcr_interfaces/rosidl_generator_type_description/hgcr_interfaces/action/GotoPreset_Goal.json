@@ -1,0 +1,26 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "hgcr_interfaces/action/GotoPreset_Goal",
+      "fields": [
+        {
+          "name": "preset_id",
+          "type": {
+            "type_id": 6,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "hgcr_interfaces/action/GotoPreset_Goal",
+      "hash_string": "RIHS01_648dbd5d6fa999a9c7a99da3f9459798e12c641eb30be0affbe05d88c2854a90"
+    }
+  ]
+}

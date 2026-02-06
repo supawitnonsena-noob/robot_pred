@@ -1,0 +1,88 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-RELEASE-d2d9ce26a46a936493dc.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "RELEASE",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "ndt_omp_ros2",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "align::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-align-RELEASE-bba87043ee6875ece4e6.json",
+					"name" : "align",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ndt_omp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ndt_omp-RELEASE-172c1204fc12009c60b7.json",
+					"name" : "ndt_omp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ndt_omp_ros2_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ndt_omp_ros2_uninstall-RELEASE-2ee87d51e9109da2a0c6.json",
+					"name" : "ndt_omp_ros2_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-RELEASE-1443269300cd681402bf.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/smr/workspaces/mini_amr/amrROS2_ws/build/ndt_omp_ros2",
+		"source" : "/home/smr/workspaces/mini_amr/amrROS2_ws/src/lidarslam_ros2/Thirdparty/ndt_omp_ros2"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

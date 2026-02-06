@@ -1,0 +1,18 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from hgcr_interfaces/action/RotateToPose.action
+// generated code does not contain a copyright notice
+
+
+module hgcr_interfaces {
+  module action {
+    struct RotateToPose_Goal {
+      int32 pose;
+    };
+    struct RotateToPose_Result {
+      string result;
+    };
+    struct RotateToPose_Feedback {
+      string status;
+    };
+  };
+};

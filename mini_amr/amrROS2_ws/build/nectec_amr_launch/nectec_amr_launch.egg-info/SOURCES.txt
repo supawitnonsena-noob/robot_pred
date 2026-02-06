@@ -1,0 +1,14 @@
+package.xml
+setup.cfg
+setup.py
+launch/amcl_sequential_launch.py
+launch/mapping_sequential_launch.py
+launch/sequential_launch.py
+nectec_amr_launch/__init__.py
+nectec_amr_launch.egg-info/PKG-INFO
+nectec_amr_launch.egg-info/SOURCES.txt
+nectec_amr_launch.egg-info/dependency_links.txt
+nectec_amr_launch.egg-info/requires.txt
+nectec_amr_launch.egg-info/top_level.txt
+nectec_amr_launch.egg-info/zip-safe
+resource/nectec_amr_launch

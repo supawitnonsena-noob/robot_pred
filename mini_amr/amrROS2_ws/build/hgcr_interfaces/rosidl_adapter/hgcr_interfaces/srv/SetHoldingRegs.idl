@@ -1,0 +1,17 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from hgcr_interfaces/srv/SetHoldingRegs.srv
+// generated code does not contain a copyright notice
+
+
+module hgcr_interfaces {
+  module srv {
+    struct SetHoldingRegs_Request {
+      int32 address;
+
+      int32 value;
+    };
+    struct SetHoldingRegs_Response {
+      string result;
+    };
+  };
+};

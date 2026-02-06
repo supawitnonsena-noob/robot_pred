@@ -1,0 +1,1 @@
+/home/smr/workspaces/mini_amr/amrROS2_ws/build/hgcr_interfaces/rosidl_typesupport_introspection_c/hgcr_interfaces/srv/detail/set_preset__rosidl_typesupport_introspection_c.h

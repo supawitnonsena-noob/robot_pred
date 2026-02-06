@@ -1,0 +1,56 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "hgcr_interfaces/action/PTZRelativeMove_GetResult_Response",
+      "fields": [
+        {
+          "name": "status",
+          "type": {
+            "type_id": 2,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        },
+        {
+          "name": "result",
+          "type": {
+            "type_id": 1,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": "hgcr_interfaces/action/PTZRelativeMove_Result"
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": [
+      {
+        "type_name": "hgcr_interfaces/action/PTZRelativeMove_Result",
+        "fields": [
+          {
+            "name": "result",
+            "type": {
+              "type_id": 17,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          }
+        ]
+      }
+    ]
+  },
+  "type_hashes": [
+    {
+      "type_name": "hgcr_interfaces/action/PTZRelativeMove_GetResult_Response",
+      "hash_string": "RIHS01_916a3c9baea3cac65a5a54dca95b172b04cf4a2d87f5b701ff0223b8edb74259"
+    },
+    {
+      "type_name": "hgcr_interfaces/action/PTZRelativeMove_Result",
+      "hash_string": "RIHS01_6dd06a372bda2508bdc59b126093bfe882a1099b646b14eee70e8e889f4ca685"
+    }
+  ]
+}
