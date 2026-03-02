@@ -4,10 +4,10 @@
 
 #include <string.h>
 
-#include "hgcr_interfaces/srv/detail/set_rotate_speed__type_support.h"
-#include "hgcr_interfaces/srv/detail/set_rotate_speed__struct.h"
 #include "hgcr_interfaces/srv/detail/set_rotate_speed__functions.h"
+#include "hgcr_interfaces/srv/detail/set_rotate_speed__type_support.h"
 #include "rosidl_typesupport_interface/macros.h"
+#include "hgcr_interfaces/srv/detail/set_rotate_speed__struct.h"
 
 #ifdef __cplusplus
 extern "C"

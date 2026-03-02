@@ -1,1 +1,17 @@
-/home/smr/workspaces/mini_amr/amrROS2_ws/build/hgcr_interfaces/rosidl_adapter/hgcr_interfaces/srv/Rotate.idl
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from hgcr_interfaces/srv/Rotate.srv
+// generated code does not contain a copyright notice
+
+
+module hgcr_interfaces {
+  module srv {
+    struct Rotate_Request {
+      int32 pose;
+
+      int32 direction;
+    };
+    struct Rotate_Response {
+      string result;
+    };
+  };
+};

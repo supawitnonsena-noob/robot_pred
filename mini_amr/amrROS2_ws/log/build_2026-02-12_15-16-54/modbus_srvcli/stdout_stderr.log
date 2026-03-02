@@ -1,0 +1,15 @@
+running develop
+running egg_info
+writing modbus_srvcli.egg-info/PKG-INFO
+writing dependency_links to modbus_srvcli.egg-info/dependency_links.txt
+writing entry points to modbus_srvcli.egg-info/entry_points.txt
+writing requirements to modbus_srvcli.egg-info/requires.txt
+writing top-level names to modbus_srvcli.egg-info/top_level.txt
+reading manifest file 'modbus_srvcli.egg-info/SOURCES.txt'
+writing manifest file 'modbus_srvcli.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_srvcli/lib/python3.12/site-packages/modbus-srvcli.egg-link (link to .)
+Installing client script to /home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_srvcli/lib/modbus_srvcli
+
+Installed /home/smr/workspaces/mini_amr/amrROS2_ws/build/modbus_srvcli
+running symlink_data

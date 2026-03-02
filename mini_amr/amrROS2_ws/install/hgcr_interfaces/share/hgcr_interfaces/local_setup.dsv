@@ -1,1 +1,4 @@
-/home/smr/workspaces/mini_amr/amrROS2_ws/build/hgcr_interfaces/ament_cmake_environment_hooks/local_setup.dsv
+source;share/hgcr_interfaces/environment/ament_prefix_path.sh
+source;share/hgcr_interfaces/environment/library_path.sh
+source;share/hgcr_interfaces/environment/path.sh
+source;share/hgcr_interfaces/environment/pythonpath.sh

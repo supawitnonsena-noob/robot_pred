@@ -1,1 +1,3 @@
-/home/smr/workspaces/mini_amr/amrROS2_ws/src/hgcr_interfaces/srv/SetRotateSpeed.srv
+int32 speed 
+---
+string result

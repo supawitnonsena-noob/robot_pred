@@ -4,10 +4,10 @@
 
 #include <string.h>
 
-#include "hgcr_interfaces/action/detail/goto_preset__type_support.h"
-#include "rosidl_typesupport_interface/macros.h"
-#include "hgcr_interfaces/action/detail/goto_preset__functions.h"
 #include "hgcr_interfaces/action/detail/goto_preset__struct.h"
+#include "rosidl_typesupport_interface/macros.h"
+#include "hgcr_interfaces/action/detail/goto_preset__type_support.h"
+#include "hgcr_interfaces/action/detail/goto_preset__functions.h"
 
 #ifdef __cplusplus
 extern "C"

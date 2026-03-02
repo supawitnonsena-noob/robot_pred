@@ -1,1 +1,10 @@
-/home/smr/workspaces/mini_amr/amrROS2_ws/src/autodock/custom_interface/action/Autodock.action
+# Request
+bool is_dock
+---
+# Result
+bool success
+string message
+---
+# Feedback
+int32 step
+std_msgs/String text

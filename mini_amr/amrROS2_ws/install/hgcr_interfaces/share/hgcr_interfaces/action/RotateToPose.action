@@ -1,1 +1,5 @@
-/home/smr/workspaces/mini_amr/amrROS2_ws/src/hgcr_interfaces/action/RotateToPose.action
+int32 pose 
+---
+string result
+---
+string status

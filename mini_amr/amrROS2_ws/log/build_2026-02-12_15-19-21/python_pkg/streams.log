@@ -1,0 +1,18 @@
+[1.965s] Invoking command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/python_pkg': PYTHONPATH=/home/smr/workspaces/mini_amr/amrROS2_ws/build/python_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/smr/workspaces/mini_amr/amrROS2_ws/install/python_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/smr/workspaces/mini_amr/amrROS2_ws/build/python_pkg/build --no-deps symlink_data
+[2.453s] running develop
+[2.732s] running egg_info
+[2.758s] writing python_pkg.egg-info/PKG-INFO
+[2.759s] writing dependency_links to python_pkg.egg-info/dependency_links.txt
+[2.760s] writing entry points to python_pkg.egg-info/entry_points.txt
+[2.760s] writing requirements to python_pkg.egg-info/requires.txt
+[2.761s] writing top-level names to python_pkg.egg-info/top_level.txt
+[2.817s] reading manifest file 'python_pkg.egg-info/SOURCES.txt'
+[2.818s] writing manifest file 'python_pkg.egg-info/SOURCES.txt'
+[2.848s] running build_ext
+[2.849s] Creating /home/smr/workspaces/mini_amr/amrROS2_ws/install/python_pkg/lib/python3.12/site-packages/python-pkg.egg-link (link to .)
+[2.849s] Installing cmd_vel_pub script to /home/smr/workspaces/mini_amr/amrROS2_ws/install/python_pkg/lib/python_pkg
+[2.850s] Installing ip_publisher script to /home/smr/workspaces/mini_amr/amrROS2_ws/install/python_pkg/lib/python_pkg
+[2.851s] 
+[2.851s] Installed /home/smr/workspaces/mini_amr/amrROS2_ws/build/python_pkg
+[2.852s] running symlink_data
+[2.968s] Invoked command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/python_pkg' returned '0': PYTHONPATH=/home/smr/workspaces/mini_amr/amrROS2_ws/build/python_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/smr/workspaces/mini_amr/amrROS2_ws/install/python_pkg/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/smr/workspaces/mini_amr/amrROS2_ws/build/python_pkg/build --no-deps symlink_data

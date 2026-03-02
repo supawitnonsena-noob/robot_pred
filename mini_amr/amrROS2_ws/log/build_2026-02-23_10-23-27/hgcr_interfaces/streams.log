@@ -1,0 +1,251 @@
+[0.072s] Invoking command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/hgcr_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake --build /home/smr/workspaces/mini_amr/amrROS2_ws/build/hgcr_interfaces -- -j8 -l8
+[0.997s] [  0%] Built target ament_cmake_python_symlink_hgcr_interfaces
+[0.998s] [  1%] Built target hgcr_interfaces__rosidl_generator_type_description
+[0.998s] [  1%] Built target hgcr_interfaces__cpp
+[0.998s] [ 26%] Built target hgcr_interfaces__rosidl_generator_c
+[0.998s] [ 36%] Built target hgcr_interfaces__rosidl_typesupport_fastrtps_c
+[0.998s] [ 46%] Built target hgcr_interfaces__rosidl_typesupport_fastrtps_cpp
+[0.998s] [ 56%] Built target hgcr_interfaces__rosidl_typesupport_c
+[0.998s] [ 65%] Built target hgcr_interfaces__rosidl_typesupport_introspection_c
+[0.998s] [ 74%] Built target hgcr_interfaces__rosidl_typesupport_cpp
+[0.998s] [ 84%] Built target hgcr_interfaces__rosidl_typesupport_introspection_cpp
+[0.998s] [ 84%] Built target hgcr_interfaces
+[0.999s] running egg_info
+[0.999s] writing hgcr_interfaces.egg-info/PKG-INFO
+[0.999s] writing dependency_links to hgcr_interfaces.egg-info/dependency_links.txt
+[0.999s] writing top-level names to hgcr_interfaces.egg-info/top_level.txt
+[0.999s] [ 85%] Built target hgcr_interfaces__py
+[0.999s] reading manifest file 'hgcr_interfaces.egg-info/SOURCES.txt'
+[0.999s] writing manifest file 'hgcr_interfaces.egg-info/SOURCES.txt'
+[0.999s] [ 94%] Built target hgcr_interfaces__rosidl_generator_py
+[1.062s] [ 96%] Built target hgcr_interfaces_s__rosidl_typesupport_fastrtps_c
+[1.062s] [ 96%] Built target ament_cmake_python_build_hgcr_interfaces_egg
+[1.068s] [ 98%] Built target hgcr_interfaces_s__rosidl_typesupport_c
+[1.086s] [100%] Built target hgcr_interfaces_s__rosidl_typesupport_introspection_c
+[1.137s] Invoked command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/hgcr_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake --build /home/smr/workspaces/mini_amr/amrROS2_ws/build/hgcr_interfaces -- -j8 -l8
+[1.193s] Invoking command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/hgcr_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake --install /home/smr/workspaces/mini_amr/amrROS2_ws/build/hgcr_interfaces
+[1.262s] -- Install configuration: ""
+[1.263s] -- Execute custom install script
+[1.264s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/ament_index/resource_index/rosidl_interfaces/hgcr_interfaces
+[1.264s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/msg/ModbusHoldingRegs.json
+[1.268s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/action/GotoPreset.json
+[1.270s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/action/PTZRelativeMove.json
+[1.272s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/action/RotateToPose.json
+[1.273s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/srv/SetPreset.json
+[1.274s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/srv/Rotate.json
+[1.275s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/srv/SetRotateSpeed.json
+[1.275s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/srv/SetHoldingRegs.json
+[1.277s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/goto_preset__functions.h
+[1.278s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/goto_preset__struct.h
+[1.279s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/goto_preset__type_support.h
+[1.280s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/ptz_relative_move__functions.h
+[1.281s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/ptz_relative_move__struct.h
+[1.281s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/ptz_relative_move__type_support.h
+[1.282s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/rotate_to_pose__functions.h
+[1.283s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/rotate_to_pose__struct.h
+[1.284s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/rotate_to_pose__type_support.h
+[1.285s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/goto_preset.h
+[1.286s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/ptz_relative_move.h
+[1.289s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/rotate_to_pose.h
+[1.289s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/msg/detail/modbus_holding_regs__functions.h
+[1.290s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/msg/detail/modbus_holding_regs__struct.h
+[1.290s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/msg/detail/modbus_holding_regs__type_support.h
+[1.294s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/msg/modbus_holding_regs.h
+[1.294s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/msg/rosidl_generator_c__visibility_control.h
+[1.294s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/rotate__functions.h
+[1.294s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/rotate__struct.h
+[1.294s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/rotate__type_support.h
+[1.294s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_holding_regs__functions.h
+[1.295s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_holding_regs__struct.h
+[1.295s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_holding_regs__type_support.h
+[1.295s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_preset__functions.h
+[1.295s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_preset__struct.h
+[1.295s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_preset__type_support.h
+[1.295s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_rotate_speed__functions.h
+[1.295s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_rotate_speed__struct.h
+[1.295s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_rotate_speed__type_support.h
+[1.296s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/rotate.h
+[1.296s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/set_holding_regs.h
+[1.296s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/set_preset.h
+[1.296s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/set_rotate_speed.h
+[1.296s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/environment/library_path.sh
+[1.297s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/environment/library_path.dsv
+[1.297s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/goto_preset__rosidl_typesupport_fastrtps_c.h
+[1.297s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/ptz_relative_move__rosidl_typesupport_fastrtps_c.h
+[1.298s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/rotate_to_pose__rosidl_typesupport_fastrtps_c.h
+[1.298s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/msg/detail/modbus_holding_regs__rosidl_typesupport_fastrtps_c.h
+[1.299s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[1.299s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/rotate__rosidl_typesupport_fastrtps_c.h
+[1.299s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_holding_regs__rosidl_typesupport_fastrtps_c.h
+[1.300s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_preset__rosidl_typesupport_fastrtps_c.h
+[1.301s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_rotate_speed__rosidl_typesupport_fastrtps_c.h
+[1.301s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/goto_preset__rosidl_typesupport_introspection_c.h
+[1.302s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/ptz_relative_move__rosidl_typesupport_introspection_c.h
+[1.302s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/rotate_to_pose__rosidl_typesupport_introspection_c.h
+[1.303s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/msg/detail/modbus_holding_regs__rosidl_typesupport_introspection_c.h
+[1.303s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[1.304s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/rotate__rosidl_typesupport_introspection_c.h
+[1.304s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_holding_regs__rosidl_typesupport_introspection_c.h
+[1.305s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_preset__rosidl_typesupport_introspection_c.h
+[1.305s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_rotate_speed__rosidl_typesupport_introspection_c.h
+[1.306s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/goto_preset__builder.hpp
+[1.306s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/goto_preset__struct.hpp
+[1.307s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/goto_preset__traits.hpp
+[1.307s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/goto_preset__type_support.hpp
+[1.308s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/ptz_relative_move__builder.hpp
+[1.308s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/ptz_relative_move__struct.hpp
+[1.309s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/ptz_relative_move__traits.hpp
+[1.309s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/ptz_relative_move__type_support.hpp
+[1.310s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/rotate_to_pose__builder.hpp
+[1.310s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/rotate_to_pose__struct.hpp
+[1.310s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/rotate_to_pose__traits.hpp
+[1.310s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/rotate_to_pose__type_support.hpp
+[1.310s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/goto_preset.hpp
+[1.310s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/ptz_relative_move.hpp
+[1.311s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/rotate_to_pose.hpp
+[1.311s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/msg/detail/modbus_holding_regs__builder.hpp
+[1.311s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/msg/detail/modbus_holding_regs__struct.hpp
+[1.311s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/msg/detail/modbus_holding_regs__traits.hpp
+[1.312s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/msg/detail/modbus_holding_regs__type_support.hpp
+[1.312s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/msg/modbus_holding_regs.hpp
+[1.312s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[1.312s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/rotate__builder.hpp
+[1.312s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/rotate__struct.hpp
+[1.312s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/rotate__traits.hpp
+[1.312s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/rotate__type_support.hpp
+[1.312s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_holding_regs__builder.hpp
+[1.312s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_holding_regs__struct.hpp
+[1.313s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_holding_regs__traits.hpp
+[1.313s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_holding_regs__type_support.hpp
+[1.313s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_preset__builder.hpp
+[1.313s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_preset__struct.hpp
+[1.314s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_preset__traits.hpp
+[1.314s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_preset__type_support.hpp
+[1.314s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_rotate_speed__builder.hpp
+[1.314s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_rotate_speed__struct.hpp
+[1.314s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_rotate_speed__traits.hpp
+[1.314s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_rotate_speed__type_support.hpp
+[1.314s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/rotate.hpp
+[1.314s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/set_holding_regs.hpp
+[1.314s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/set_preset.hpp
+[1.315s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/set_rotate_speed.hpp
+[1.315s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/goto_preset__rosidl_typesupport_fastrtps_cpp.hpp
+[1.315s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/ptz_relative_move__rosidl_typesupport_fastrtps_cpp.hpp
+[1.315s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/rotate_to_pose__rosidl_typesupport_fastrtps_cpp.hpp
+[1.315s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/msg/detail/modbus_holding_regs__rosidl_typesupport_fastrtps_cpp.hpp
+[1.315s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[1.315s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/rotate__rosidl_typesupport_fastrtps_cpp.hpp
+[1.315s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_holding_regs__rosidl_typesupport_fastrtps_cpp.hpp
+[1.316s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_preset__rosidl_typesupport_fastrtps_cpp.hpp
+[1.316s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_rotate_speed__rosidl_typesupport_fastrtps_cpp.hpp
+[1.316s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/goto_preset__rosidl_typesupport_introspection_cpp.hpp
+[1.316s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/ptz_relative_move__rosidl_typesupport_introspection_cpp.hpp
+[1.317s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/action/detail/rotate_to_pose__rosidl_typesupport_introspection_cpp.hpp
+[1.317s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/msg/detail/modbus_holding_regs__rosidl_typesupport_introspection_cpp.hpp
+[1.317s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/rotate__rosidl_typesupport_introspection_cpp.hpp
+[1.317s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_holding_regs__rosidl_typesupport_introspection_cpp.hpp
+[1.317s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_preset__rosidl_typesupport_introspection_cpp.hpp
+[1.317s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/include/hgcr_interfaces/hgcr_interfaces/srv/detail/set_rotate_speed__rosidl_typesupport_introspection_cpp.hpp
+[1.317s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/environment/pythonpath.sh
+[1.317s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/environment/pythonpath.dsv
+[1.318s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces-0.0.0-py3.12.egg-info/PKG-INFO
+[1.318s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces-0.0.0-py3.12.egg-info/SOURCES.txt
+[1.318s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces-0.0.0-py3.12.egg-info/dependency_links.txt
+[1.318s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces-0.0.0-py3.12.egg-info/top_level.txt
+[1.318s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/__init__.py
+[1.318s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/_hgcr_interfaces_s.ep.rosidl_typesupport_c.c
+[1.318s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/_hgcr_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[1.318s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/_hgcr_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[1.318s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/action/__init__.py
+[1.319s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/action/_goto_preset.py
+[1.319s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/action/_goto_preset_s.c
+[1.319s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/action/_ptz_relative_move.py
+[1.319s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/action/_ptz_relative_move_s.c
+[1.319s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/action/_rotate_to_pose.py
+[1.319s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/action/_rotate_to_pose_s.c
+[1.320s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/hgcr_interfaces_s__rosidl_typesupport_c.so
+[1.321s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/hgcr_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[1.321s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/hgcr_interfaces_s__rosidl_typesupport_introspection_c.so
+[1.321s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/msg/__init__.py
+[1.321s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/msg/_modbus_holding_regs.py
+[1.321s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/msg/_modbus_holding_regs_s.c
+[1.321s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/srv/__init__.py
+[1.321s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/srv/_rotate.py
+[1.321s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/srv/_rotate_s.c
+[1.322s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/srv/_set_holding_regs.py
+[1.322s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/srv/_set_holding_regs_s.c
+[1.322s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/srv/_set_preset.py
+[1.323s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/srv/_set_preset_s.c
+[1.323s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/srv/_set_rotate_speed.py
+[1.323s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/srv/_set_rotate_speed_s.c
+[1.323s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/hgcr_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[1.323s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/hgcr_interfaces_s__rosidl_typesupport_introspection_c.so
+[1.323s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/hgcr_interfaces_s__rosidl_typesupport_c.so
+[1.323s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/msg/ModbusHoldingRegs.idl
+[1.323s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/action/GotoPreset.idl
+[1.324s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/action/PTZRelativeMove.idl
+[1.324s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/action/RotateToPose.idl
+[1.324s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/srv/SetPreset.idl
+[1.324s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/srv/Rotate.idl
+[1.324s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/srv/SetRotateSpeed.idl
+[1.324s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/srv/SetHoldingRegs.idl
+[1.324s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/msg/ModbusHoldingRegs.msg
+[1.324s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/action/GotoPreset.action
+[1.325s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/action/PTZRelativeMove.action
+[1.325s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/action/RotateToPose.action
+[1.325s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/srv/SetPreset.srv
+[1.325s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/srv/Rotate.srv
+[1.325s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/srv/SetRotateSpeed.srv
+[1.325s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/srv/SetHoldingRegs.srv
+[1.325s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/ament_index/resource_index/package_run_dependencies/hgcr_interfaces
+[1.325s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/ament_index/resource_index/parent_prefix_path/hgcr_interfaces
+[1.325s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/environment/ament_prefix_path.sh
+[1.326s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/environment/ament_prefix_path.dsv
+[1.326s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/environment/path.sh
+[1.326s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/environment/path.dsv
+[1.326s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/local_setup.bash
+[1.326s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/local_setup.sh
+[1.326s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/local_setup.zsh
+[1.326s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/local_setup.dsv
+[1.326s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/package.dsv
+[1.329s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/ament_index/resource_index/packages/hgcr_interfaces
+[1.329s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/rosidl_cmake-extras.cmake
+[1.329s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.329s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.330s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[1.330s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[1.330s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[1.330s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[1.330s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/hgcr_interfacesConfig.cmake
+[1.330s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/hgcr_interfacesConfig-version.cmake
+[1.331s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/package.xml
+[1.331s] -- Up-to-date: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/libhgcr_interfaces__rosidl_generator_c.so
+[1.332s] -- Up-to-date: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/libhgcr_interfaces__rosidl_typesupport_fastrtps_c.so
+[1.333s] -- Up-to-date: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/libhgcr_interfaces__rosidl_typesupport_introspection_c.so
+[1.334s] -- Up-to-date: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/libhgcr_interfaces__rosidl_typesupport_c.so
+[1.335s] -- Up-to-date: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/libhgcr_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[1.335s] -- Up-to-date: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/libhgcr_interfaces__rosidl_typesupport_introspection_cpp.so
+[1.336s] -- Up-to-date: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/libhgcr_interfaces__rosidl_typesupport_cpp.so
+[1.371s] Listing '/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces'...
+[1.371s] Listing '/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/action'...
+[1.371s] Listing '/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/msg'...
+[1.371s] Listing '/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages/hgcr_interfaces/srv'...
+[1.382s] -- Up-to-date: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/libhgcr_interfaces__rosidl_generator_py.so
+[1.383s] -- Up-to-date: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/export_hgcr_interfaces__rosidl_generator_cExport.cmake
+[1.384s] -- Up-to-date: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/export_hgcr_interfaces__rosidl_generator_cExport-noconfig.cmake
+[1.385s] -- Up-to-date: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/export_hgcr_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[1.386s] -- Up-to-date: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/export_hgcr_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[1.386s] -- Up-to-date: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/hgcr_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[1.387s] -- Up-to-date: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/hgcr_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[1.387s] -- Up-to-date: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/hgcr_interfaces__rosidl_typesupport_cExport.cmake
+[1.388s] -- Up-to-date: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/hgcr_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[1.389s] -- Up-to-date: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/export_hgcr_interfaces__rosidl_generator_cppExport.cmake
+[1.389s] -- Up-to-date: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/export_hgcr_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[1.390s] -- Up-to-date: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/export_hgcr_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[1.391s] -- Up-to-date: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/hgcr_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[1.392s] -- Up-to-date: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/hgcr_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[1.393s] -- Up-to-date: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/hgcr_interfaces__rosidl_typesupport_cppExport.cmake
+[1.394s] -- Up-to-date: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/hgcr_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[1.394s] -- Up-to-date: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/export_hgcr_interfaces__rosidl_generator_pyExport.cmake
+[1.395s] -- Up-to-date: /home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake/export_hgcr_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[1.826s] Invoked command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/hgcr_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake --install /home/smr/workspaces/mini_amr/amrROS2_ws/build/hgcr_interfaces

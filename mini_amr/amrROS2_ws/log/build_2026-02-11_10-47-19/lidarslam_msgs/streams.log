@@ -1,0 +1,230 @@
+[0.071s] Invoking command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake /home/smr/workspaces/mini_amr/amrROS2_ws/src/lidarslam_ros2/lidarslam_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs
+[0.798s] -- The C compiler identification is GNU 13.3.0
+[0.798s] -- The CXX compiler identification is GNU 13.3.0
+[0.798s] -- Detecting C compiler ABI info
+[0.855s] -- Detecting C compiler ABI info - done
+[0.883s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.884s] -- Detecting C compile features
+[0.885s] -- Detecting C compile features - done
+[0.918s] -- Detecting CXX compiler ABI info
+[1.163s] -- Detecting CXX compiler ABI info - done
+[1.200s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.202s] -- Detecting CXX compile features
+[1.204s] -- Detecting CXX compile features - done
+[1.228s] -- Found ament_cmake_auto: 2.5.4 (/opt/ros/jazzy/share/ament_cmake_auto/cmake)
+[1.767s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.944s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.467s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.583s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.782s] -- Found rosidl_adapter: 4.6.6 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[4.562s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[5.825s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[7.483s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[7.509s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[7.915s] -- Found PythonExtra: /usr/bin/python3  
+[9.169s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[9.365s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[9.545s] -- Added test 'copyright' to check source files copyright and LICENSE
+[9.558s] -- Added test 'lint_cmake' to check CMake code style
+[9.565s] -- Added test 'xmllint' to check XML markup files
+[9.589s] -- Configuring done (9.4s)
+[9.801s] -- Generating done (0.1s)
+[9.822s] -- Build files have been written to: /home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam_msgs
+[9.849s] Invoked command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake /home/smr/workspaces/mini_amr/amrROS2_ws/src/lidarslam_ros2/lidarslam_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs
+[9.849s] Invoking command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake --build /home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam_msgs -- -j8 -l8
+[11.325s] [  0%] Built target ament_cmake_python_symlink_lidarslam_msgs
+[11.326s] [  2%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[11.326s] running egg_info
+[11.336s] creating lidarslam_msgs.egg-info
+[11.336s] writing lidarslam_msgs.egg-info/PKG-INFO
+[11.336s] writing dependency_links to lidarslam_msgs.egg-info/dependency_links.txt
+[11.336s] writing top-level names to lidarslam_msgs.egg-info/top_level.txt
+[11.337s] writing manifest file 'lidarslam_msgs.egg-info/SOURCES.txt'
+[11.337s] reading manifest file 'lidarslam_msgs.egg-info/SOURCES.txt'
+[11.337s] writing manifest file 'lidarslam_msgs.egg-info/SOURCES.txt'
+[11.337s] [  2%] Built target ament_cmake_python_build_lidarslam_msgs_egg
+[11.522s] [  2%] Built target lidarslam_msgs__rosidl_generator_type_description
+[11.621s] [  4%] [34m[1mGenerating C code for ROS interfaces[0m
+[11.769s] [  6%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[12.608s] [  9%] [32mBuilding C object CMakeFiles/lidarslam_msgs__rosidl_generator_c.dir/rosidl_generator_c/lidarslam_msgs/msg/detail/sub_map__description.c.o[0m
+[12.653s] [ 11%] [32mBuilding C object CMakeFiles/lidarslam_msgs__rosidl_generator_c.dir/rosidl_generator_c/lidarslam_msgs/msg/detail/map_array__description.c.o[0m
+[12.671s] [ 15%] [32mBuilding C object CMakeFiles/lidarslam_msgs__rosidl_generator_c.dir/rosidl_generator_c/lidarslam_msgs/msg/detail/sub_map__functions.c.o[0m
+[12.676s] [ 13%] [32mBuilding C object CMakeFiles/lidarslam_msgs__rosidl_generator_c.dir/rosidl_generator_c/lidarslam_msgs/msg/detail/sub_map__type_support.c.o[0m
+[12.731s] [ 18%] [32mBuilding C object CMakeFiles/lidarslam_msgs__rosidl_generator_c.dir/rosidl_generator_c/lidarslam_msgs/msg/detail/map_array__functions.c.o[0m
+[12.761s] [ 20%] [32mBuilding C object CMakeFiles/lidarslam_msgs__rosidl_generator_c.dir/rosidl_generator_c/lidarslam_msgs/msg/detail/map_array__type_support.c.o[0m
+[13.169s] [ 20%] Built target lidarslam_msgs__cpp
+[13.238s] [ 22%] [32m[1mLinking C shared library liblidarslam_msgs__rosidl_generator_c.so[0m
+[13.551s] [ 22%] Built target lidarslam_msgs__rosidl_generator_c
+[13.613s] [ 25%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[13.631s] [ 29%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[13.638s] [ 31%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[13.639s] [ 31%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[13.642s] [ 34%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[13.680s] [ 36%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[14.713s] [ 38%] [32mBuilding CXX object CMakeFiles/lidarslam_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lidarslam_msgs/msg/detail/sub_map__type_support_c.cpp.o[0m
+[14.717s] [ 40%] [32mBuilding CXX object CMakeFiles/lidarslam_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/lidarslam_msgs/msg/detail/map_array__type_support_c.cpp.o[0m
+[15.045s] [ 43%] [32mBuilding CXX object CMakeFiles/lidarslam_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lidarslam_msgs/msg/detail/dds_fastrtps/sub_map__type_support.cpp.o[0m
+[15.081s] [ 45%] [32mBuilding CXX object CMakeFiles/lidarslam_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/lidarslam_msgs/msg/detail/dds_fastrtps/map_array__type_support.cpp.o[0m
+[15.562s] [ 47%] [32mBuilding C object CMakeFiles/lidarslam_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lidarslam_msgs/msg/detail/sub_map__type_support.c.o[0m
+[15.950s] [ 50%] [32mBuilding C object CMakeFiles/lidarslam_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/lidarslam_msgs/msg/detail/map_array__type_support.c.o[0m
+[16.154s] [ 52%] [32mBuilding CXX object CMakeFiles/lidarslam_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/lidarslam_msgs/msg/sub_map__type_support.cpp.o[0m
+[16.356s] [ 54%] [32m[1mLinking C shared library liblidarslam_msgs__rosidl_typesupport_introspection_c.so[0m
+[16.401s] [ 56%] [32mBuilding CXX object CMakeFiles/lidarslam_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lidarslam_msgs/msg/detail/sub_map__type_support.cpp.o[0m
+[16.526s] [ 59%] [32mBuilding CXX object CMakeFiles/lidarslam_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lidarslam_msgs/msg/sub_map__type_support.cpp.o[0m
+[16.553s] [ 61%] [32mBuilding CXX object CMakeFiles/lidarslam_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/lidarslam_msgs/msg/map_array__type_support.cpp.o[0m
+[16.915s] [ 63%] [32m[1mLinking CXX shared library liblidarslam_msgs__rosidl_typesupport_c.so[0m
+[16.923s] [ 63%] Built target lidarslam_msgs__rosidl_typesupport_introspection_c
+[17.008s] [ 65%] [32mBuilding CXX object CMakeFiles/lidarslam_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/lidarslam_msgs/msg/map_array__type_support.cpp.o[0m
+[17.419s] [ 65%] Built target lidarslam_msgs__rosidl_typesupport_c
+[17.533s] [ 68%] [32mBuilding CXX object CMakeFiles/lidarslam_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/lidarslam_msgs/msg/detail/map_array__type_support.cpp.o[0m
+[19.310s] [ 70%] [32m[1mLinking CXX shared library liblidarslam_msgs__rosidl_typesupport_cpp.so[0m
+[19.573s] [ 70%] Built target lidarslam_msgs__rosidl_typesupport_cpp
+[20.630s] [ 72%] [32m[1mLinking CXX shared library liblidarslam_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[20.756s] [ 75%] [32m[1mLinking CXX shared library liblidarslam_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[21.220s] [ 77%] [32m[1mLinking CXX shared library liblidarslam_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[21.638s] [ 77%] Built target lidarslam_msgs__rosidl_typesupport_fastrtps_c
+[21.910s] [ 77%] Built target lidarslam_msgs__rosidl_typesupport_fastrtps_cpp
+[22.365s] [ 77%] Built target lidarslam_msgs__rosidl_typesupport_introspection_cpp
+[22.564s] [ 77%] Built target lidarslam_msgs
+[22.772s] [ 79%] [34m[1mGenerating Python code for ROS interfaces[0m
+[25.797s] [ 79%] Built target lidarslam_msgs__py
+[25.905s] [ 81%] [32mBuilding C object CMakeFiles/lidarslam_msgs__rosidl_generator_py.dir/rosidl_generator_py/lidarslam_msgs/msg/_sub_map_s.c.o[0m
+[25.923s] [ 84%] [32mBuilding C object CMakeFiles/lidarslam_msgs__rosidl_generator_py.dir/rosidl_generator_py/lidarslam_msgs/msg/_map_array_s.c.o[0m
+[27.048s] [ 86%] [32m[1mLinking C shared library liblidarslam_msgs__rosidl_generator_py.so[0m
+[27.465s] [ 86%] Built target lidarslam_msgs__rosidl_generator_py
+[27.727s] [ 88%] [32mBuilding C object CMakeFiles/lidarslam_msgs_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/lidarslam_msgs/_lidarslam_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[27.730s] [ 90%] [32mBuilding C object CMakeFiles/lidarslam_msgs_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/lidarslam_msgs/_lidarslam_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[27.773s] [ 93%] [32mBuilding C object CMakeFiles/lidarslam_msgs_s__rosidl_typesupport_c.dir/rosidl_generator_py/lidarslam_msgs/_lidarslam_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[28.388s] [ 95%] [32m[1mLinking C shared module rosidl_generator_py/lidarslam_msgs/lidarslam_msgs_s__rosidl_typesupport_introspection_c.so[0m
+[28.683s] [ 95%] Built target lidarslam_msgs_s__rosidl_typesupport_introspection_c
+[28.869s] [ 97%] [32m[1mLinking C shared module rosidl_generator_py/lidarslam_msgs/lidarslam_msgs_s__rosidl_typesupport_c.so[0m
+[28.986s] [100%] [32m[1mLinking C shared module rosidl_generator_py/lidarslam_msgs/lidarslam_msgs_s__rosidl_typesupport_fastrtps_c.so[0m
+[29.192s] [100%] Built target lidarslam_msgs_s__rosidl_typesupport_c
+[29.358s] [100%] Built target lidarslam_msgs_s__rosidl_typesupport_fastrtps_c
+[29.468s] Invoked command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake --build /home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam_msgs -- -j8 -l8
+[29.469s] Invoking command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake --install /home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam_msgs
+[37.028s] -- Install configuration: ""
+[37.031s] -- Execute custom install script
+[37.035s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/ament_index/resource_index/rosidl_interfaces/lidarslam_msgs
+[37.041s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/msg/SubMap.json
+[37.041s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/msg/MapArray.json
+[37.041s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/map_array__functions.h
+[37.041s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/map_array__struct.h
+[37.043s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/map_array__type_support.h
+[37.044s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/sub_map__functions.h
+[37.045s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/sub_map__struct.h
+[37.046s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/sub_map__type_support.h
+[37.048s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/map_array.h
+[37.049s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/rosidl_generator_c__visibility_control.h
+[37.050s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/sub_map.h
+[37.052s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/environment/library_path.sh
+[37.054s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/environment/library_path.dsv
+[37.055s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/map_array__rosidl_typesupport_fastrtps_c.h
+[37.057s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/sub_map__rosidl_typesupport_fastrtps_c.h
+[37.058s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[37.059s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/map_array__rosidl_typesupport_introspection_c.h
+[37.060s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/sub_map__rosidl_typesupport_introspection_c.h
+[37.061s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[37.061s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/map_array__builder.hpp
+[37.068s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/map_array__struct.hpp
+[37.069s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/map_array__traits.hpp
+[37.070s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/map_array__type_support.hpp
+[37.070s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/sub_map__builder.hpp
+[37.070s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/sub_map__struct.hpp
+[37.073s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/sub_map__traits.hpp
+[37.073s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/sub_map__type_support.hpp
+[37.073s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/map_array.hpp
+[37.073s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[37.075s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/sub_map.hpp
+[37.075s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/map_array__rosidl_typesupport_fastrtps_cpp.hpp
+[37.075s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/sub_map__rosidl_typesupport_fastrtps_cpp.hpp
+[37.075s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[37.075s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/map_array__rosidl_typesupport_introspection_cpp.hpp
+[37.076s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/include/lidarslam_msgs/lidarslam_msgs/msg/detail/sub_map__rosidl_typesupport_introspection_cpp.hpp
+[37.076s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/environment/pythonpath.sh
+[37.076s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/environment/pythonpath.dsv
+[37.079s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/python3.12/site-packages/lidarslam_msgs-0.0.0-py3.12.egg-info/PKG-INFO
+[37.079s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/python3.12/site-packages/lidarslam_msgs-0.0.0-py3.12.egg-info/SOURCES.txt
+[37.079s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/python3.12/site-packages/lidarslam_msgs-0.0.0-py3.12.egg-info/dependency_links.txt
+[37.079s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/python3.12/site-packages/lidarslam_msgs-0.0.0-py3.12.egg-info/top_level.txt
+[37.079s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/python3.12/site-packages/lidarslam_msgs/__init__.py
+[37.080s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/python3.12/site-packages/lidarslam_msgs/_lidarslam_msgs_s.ep.rosidl_typesupport_c.c
+[37.080s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/python3.12/site-packages/lidarslam_msgs/_lidarslam_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[37.080s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/python3.12/site-packages/lidarslam_msgs/_lidarslam_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[37.083s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/python3.12/site-packages/lidarslam_msgs/lidarslam_msgs_s__rosidl_typesupport_c.so
+[37.083s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/python3.12/site-packages/lidarslam_msgs/lidarslam_msgs_s__rosidl_typesupport_fastrtps_c.so
+[37.083s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/python3.12/site-packages/lidarslam_msgs/lidarslam_msgs_s__rosidl_typesupport_introspection_c.so
+[37.083s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/python3.12/site-packages/lidarslam_msgs/msg/__init__.py
+[37.083s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/python3.12/site-packages/lidarslam_msgs/msg/_map_array.py
+[37.084s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/python3.12/site-packages/lidarslam_msgs/msg/_map_array_s.c
+[37.084s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/python3.12/site-packages/lidarslam_msgs/msg/_sub_map.py
+[37.084s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/python3.12/site-packages/lidarslam_msgs/msg/_sub_map_s.c
+[37.084s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/python3.12/site-packages/lidarslam_msgs/lidarslam_msgs_s__rosidl_typesupport_fastrtps_c.so
+[37.084s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/python3.12/site-packages/lidarslam_msgs/lidarslam_msgs_s__rosidl_typesupport_introspection_c.so
+[37.085s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/python3.12/site-packages/lidarslam_msgs/lidarslam_msgs_s__rosidl_typesupport_c.so
+[37.086s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/msg/SubMap.idl
+[37.086s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/msg/MapArray.idl
+[37.086s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/msg/SubMap.msg
+[37.087s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/msg/MapArray.msg
+[37.087s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/ament_index/resource_index/package_run_dependencies/lidarslam_msgs
+[37.088s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/ament_index/resource_index/parent_prefix_path/lidarslam_msgs
+[37.088s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/environment/ament_prefix_path.sh
+[37.088s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/environment/ament_prefix_path.dsv
+[37.088s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/environment/path.sh
+[37.088s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/environment/path.dsv
+[37.088s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/local_setup.bash
+[37.089s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/local_setup.sh
+[37.089s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/local_setup.zsh
+[37.089s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/local_setup.dsv
+[37.089s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/package.dsv
+[37.089s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/ament_index/resource_index/packages/lidarslam_msgs
+[37.089s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/cmake/rosidl_cmake-extras.cmake
+[37.093s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[37.093s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[37.094s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[37.094s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[37.094s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[37.094s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[37.094s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/cmake/lidarslam_msgsConfig.cmake
+[37.094s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/cmake/lidarslam_msgsConfig-version.cmake
+[37.096s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/package.xml
+[37.096s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/liblidarslam_msgs__rosidl_generator_c.so
+[37.096s] -- Set non-toolchain portion of runtime path of "/home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/liblidarslam_msgs__rosidl_generator_c.so" to ""
+[37.097s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/liblidarslam_msgs__rosidl_typesupport_fastrtps_c.so
+[37.098s] -- Set non-toolchain portion of runtime path of "/home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/liblidarslam_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[37.100s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/liblidarslam_msgs__rosidl_typesupport_introspection_c.so
+[37.100s] -- Set non-toolchain portion of runtime path of "/home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/liblidarslam_msgs__rosidl_typesupport_introspection_c.so" to ""
+[37.101s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/liblidarslam_msgs__rosidl_typesupport_c.so
+[37.101s] -- Set non-toolchain portion of runtime path of "/home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/liblidarslam_msgs__rosidl_typesupport_c.so" to ""
+[37.102s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/liblidarslam_msgs__rosidl_typesupport_fastrtps_cpp.so
+[37.103s] -- Set non-toolchain portion of runtime path of "/home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/liblidarslam_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[37.103s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/liblidarslam_msgs__rosidl_typesupport_introspection_cpp.so
+[37.104s] -- Set non-toolchain portion of runtime path of "/home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/liblidarslam_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[37.107s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/liblidarslam_msgs__rosidl_typesupport_cpp.so
+[37.109s] -- Set non-toolchain portion of runtime path of "/home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/liblidarslam_msgs__rosidl_typesupport_cpp.so" to ""
+[37.109s] Listing '/home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/python3.12/site-packages/lidarslam_msgs'...
+[37.110s] Compiling '/home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/python3.12/site-packages/lidarslam_msgs/__init__.py'...
+[37.113s] Listing '/home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/python3.12/site-packages/lidarslam_msgs/msg'...
+[37.113s] Compiling '/home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/python3.12/site-packages/lidarslam_msgs/msg/__init__.py'...
+[37.113s] Compiling '/home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/python3.12/site-packages/lidarslam_msgs/msg/_map_array.py'...
+[37.113s] Compiling '/home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/python3.12/site-packages/lidarslam_msgs/msg/_sub_map.py'...
+[37.114s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/liblidarslam_msgs__rosidl_generator_py.so
+[37.114s] -- Set non-toolchain portion of runtime path of "/home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/liblidarslam_msgs__rosidl_generator_py.so" to ""
+[37.115s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/cmake/export_lidarslam_msgs__rosidl_generator_cExport.cmake
+[37.117s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/cmake/export_lidarslam_msgs__rosidl_generator_cExport-noconfig.cmake
+[37.117s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/cmake/export_lidarslam_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[37.120s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/cmake/export_lidarslam_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[37.121s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/cmake/lidarslam_msgs__rosidl_typesupport_introspection_cExport.cmake
+[37.121s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/cmake/lidarslam_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[37.121s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/cmake/lidarslam_msgs__rosidl_typesupport_cExport.cmake
+[37.121s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/cmake/lidarslam_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[37.121s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/cmake/export_lidarslam_msgs__rosidl_generator_cppExport.cmake
+[37.122s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/cmake/export_lidarslam_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[37.123s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/cmake/export_lidarslam_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[37.127s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/cmake/lidarslam_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[37.129s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/cmake/lidarslam_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[37.130s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/cmake/lidarslam_msgs__rosidl_typesupport_cppExport.cmake
+[37.132s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/cmake/lidarslam_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[37.133s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/cmake/export_lidarslam_msgs__rosidl_generator_pyExport.cmake
+[37.135s] -- Installing: /home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/cmake/export_lidarslam_msgs__rosidl_generator_pyExport-noconfig.cmake
+[37.136s] Invoked command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake --install /home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam_msgs

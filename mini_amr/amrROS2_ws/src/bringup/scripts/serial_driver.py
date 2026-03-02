@@ -131,7 +131,7 @@ class SerialDriver(Node):
 
         # --- Odometry Section (Bytes 15-20) ---
         vx_raw, vy_raw, wz_raw = struct.unpack('<hhh', pkt[15:21])
-        vx = vx_raw / 1000.0
+        vx = (vx_raw / 1000.0)*1.0688
         vy = 0.0  # Differential Drive หุ่นสไลด์ข้างไม่ได้
         angular_scale = 1.0
         wz = (wz_raw / 1000.0)*-1.0
@@ -178,16 +178,28 @@ class SerialDriver(Node):
         for i in [0, 7, 14, 21, 28, 35]: t_cov[i] = 0.01
         odom.twist.covariance = t_cov
 
+        # 🔥 [NEW] แจ้งเตือนสถานะ Modbus หลุด/มอเตอร์หยุดทำงาน
+        drive_status = pkt[22]
+        if drive_status == 0:
+            # ใช้ throttle_duration_sec เพื่อไม่ให้ข้อความสแปมเต็มหน้าจอ (เตือนทุกๆ 2 วินาที)
+            self.get_logger().warn('⚠️ ALERT: Drive stopped or Modbus RS485 disconnected!', throttle_duration_sec=2.0)
+
         self.odom_pub.publish(odom)
 
     def cmd_vel_cb(self, msg: Twist):
         if self.ser is None or not self.ser.is_open: return
-        vx = int(msg.linear.x * 1000)
+        
+        # 🔥 [FIXED] ชดเชยความเร็วและนำตัวแปรที่ชดเชยแล้ว (linear_calibrated) ไปใช้จริง
+        linear_calibrated = msg.linear.x * 1.0688
+        vx = int(linear_calibrated * 1000) 
+        
         vy = int(msg.linear.y * 1000)
         wz = int(msg.angular.z * 1000)
+        
         payload = struct.pack('<hhh', vx, vy, wz)
         pkt = bytearray([0xFF, 0x01, 0x06, 0x01]) + payload
         pkt.append(sum(pkt) & 0xFF)
+        
         try:
             self.ser.write(pkt)
         except Exception:

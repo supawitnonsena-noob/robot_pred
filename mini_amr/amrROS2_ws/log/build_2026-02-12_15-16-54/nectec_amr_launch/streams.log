@@ -1,0 +1,15 @@
+[2.015s] Invoking command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/nectec_amr_launch': PYTHONPATH=/home/smr/workspaces/mini_amr/amrROS2_ws/build/nectec_amr_launch/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/smr/workspaces/mini_amr/amrROS2_ws/build/nectec_amr_launch/build --no-deps symlink_data
+[2.505s] running develop
+[2.780s] running egg_info
+[2.808s] writing nectec_amr_launch.egg-info/PKG-INFO
+[2.809s] writing dependency_links to nectec_amr_launch.egg-info/dependency_links.txt
+[2.810s] writing requirements to nectec_amr_launch.egg-info/requires.txt
+[2.812s] writing top-level names to nectec_amr_launch.egg-info/top_level.txt
+[2.862s] reading manifest file 'nectec_amr_launch.egg-info/SOURCES.txt'
+[2.863s] writing manifest file 'nectec_amr_launch.egg-info/SOURCES.txt'
+[2.889s] running build_ext
+[2.890s] Creating /home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch/lib/python3.12/site-packages/nectec-amr-launch.egg-link (link to .)
+[2.890s] 
+[2.891s] Installed /home/smr/workspaces/mini_amr/amrROS2_ws/build/nectec_amr_launch
+[2.891s] running symlink_data
+[2.982s] Invoked command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/nectec_amr_launch' returned '0': PYTHONPATH=/home/smr/workspaces/mini_amr/amrROS2_ws/build/nectec_amr_launch/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/smr/workspaces/mini_amr/amrROS2_ws/build/nectec_amr_launch/build --no-deps symlink_data

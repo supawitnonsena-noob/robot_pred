@@ -1,1 +1,1 @@
-/home/smr/workspaces/mini_amr/amrROS2_ws/build/navigation/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/navigation
+rclcpp;std_msgs;rviz2;nav2_bringup;ament_lint_auto;ament_lint_common

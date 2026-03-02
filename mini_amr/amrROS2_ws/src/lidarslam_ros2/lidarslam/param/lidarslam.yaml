@@ -1,7 +1,7 @@
 scan_matcher:
   ros__parameters:
     global_frame_id: "map"
-    robot_frame_id: "base_footprint"
+    robot_frame_id: "base_link"
     registration_method: "NDT"
     ndt_resolution: 1.0
     ndt_num_threads: 0

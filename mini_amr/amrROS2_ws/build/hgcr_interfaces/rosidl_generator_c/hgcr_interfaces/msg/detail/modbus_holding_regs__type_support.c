@@ -4,10 +4,10 @@
 
 #include <string.h>
 
-#include "hgcr_interfaces/msg/detail/modbus_holding_regs__struct.h"
-#include "hgcr_interfaces/msg/detail/modbus_holding_regs__type_support.h"
 #include "rosidl_typesupport_interface/macros.h"
+#include "hgcr_interfaces/msg/detail/modbus_holding_regs__type_support.h"
 #include "hgcr_interfaces/msg/detail/modbus_holding_regs__functions.h"
+#include "hgcr_interfaces/msg/detail/modbus_holding_regs__struct.h"
 
 #ifdef __cplusplus
 extern "C"

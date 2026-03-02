@@ -4,10 +4,10 @@
 
 #include <string.h>
 
-#include "hgcr_interfaces/action/detail/rotate_to_pose__struct.h"
-#include "hgcr_interfaces/action/detail/rotate_to_pose__type_support.h"
-#include "rosidl_typesupport_interface/macros.h"
 #include "hgcr_interfaces/action/detail/rotate_to_pose__functions.h"
+#include "rosidl_typesupport_interface/macros.h"
+#include "hgcr_interfaces/action/detail/rotate_to_pose__type_support.h"
+#include "hgcr_interfaces/action/detail/rotate_to_pose__struct.h"
 
 #ifdef __cplusplus
 extern "C"

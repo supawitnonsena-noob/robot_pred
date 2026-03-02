@@ -1,0 +1,31 @@
+[0.384s] Invoking command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/libros2qt': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake --build /home/smr/workspaces/mini_amr/amrROS2_ws/build/libros2qt -- -j8 -l8
+[0.769s] [  0%] Built target libros2qt_autogen_timestamp_deps
+[0.771s] [ 20%] Built target libros2qt_autogen
+[0.772s] [100%] Built target libros2qt
+[0.778s] Invoked command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/libros2qt' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake --build /home/smr/workspaces/mini_amr/amrROS2_ws/build/libros2qt -- -j8 -l8
+[0.780s] Invoking command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/libros2qt': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake --install /home/smr/workspaces/mini_amr/amrROS2_ws/build/libros2qt
+[0.825s] -- Install configuration: ""
+[0.833s] -- Execute custom install script
+[0.834s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/share/libros2qt/environment/library_path.sh
+[0.834s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/share/libros2qt/environment/library_path.dsv
+[0.835s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/include/libros2qt/qt_executor.h
+[0.835s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/share/ament_index/resource_index/package_run_dependencies/libros2qt
+[0.836s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/share/ament_index/resource_index/parent_prefix_path/libros2qt
+[0.836s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/share/libros2qt/environment/ament_prefix_path.sh
+[0.837s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/share/libros2qt/environment/ament_prefix_path.dsv
+[0.838s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/share/libros2qt/environment/path.sh
+[0.838s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/share/libros2qt/environment/path.dsv
+[0.838s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/share/libros2qt/local_setup.bash
+[0.838s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/share/libros2qt/local_setup.sh
+[0.839s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/share/libros2qt/local_setup.zsh
+[0.840s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/share/libros2qt/local_setup.dsv
+[0.841s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/share/libros2qt/package.dsv
+[0.949s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/share/ament_index/resource_index/packages/libros2qt
+[0.950s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/share/libros2qt/cmake/ament_cmake_export_targets-extras.cmake
+[0.950s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/share/libros2qt/cmake/libros2qtConfig.cmake
+[0.950s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/share/libros2qt/cmake/libros2qtConfig-version.cmake
+[0.950s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/share/libros2qt/package.xml
+[0.950s] -- Up-to-date: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/lib/liblibros2qt.so
+[0.950s] -- Up-to-date: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/share/libros2qt/cmake/export_libros2qtExport.cmake
+[0.950s] -- Up-to-date: /home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/share/libros2qt/cmake/export_libros2qtExport-noconfig.cmake
+[0.990s] Invoked command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/libros2qt' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake --install /home/smr/workspaces/mini_amr/amrROS2_ws/build/libros2qt

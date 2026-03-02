@@ -1,0 +1,17 @@
+[31mCMake Error at CMakeLists.txt:18 (find_package):
+  By not providing "Findlibros2qt.cmake" in CMAKE_MODULE_PATH this project
+  has asked CMake to find a package configuration file provided by
+  "libros2qt", but CMake did not find one.
+
+  Could not find a package configuration file provided by "libros2qt" with
+  any of the following names:
+
+    libros2qtConfig.cmake
+    libros2qt-config.cmake
+
+  Add the installation prefix of "libros2qt" to CMAKE_PREFIX_PATH or set
+  "libros2qt_DIR" to a directory containing one of the above files.  If
+  "libros2qt" provides a separate development package or SDK, be sure it has
+  been installed.
+
+[0m

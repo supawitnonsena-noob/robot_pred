@@ -1,1 +1,0 @@
-/home/smr/workspaces/mini_amr/amrROS2_ws/src/bringup/config/NOTE_USE_ONLY_bringup.yaml.MD

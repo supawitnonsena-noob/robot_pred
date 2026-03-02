@@ -1,0 +1,17 @@
+[1.297s] Invoking command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/robot_nav_tool': PYTHONPATH=/home/smr/workspaces/mini_amr/amrROS2_ws/build/robot_nav_tool/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/smr/workspaces/mini_amr/amrROS2_ws/build/robot_nav_tool/build --no-deps symlink_data
+[1.754s] running develop
+[2.011s] running egg_info
+[2.036s] writing robot_nav_tool.egg-info/PKG-INFO
+[2.037s] writing dependency_links to robot_nav_tool.egg-info/dependency_links.txt
+[2.037s] writing entry points to robot_nav_tool.egg-info/entry_points.txt
+[2.038s] writing requirements to robot_nav_tool.egg-info/requires.txt
+[2.038s] writing top-level names to robot_nav_tool.egg-info/top_level.txt
+[2.090s] reading manifest file 'robot_nav_tool.egg-info/SOURCES.txt'
+[2.091s] writing manifest file 'robot_nav_tool.egg-info/SOURCES.txt'
+[2.119s] running build_ext
+[2.121s] Creating /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool/lib/python3.12/site-packages/robot-nav-tool.egg-link (link to .)
+[2.122s] Installing nav_gui_bridge script to /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool/lib/robot_nav_tool
+[2.123s] 
+[2.124s] Installed /home/smr/workspaces/mini_amr/amrROS2_ws/build/robot_nav_tool
+[2.124s] running symlink_data
+[2.267s] Invoked command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/robot_nav_tool' returned '0': PYTHONPATH=/home/smr/workspaces/mini_amr/amrROS2_ws/build/robot_nav_tool/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/smr/workspaces/mini_amr/amrROS2_ws/build/robot_nav_tool/build --no-deps symlink_data

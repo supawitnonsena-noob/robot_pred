@@ -1,1 +1,16 @@
-/home/smr/workspaces/mini_amr/amrROS2_ws/build/hgcr_interfaces/ament_cmake_index/share/ament_index/resource_index/rosidl_interfaces/hgcr_interfaces
+action/GotoPreset.action
+action/GotoPreset.idl
+action/PTZRelativeMove.action
+action/PTZRelativeMove.idl
+action/RotateToPose.action
+action/RotateToPose.idl
+msg/ModbusHoldingRegs.idl
+msg/ModbusHoldingRegs.msg
+srv/Rotate.idl
+srv/Rotate.srv
+srv/SetHoldingRegs.idl
+srv/SetHoldingRegs.srv
+srv/SetPreset.idl
+srv/SetPreset.srv
+srv/SetRotateSpeed.idl
+srv/SetRotateSpeed.srv

@@ -1,1 +1,1 @@
-/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam_msgs/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/lidarslam_msgs
+std_msgs;geometry_msgs;sensor_msgs;rosidl_default_runtime;ament_lint_auto;ament_lint_common

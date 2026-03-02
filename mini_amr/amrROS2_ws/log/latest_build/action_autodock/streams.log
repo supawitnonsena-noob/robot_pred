@@ -1,0 +1,17 @@
+[2.337s] Invoking command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/action_autodock': PYTHONPATH=/home/smr/workspaces/mini_amr/amrROS2_ws/build/action_autodock/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/smr/workspaces/mini_amr/amrROS2_ws/install/action_autodock/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/smr/workspaces/mini_amr/amrROS2_ws/build/action_autodock/build --no-deps symlink_data
+[2.808s] running develop
+[3.065s] running egg_info
+[3.099s] writing action_autodock.egg-info/PKG-INFO
+[3.099s] writing dependency_links to action_autodock.egg-info/dependency_links.txt
+[3.100s] writing entry points to action_autodock.egg-info/entry_points.txt
+[3.101s] writing requirements to action_autodock.egg-info/requires.txt
+[3.101s] writing top-level names to action_autodock.egg-info/top_level.txt
+[3.160s] reading manifest file 'action_autodock.egg-info/SOURCES.txt'
+[3.161s] writing manifest file 'action_autodock.egg-info/SOURCES.txt'
+[3.191s] running build_ext
+[3.192s] Creating /home/smr/workspaces/mini_amr/amrROS2_ws/install/action_autodock/lib/python3.12/site-packages/action-autodock.egg-link (link to .)
+[3.192s] Installing autodock_action_server script to /home/smr/workspaces/mini_amr/amrROS2_ws/install/action_autodock/lib/action_autodock
+[3.193s] 
+[3.193s] Installed /home/smr/workspaces/mini_amr/amrROS2_ws/build/action_autodock
+[3.194s] running symlink_data
+[3.615s] Invoked command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/action_autodock' returned '0': PYTHONPATH=/home/smr/workspaces/mini_amr/amrROS2_ws/build/action_autodock/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/smr/workspaces/mini_amr/amrROS2_ws/install/action_autodock/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/smr/workspaces/mini_amr/amrROS2_ws/build/action_autodock/build --no-deps symlink_data

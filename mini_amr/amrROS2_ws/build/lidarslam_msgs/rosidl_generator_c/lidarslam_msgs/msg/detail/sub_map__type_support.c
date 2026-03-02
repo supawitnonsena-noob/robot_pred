@@ -4,9 +4,9 @@
 
 #include <string.h>
 
-#include "lidarslam_msgs/msg/detail/sub_map__struct.h"
-#include "lidarslam_msgs/msg/detail/sub_map__functions.h"
 #include "lidarslam_msgs/msg/detail/sub_map__type_support.h"
+#include "lidarslam_msgs/msg/detail/sub_map__functions.h"
+#include "lidarslam_msgs/msg/detail/sub_map__struct.h"
 #include "rosidl_typesupport_interface/macros.h"
 
 #ifdef __cplusplus

@@ -61,8 +61,8 @@ events:
     checks:
       - "Detecting C compiler ABI info"
     directories:
-      source: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-yHg6TY"
-      binary: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-yHg6TY"
+      source: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-sdbzq0"
+      binary: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-sdbzq0"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_EXE_LINKER_FLAGS: ""
@@ -70,13 +70,13 @@ events:
       variable: "CMAKE_C_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-yHg6TY'
+        Change Dir: '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-sdbzq0'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_ed3e0/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_ed3e0.dir/build.make CMakeFiles/cmTC_ed3e0.dir/build
-        gmake[1]: Entering directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-yHg6TY'
-        Building C object CMakeFiles/cmTC_ed3e0.dir/CMakeCCompilerABI.c.o
-        /usr/bin/cc   -v -o CMakeFiles/cmTC_ed3e0.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_48f07/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_48f07.dir/build.make CMakeFiles/cmTC_48f07.dir/build
+        gmake[1]: Entering directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-sdbzq0'
+        Building C object CMakeFiles/cmTC_48f07.dir/CMakeCCompilerABI.c.o
+        /usr/bin/cc   -v -o CMakeFiles/cmTC_48f07.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c
         Using built-in specs.
         COLLECT_GCC=/usr/bin/cc
         OFFLOAD_TARGET_NAMES=nvptx-none
@@ -86,8 +86,8 @@ events:
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
         gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04) 
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_ed3e0.dir/CMakeCCompilerABI.c.o' '-c' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_ed3e0.dir/'
-         /usr/libexec/gcc/aarch64-linux-gnu/13/cc1 -quiet -v -imultiarch aarch64-linux-gnu /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_ed3e0.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mlittle-endian -mabi=lp64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -o /tmp/ccM1khNo.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_48f07.dir/CMakeCCompilerABI.c.o' '-c' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_48f07.dir/'
+         /usr/libexec/gcc/aarch64-linux-gnu/13/cc1 -quiet -v -imultiarch aarch64-linux-gnu /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_48f07.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mlittle-endian -mabi=lp64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -o /tmp/ccj8ubce.s
         GNU C17 (Ubuntu 13.3.0-6ubuntu2~24.04) version 13.3.0 (aarch64-linux-gnu)
         	compiled by GNU C version 13.3.0, GMP version 6.3.0, MPFR version 4.2.1, MPC version 1.3.1, isl version isl-0.26-GMP
         
@@ -104,15 +104,15 @@ events:
          /usr/include
         End of search list.
         Compiler executable checksum: 4641e2542d7b0fa864451cdc7c3485d3
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_ed3e0.dir/CMakeCCompilerABI.c.o' '-c' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_ed3e0.dir/'
-         as -v -EL -mabi=lp64 -o CMakeFiles/cmTC_ed3e0.dir/CMakeCCompilerABI.c.o /tmp/ccM1khNo.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_48f07.dir/CMakeCCompilerABI.c.o' '-c' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_48f07.dir/'
+         as -v -EL -mabi=lp64 -o CMakeFiles/cmTC_48f07.dir/CMakeCCompilerABI.c.o /tmp/ccj8ubce.s
         GNU assembler version 2.42 (aarch64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42
         COMPILER_PATH=/usr/libexec/gcc/aarch64-linux-gnu/13/:/usr/libexec/gcc/aarch64-linux-gnu/13/:/usr/libexec/gcc/aarch64-linux-gnu/:/usr/lib/gcc/aarch64-linux-gnu/13/:/usr/lib/gcc/aarch64-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/aarch64-linux-gnu/13/:/usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/:/usr/lib/gcc/aarch64-linux-gnu/13/../../../../lib/:/lib/aarch64-linux-gnu/:/lib/../lib/:/usr/lib/aarch64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/aarch64-linux-gnu/13/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_ed3e0.dir/CMakeCCompilerABI.c.o' '-c' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_ed3e0.dir/CMakeCCompilerABI.c.'
-        Linking C executable cmTC_ed3e0
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ed3e0.dir/link.txt --verbose=1
-        /usr/bin/cc  -v CMakeFiles/cmTC_ed3e0.dir/CMakeCCompilerABI.c.o -o cmTC_ed3e0 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_48f07.dir/CMakeCCompilerABI.c.o' '-c' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_48f07.dir/CMakeCCompilerABI.c.'
+        Linking C executable cmTC_48f07
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_48f07.dir/link.txt --verbose=1
+        /usr/bin/cc  -v CMakeFiles/cmTC_48f07.dir/CMakeCCompilerABI.c.o -o cmTC_48f07 
         Using built-in specs.
         COLLECT_GCC=/usr/bin/cc
         COLLECT_LTO_WRAPPER=/usr/libexec/gcc/aarch64-linux-gnu/13/lto-wrapper
@@ -125,10 +125,10 @@ events:
         gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04) 
         COMPILER_PATH=/usr/libexec/gcc/aarch64-linux-gnu/13/:/usr/libexec/gcc/aarch64-linux-gnu/13/:/usr/libexec/gcc/aarch64-linux-gnu/:/usr/lib/gcc/aarch64-linux-gnu/13/:/usr/lib/gcc/aarch64-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/aarch64-linux-gnu/13/:/usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/:/usr/lib/gcc/aarch64-linux-gnu/13/../../../../lib/:/lib/aarch64-linux-gnu/:/lib/../lib/:/usr/lib/aarch64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/aarch64-linux-gnu/13/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_ed3e0' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'cmTC_ed3e0.'
-         /usr/libexec/gcc/aarch64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/aarch64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/aarch64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccQ1jsrK.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr --hash-style=gnu --as-needed -dynamic-linker /lib/ld-linux-aarch64.so.1 -X -EL -maarch64linux --fix-cortex-a53-843419 -pie -z now -z relro -o cmTC_ed3e0 /usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/Scrt1.o /usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/crti.o /usr/lib/gcc/aarch64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/aarch64-linux-gnu/13 -L/usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu -L/usr/lib/gcc/aarch64-linux-gnu/13/../../../../lib -L/lib/aarch64-linux-gnu -L/lib/../lib -L/usr/lib/aarch64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/aarch64-linux-gnu/13/../../.. CMakeFiles/cmTC_ed3e0.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/aarch64-linux-gnu/13/crtendS.o /usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/crtn.o
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_ed3e0' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'cmTC_ed3e0.'
-        gmake[1]: Leaving directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-yHg6TY'
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_48f07' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'cmTC_48f07.'
+         /usr/libexec/gcc/aarch64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/aarch64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/aarch64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccPkHWpy.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr --hash-style=gnu --as-needed -dynamic-linker /lib/ld-linux-aarch64.so.1 -X -EL -maarch64linux --fix-cortex-a53-843419 -pie -z now -z relro -o cmTC_48f07 /usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/Scrt1.o /usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/crti.o /usr/lib/gcc/aarch64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/aarch64-linux-gnu/13 -L/usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu -L/usr/lib/gcc/aarch64-linux-gnu/13/../../../../lib -L/lib/aarch64-linux-gnu -L/lib/../lib -L/usr/lib/aarch64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/aarch64-linux-gnu/13/../../.. CMakeFiles/cmTC_48f07.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/aarch64-linux-gnu/13/crtendS.o /usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/crtn.o
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_48f07' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'cmTC_48f07.'
+        gmake[1]: Leaving directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-sdbzq0'
         
       exitCode: 0
   -
@@ -162,13 +162,13 @@ events:
     message: |
       Parsed C implicit link information:
         link line regex: [^( *|.*[/\\])(ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
-        ignore line: [Change Dir: '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-yHg6TY']
+        ignore line: [Change Dir: '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-sdbzq0']
         ignore line: []
-        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_ed3e0/fast]
-        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_ed3e0.dir/build.make CMakeFiles/cmTC_ed3e0.dir/build]
-        ignore line: [gmake[1]: Entering directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-yHg6TY']
-        ignore line: [Building C object CMakeFiles/cmTC_ed3e0.dir/CMakeCCompilerABI.c.o]
-        ignore line: [/usr/bin/cc   -v -o CMakeFiles/cmTC_ed3e0.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c]
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_48f07/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_48f07.dir/build.make CMakeFiles/cmTC_48f07.dir/build]
+        ignore line: [gmake[1]: Entering directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-sdbzq0']
+        ignore line: [Building C object CMakeFiles/cmTC_48f07.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/usr/bin/cc   -v -o CMakeFiles/cmTC_48f07.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/cc]
         ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none]
@@ -178,8 +178,8 @@ events:
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib zstd]
         ignore line: [gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_ed3e0.dir/CMakeCCompilerABI.c.o' '-c' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_ed3e0.dir/']
-        ignore line: [ /usr/libexec/gcc/aarch64-linux-gnu/13/cc1 -quiet -v -imultiarch aarch64-linux-gnu /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_ed3e0.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mlittle-endian -mabi=lp64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -o /tmp/ccM1khNo.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_48f07.dir/CMakeCCompilerABI.c.o' '-c' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_48f07.dir/']
+        ignore line: [ /usr/libexec/gcc/aarch64-linux-gnu/13/cc1 -quiet -v -imultiarch aarch64-linux-gnu /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_48f07.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mlittle-endian -mabi=lp64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -o /tmp/ccj8ubce.s]
         ignore line: [GNU C17 (Ubuntu 13.3.0-6ubuntu2~24.04) version 13.3.0 (aarch64-linux-gnu)]
         ignore line: [	compiled by GNU C version 13.3.0  GMP version 6.3.0  MPFR version 4.2.1  MPC version 1.3.1  isl version isl-0.26-GMP]
         ignore line: []
@@ -196,15 +196,15 @@ events:
         ignore line: [ /usr/include]
         ignore line: [End of search list.]
         ignore line: [Compiler executable checksum: 4641e2542d7b0fa864451cdc7c3485d3]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_ed3e0.dir/CMakeCCompilerABI.c.o' '-c' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_ed3e0.dir/']
-        ignore line: [ as -v -EL -mabi=lp64 -o CMakeFiles/cmTC_ed3e0.dir/CMakeCCompilerABI.c.o /tmp/ccM1khNo.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_48f07.dir/CMakeCCompilerABI.c.o' '-c' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_48f07.dir/']
+        ignore line: [ as -v -EL -mabi=lp64 -o CMakeFiles/cmTC_48f07.dir/CMakeCCompilerABI.c.o /tmp/ccj8ubce.s]
         ignore line: [GNU assembler version 2.42 (aarch64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42]
         ignore line: [COMPILER_PATH=/usr/libexec/gcc/aarch64-linux-gnu/13/:/usr/libexec/gcc/aarch64-linux-gnu/13/:/usr/libexec/gcc/aarch64-linux-gnu/:/usr/lib/gcc/aarch64-linux-gnu/13/:/usr/lib/gcc/aarch64-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/aarch64-linux-gnu/13/:/usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/:/usr/lib/gcc/aarch64-linux-gnu/13/../../../../lib/:/lib/aarch64-linux-gnu/:/lib/../lib/:/usr/lib/aarch64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/aarch64-linux-gnu/13/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_ed3e0.dir/CMakeCCompilerABI.c.o' '-c' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_ed3e0.dir/CMakeCCompilerABI.c.']
-        ignore line: [Linking C executable cmTC_ed3e0]
-        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ed3e0.dir/link.txt --verbose=1]
-        ignore line: [/usr/bin/cc  -v CMakeFiles/cmTC_ed3e0.dir/CMakeCCompilerABI.c.o -o cmTC_ed3e0 ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_48f07.dir/CMakeCCompilerABI.c.o' '-c' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_48f07.dir/CMakeCCompilerABI.c.']
+        ignore line: [Linking C executable cmTC_48f07]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_48f07.dir/link.txt --verbose=1]
+        ignore line: [/usr/bin/cc  -v CMakeFiles/cmTC_48f07.dir/CMakeCCompilerABI.c.o -o cmTC_48f07 ]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/cc]
         ignore line: [COLLECT_LTO_WRAPPER=/usr/libexec/gcc/aarch64-linux-gnu/13/lto-wrapper]
@@ -217,13 +217,13 @@ events:
         ignore line: [gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04) ]
         ignore line: [COMPILER_PATH=/usr/libexec/gcc/aarch64-linux-gnu/13/:/usr/libexec/gcc/aarch64-linux-gnu/13/:/usr/libexec/gcc/aarch64-linux-gnu/:/usr/lib/gcc/aarch64-linux-gnu/13/:/usr/lib/gcc/aarch64-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/aarch64-linux-gnu/13/:/usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/:/usr/lib/gcc/aarch64-linux-gnu/13/../../../../lib/:/lib/aarch64-linux-gnu/:/lib/../lib/:/usr/lib/aarch64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/aarch64-linux-gnu/13/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_ed3e0' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'cmTC_ed3e0.']
-        link line: [ /usr/libexec/gcc/aarch64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/aarch64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/aarch64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccQ1jsrK.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr --hash-style=gnu --as-needed -dynamic-linker /lib/ld-linux-aarch64.so.1 -X -EL -maarch64linux --fix-cortex-a53-843419 -pie -z now -z relro -o cmTC_ed3e0 /usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/Scrt1.o /usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/crti.o /usr/lib/gcc/aarch64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/aarch64-linux-gnu/13 -L/usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu -L/usr/lib/gcc/aarch64-linux-gnu/13/../../../../lib -L/lib/aarch64-linux-gnu -L/lib/../lib -L/usr/lib/aarch64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/aarch64-linux-gnu/13/../../.. CMakeFiles/cmTC_ed3e0.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/aarch64-linux-gnu/13/crtendS.o /usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/crtn.o]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_48f07' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'cmTC_48f07.']
+        link line: [ /usr/libexec/gcc/aarch64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/aarch64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/aarch64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccPkHWpy.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr --hash-style=gnu --as-needed -dynamic-linker /lib/ld-linux-aarch64.so.1 -X -EL -maarch64linux --fix-cortex-a53-843419 -pie -z now -z relro -o cmTC_48f07 /usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/Scrt1.o /usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/crti.o /usr/lib/gcc/aarch64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/aarch64-linux-gnu/13 -L/usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu -L/usr/lib/gcc/aarch64-linux-gnu/13/../../../../lib -L/lib/aarch64-linux-gnu -L/lib/../lib -L/usr/lib/aarch64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/aarch64-linux-gnu/13/../../.. CMakeFiles/cmTC_48f07.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/aarch64-linux-gnu/13/crtendS.o /usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/crtn.o]
           arg [/usr/libexec/gcc/aarch64-linux-gnu/13/collect2] ==> ignore
           arg [-plugin] ==> ignore
           arg [/usr/libexec/gcc/aarch64-linux-gnu/13/liblto_plugin.so] ==> ignore
           arg [-plugin-opt=/usr/libexec/gcc/aarch64-linux-gnu/13/lto-wrapper] ==> ignore
-          arg [-plugin-opt=-fresolution=/tmp/ccQ1jsrK.res] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccPkHWpy.res] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
           arg [-plugin-opt=-pass-through=-lc] ==> ignore
@@ -243,7 +243,7 @@ events:
           arg [-znow] ==> ignore
           arg [-zrelro] ==> ignore
           arg [-o] ==> ignore
-          arg [cmTC_ed3e0] ==> ignore
+          arg [cmTC_48f07] ==> ignore
           arg [/usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/Scrt1.o] ==> obj [/usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/Scrt1.o]
           arg [/usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/crti.o] ==> obj [/usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/crti.o]
           arg [/usr/lib/gcc/aarch64-linux-gnu/13/crtbeginS.o] ==> obj [/usr/lib/gcc/aarch64-linux-gnu/13/crtbeginS.o]
@@ -255,7 +255,7 @@ events:
           arg [-L/usr/lib/aarch64-linux-gnu] ==> dir [/usr/lib/aarch64-linux-gnu]
           arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
           arg [-L/usr/lib/gcc/aarch64-linux-gnu/13/../../..] ==> dir [/usr/lib/gcc/aarch64-linux-gnu/13/../../..]
-          arg [CMakeFiles/cmTC_ed3e0.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [CMakeFiles/cmTC_48f07.dir/CMakeCCompilerABI.c.o] ==> ignore
           arg [-lgcc] ==> lib [gcc]
           arg [--push-state] ==> ignore
           arg [--as-needed] ==> ignore
@@ -295,8 +295,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-JMUGRs"
-      binary: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-JMUGRs"
+      source: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-9IYt7f"
+      binary: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-9IYt7f"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_EXE_LINKER_FLAGS: ""
@@ -304,13 +304,13 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-JMUGRs'
+        Change Dir: '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-9IYt7f'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_7976f/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_7976f.dir/build.make CMakeFiles/cmTC_7976f.dir/build
-        gmake[1]: Entering directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-JMUGRs'
-        Building CXX object CMakeFiles/cmTC_7976f.dir/CMakeCXXCompilerABI.cpp.o
-        /usr/bin/c++   -v -o CMakeFiles/cmTC_7976f.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_391b2/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_391b2.dir/build.make CMakeFiles/cmTC_391b2.dir/build
+        gmake[1]: Entering directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-9IYt7f'
+        Building CXX object CMakeFiles/cmTC_391b2.dir/CMakeCXXCompilerABI.cpp.o
+        /usr/bin/c++   -v -o CMakeFiles/cmTC_391b2.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp
         Using built-in specs.
         COLLECT_GCC=/usr/bin/c++
         OFFLOAD_TARGET_NAMES=nvptx-none
@@ -320,8 +320,8 @@ events:
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
         gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04) 
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_7976f.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_7976f.dir/'
-         /usr/libexec/gcc/aarch64-linux-gnu/13/cc1plus -quiet -v -imultiarch aarch64-linux-gnu -D_GNU_SOURCE /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_7976f.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mlittle-endian -mabi=lp64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -o /tmp/ccSM3qez.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_391b2.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_391b2.dir/'
+         /usr/libexec/gcc/aarch64-linux-gnu/13/cc1plus -quiet -v -imultiarch aarch64-linux-gnu -D_GNU_SOURCE /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_391b2.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mlittle-endian -mabi=lp64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -o /tmp/ccqKqnlV.s
         GNU C++17 (Ubuntu 13.3.0-6ubuntu2~24.04) version 13.3.0 (aarch64-linux-gnu)
         	compiled by GNU C version 13.3.0, GMP version 6.3.0, MPFR version 4.2.1, MPC version 1.3.1, isl version isl-0.26-GMP
         
@@ -342,15 +342,15 @@ events:
          /usr/include
         End of search list.
         Compiler executable checksum: e6eff1ab3426b92d3a3bf1dc105bfcb7
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_7976f.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_7976f.dir/'
-         as -v -EL -mabi=lp64 -o CMakeFiles/cmTC_7976f.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccSM3qez.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_391b2.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_391b2.dir/'
+         as -v -EL -mabi=lp64 -o CMakeFiles/cmTC_391b2.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccqKqnlV.s
         GNU assembler version 2.42 (aarch64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42
         COMPILER_PATH=/usr/libexec/gcc/aarch64-linux-gnu/13/:/usr/libexec/gcc/aarch64-linux-gnu/13/:/usr/libexec/gcc/aarch64-linux-gnu/:/usr/lib/gcc/aarch64-linux-gnu/13/:/usr/lib/gcc/aarch64-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/aarch64-linux-gnu/13/:/usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/:/usr/lib/gcc/aarch64-linux-gnu/13/../../../../lib/:/lib/aarch64-linux-gnu/:/lib/../lib/:/usr/lib/aarch64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/aarch64-linux-gnu/13/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_7976f.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_7976f.dir/CMakeCXXCompilerABI.cpp.'
-        Linking CXX executable cmTC_7976f
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_7976f.dir/link.txt --verbose=1
-        /usr/bin/c++  -v CMakeFiles/cmTC_7976f.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_7976f 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_391b2.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_391b2.dir/CMakeCXXCompilerABI.cpp.'
+        Linking CXX executable cmTC_391b2
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_391b2.dir/link.txt --verbose=1
+        /usr/bin/c++  -v CMakeFiles/cmTC_391b2.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_391b2 
         Using built-in specs.
         COLLECT_GCC=/usr/bin/c++
         COLLECT_LTO_WRAPPER=/usr/libexec/gcc/aarch64-linux-gnu/13/lto-wrapper
@@ -363,10 +363,10 @@ events:
         gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04) 
         COMPILER_PATH=/usr/libexec/gcc/aarch64-linux-gnu/13/:/usr/libexec/gcc/aarch64-linux-gnu/13/:/usr/libexec/gcc/aarch64-linux-gnu/:/usr/lib/gcc/aarch64-linux-gnu/13/:/usr/lib/gcc/aarch64-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/aarch64-linux-gnu/13/:/usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/:/usr/lib/gcc/aarch64-linux-gnu/13/../../../../lib/:/lib/aarch64-linux-gnu/:/lib/../lib/:/usr/lib/aarch64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/aarch64-linux-gnu/13/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_7976f' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'cmTC_7976f.'
-         /usr/libexec/gcc/aarch64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/aarch64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/aarch64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccUzElEI.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu --as-needed -dynamic-linker /lib/ld-linux-aarch64.so.1 -X -EL -maarch64linux --fix-cortex-a53-843419 -pie -z now -z relro -o cmTC_7976f /usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/Scrt1.o /usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/crti.o /usr/lib/gcc/aarch64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/aarch64-linux-gnu/13 -L/usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu -L/usr/lib/gcc/aarch64-linux-gnu/13/../../../../lib -L/lib/aarch64-linux-gnu -L/lib/../lib -L/usr/lib/aarch64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/aarch64-linux-gnu/13/../../.. CMakeFiles/cmTC_7976f.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/aarch64-linux-gnu/13/crtendS.o /usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/crtn.o
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_7976f' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'cmTC_7976f.'
-        gmake[1]: Leaving directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-JMUGRs'
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_391b2' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'cmTC_391b2.'
+         /usr/libexec/gcc/aarch64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/aarch64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/aarch64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/cc5DS445.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu --as-needed -dynamic-linker /lib/ld-linux-aarch64.so.1 -X -EL -maarch64linux --fix-cortex-a53-843419 -pie -z now -z relro -o cmTC_391b2 /usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/Scrt1.o /usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/crti.o /usr/lib/gcc/aarch64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/aarch64-linux-gnu/13 -L/usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu -L/usr/lib/gcc/aarch64-linux-gnu/13/../../../../lib -L/lib/aarch64-linux-gnu -L/lib/../lib -L/usr/lib/aarch64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/aarch64-linux-gnu/13/../../.. CMakeFiles/cmTC_391b2.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/aarch64-linux-gnu/13/crtendS.o /usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/crtn.o
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_391b2' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'cmTC_391b2.'
+        gmake[1]: Leaving directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-9IYt7f'
         
       exitCode: 0
   -
@@ -406,13 +406,13 @@ events:
     message: |
       Parsed CXX implicit link information:
         link line regex: [^( *|.*[/\\])(ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
-        ignore line: [Change Dir: '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-JMUGRs']
+        ignore line: [Change Dir: '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-9IYt7f']
         ignore line: []
-        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_7976f/fast]
-        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_7976f.dir/build.make CMakeFiles/cmTC_7976f.dir/build]
-        ignore line: [gmake[1]: Entering directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-JMUGRs']
-        ignore line: [Building CXX object CMakeFiles/cmTC_7976f.dir/CMakeCXXCompilerABI.cpp.o]
-        ignore line: [/usr/bin/c++   -v -o CMakeFiles/cmTC_7976f.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_391b2/fast]
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_391b2.dir/build.make CMakeFiles/cmTC_391b2.dir/build]
+        ignore line: [gmake[1]: Entering directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-9IYt7f']
+        ignore line: [Building CXX object CMakeFiles/cmTC_391b2.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/usr/bin/c++   -v -o CMakeFiles/cmTC_391b2.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/c++]
         ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none]
@@ -422,8 +422,8 @@ events:
         ignore line: [Thread model: posix]
         ignore line: [Supported LTO compression algorithms: zlib zstd]
         ignore line: [gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_7976f.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_7976f.dir/']
-        ignore line: [ /usr/libexec/gcc/aarch64-linux-gnu/13/cc1plus -quiet -v -imultiarch aarch64-linux-gnu -D_GNU_SOURCE /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_7976f.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mlittle-endian -mabi=lp64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -o /tmp/ccSM3qez.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_391b2.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_391b2.dir/']
+        ignore line: [ /usr/libexec/gcc/aarch64-linux-gnu/13/cc1plus -quiet -v -imultiarch aarch64-linux-gnu -D_GNU_SOURCE /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_391b2.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mlittle-endian -mabi=lp64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -o /tmp/ccqKqnlV.s]
         ignore line: [GNU C++17 (Ubuntu 13.3.0-6ubuntu2~24.04) version 13.3.0 (aarch64-linux-gnu)]
         ignore line: [	compiled by GNU C version 13.3.0  GMP version 6.3.0  MPFR version 4.2.1  MPC version 1.3.1  isl version isl-0.26-GMP]
         ignore line: []
@@ -444,15 +444,15 @@ events:
         ignore line: [ /usr/include]
         ignore line: [End of search list.]
         ignore line: [Compiler executable checksum: e6eff1ab3426b92d3a3bf1dc105bfcb7]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_7976f.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_7976f.dir/']
-        ignore line: [ as -v -EL -mabi=lp64 -o CMakeFiles/cmTC_7976f.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccSM3qez.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_391b2.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_391b2.dir/']
+        ignore line: [ as -v -EL -mabi=lp64 -o CMakeFiles/cmTC_391b2.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccqKqnlV.s]
         ignore line: [GNU assembler version 2.42 (aarch64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42]
         ignore line: [COMPILER_PATH=/usr/libexec/gcc/aarch64-linux-gnu/13/:/usr/libexec/gcc/aarch64-linux-gnu/13/:/usr/libexec/gcc/aarch64-linux-gnu/:/usr/lib/gcc/aarch64-linux-gnu/13/:/usr/lib/gcc/aarch64-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/aarch64-linux-gnu/13/:/usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/:/usr/lib/gcc/aarch64-linux-gnu/13/../../../../lib/:/lib/aarch64-linux-gnu/:/lib/../lib/:/usr/lib/aarch64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/aarch64-linux-gnu/13/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_7976f.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_7976f.dir/CMakeCXXCompilerABI.cpp.']
-        ignore line: [Linking CXX executable cmTC_7976f]
-        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_7976f.dir/link.txt --verbose=1]
-        ignore line: [/usr/bin/c++  -v CMakeFiles/cmTC_7976f.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_7976f ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_391b2.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'CMakeFiles/cmTC_391b2.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [Linking CXX executable cmTC_391b2]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_391b2.dir/link.txt --verbose=1]
+        ignore line: [/usr/bin/c++  -v CMakeFiles/cmTC_391b2.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_391b2 ]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/c++]
         ignore line: [COLLECT_LTO_WRAPPER=/usr/libexec/gcc/aarch64-linux-gnu/13/lto-wrapper]
@@ -465,13 +465,13 @@ events:
         ignore line: [gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04) ]
         ignore line: [COMPILER_PATH=/usr/libexec/gcc/aarch64-linux-gnu/13/:/usr/libexec/gcc/aarch64-linux-gnu/13/:/usr/libexec/gcc/aarch64-linux-gnu/:/usr/lib/gcc/aarch64-linux-gnu/13/:/usr/lib/gcc/aarch64-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/aarch64-linux-gnu/13/:/usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/:/usr/lib/gcc/aarch64-linux-gnu/13/../../../../lib/:/lib/aarch64-linux-gnu/:/lib/../lib/:/usr/lib/aarch64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/aarch64-linux-gnu/13/../../../:/lib/:/usr/lib/]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_7976f' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'cmTC_7976f.']
-        link line: [ /usr/libexec/gcc/aarch64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/aarch64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/aarch64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccUzElEI.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu --as-needed -dynamic-linker /lib/ld-linux-aarch64.so.1 -X -EL -maarch64linux --fix-cortex-a53-843419 -pie -z now -z relro -o cmTC_7976f /usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/Scrt1.o /usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/crti.o /usr/lib/gcc/aarch64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/aarch64-linux-gnu/13 -L/usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu -L/usr/lib/gcc/aarch64-linux-gnu/13/../../../../lib -L/lib/aarch64-linux-gnu -L/lib/../lib -L/usr/lib/aarch64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/aarch64-linux-gnu/13/../../.. CMakeFiles/cmTC_7976f.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/aarch64-linux-gnu/13/crtendS.o /usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/crtn.o]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_391b2' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-dumpdir' 'cmTC_391b2.']
+        link line: [ /usr/libexec/gcc/aarch64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/aarch64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/aarch64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/cc5DS445.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu --as-needed -dynamic-linker /lib/ld-linux-aarch64.so.1 -X -EL -maarch64linux --fix-cortex-a53-843419 -pie -z now -z relro -o cmTC_391b2 /usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/Scrt1.o /usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/crti.o /usr/lib/gcc/aarch64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/aarch64-linux-gnu/13 -L/usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu -L/usr/lib/gcc/aarch64-linux-gnu/13/../../../../lib -L/lib/aarch64-linux-gnu -L/lib/../lib -L/usr/lib/aarch64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/aarch64-linux-gnu/13/../../.. CMakeFiles/cmTC_391b2.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/aarch64-linux-gnu/13/crtendS.o /usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/crtn.o]
           arg [/usr/libexec/gcc/aarch64-linux-gnu/13/collect2] ==> ignore
           arg [-plugin] ==> ignore
           arg [/usr/libexec/gcc/aarch64-linux-gnu/13/liblto_plugin.so] ==> ignore
           arg [-plugin-opt=/usr/libexec/gcc/aarch64-linux-gnu/13/lto-wrapper] ==> ignore
-          arg [-plugin-opt=-fresolution=/tmp/ccUzElEI.res] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/cc5DS445.res] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
           arg [-plugin-opt=-pass-through=-lc] ==> ignore
@@ -491,7 +491,7 @@ events:
           arg [-znow] ==> ignore
           arg [-zrelro] ==> ignore
           arg [-o] ==> ignore
-          arg [cmTC_7976f] ==> ignore
+          arg [cmTC_391b2] ==> ignore
           arg [/usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/Scrt1.o] ==> obj [/usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/Scrt1.o]
           arg [/usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/crti.o] ==> obj [/usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/crti.o]
           arg [/usr/lib/gcc/aarch64-linux-gnu/13/crtbeginS.o] ==> obj [/usr/lib/gcc/aarch64-linux-gnu/13/crtbeginS.o]
@@ -503,7 +503,7 @@ events:
           arg [-L/usr/lib/aarch64-linux-gnu] ==> dir [/usr/lib/aarch64-linux-gnu]
           arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
           arg [-L/usr/lib/gcc/aarch64-linux-gnu/13/../../..] ==> dir [/usr/lib/gcc/aarch64-linux-gnu/13/../../..]
-          arg [CMakeFiles/cmTC_7976f.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [CMakeFiles/cmTC_391b2.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
           arg [-lstdc++] ==> lib [stdc++]
           arg [-lm] ==> lib [m]
           arg [-lgcc_s] ==> lib [gcc_s]
@@ -556,11 +556,11 @@ events:
       stdout: |
         Change Dir: '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeTmp'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_76e25/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_76e25.dir/build.make CMakeFiles/cmTC_76e25.dir/build
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_599ec/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_599ec.dir/build.make CMakeFiles/cmTC_599ec.dir/build
         gmake[1]: Entering directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeTmp'
-        Building C object CMakeFiles/cmTC_76e25.dir/OpenMPTryFlag.c.o
-        /usr/bin/cc   -fopenmp -v -std=gnu99 -o CMakeFiles/cmTC_76e25.dir/OpenMPTryFlag.c.o -c /home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/FindOpenMP/OpenMPTryFlag.c
+        Building C object CMakeFiles/cmTC_599ec.dir/OpenMPTryFlag.c.o
+        /usr/bin/cc   -fopenmp -v -std=gnu99 -o CMakeFiles/cmTC_599ec.dir/OpenMPTryFlag.c.o -c /home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/FindOpenMP/OpenMPTryFlag.c
         Using built-in specs.
         COLLECT_GCC=/usr/bin/cc
         OFFLOAD_TARGET_NAMES=nvptx-none
@@ -570,8 +570,8 @@ events:
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
         gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04) 
-        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-std=gnu99' '-o' 'CMakeFiles/cmTC_76e25.dir/OpenMPTryFlag.c.o' '-c' '-mlittle-endian' '-mabi=lp64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_76e25.dir/'
-         /usr/libexec/gcc/aarch64-linux-gnu/13/cc1 -quiet -v -imultiarch aarch64-linux-gnu -D_REENTRANT /home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/FindOpenMP/OpenMPTryFlag.c -quiet -dumpdir CMakeFiles/cmTC_76e25.dir/ -dumpbase OpenMPTryFlag.c.c -dumpbase-ext .c -mlittle-endian -mabi=lp64 -std=gnu99 -version -fopenmp -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -o /tmp/ccISeeM9.s
+        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-std=gnu99' '-o' 'CMakeFiles/cmTC_599ec.dir/OpenMPTryFlag.c.o' '-c' '-mlittle-endian' '-mabi=lp64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_599ec.dir/'
+         /usr/libexec/gcc/aarch64-linux-gnu/13/cc1 -quiet -v -imultiarch aarch64-linux-gnu -D_REENTRANT /home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/FindOpenMP/OpenMPTryFlag.c -quiet -dumpdir CMakeFiles/cmTC_599ec.dir/ -dumpbase OpenMPTryFlag.c.c -dumpbase-ext .c -mlittle-endian -mabi=lp64 -std=gnu99 -version -fopenmp -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -o /tmp/cctw11lA.s
         GNU C99 (Ubuntu 13.3.0-6ubuntu2~24.04) version 13.3.0 (aarch64-linux-gnu)
         	compiled by GNU C version 13.3.0, GMP version 6.3.0, MPFR version 4.2.1, MPC version 1.3.1, isl version isl-0.26-GMP
         
@@ -588,15 +588,15 @@ events:
          /usr/include
         End of search list.
         Compiler executable checksum: 4641e2542d7b0fa864451cdc7c3485d3
-        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-std=gnu99' '-o' 'CMakeFiles/cmTC_76e25.dir/OpenMPTryFlag.c.o' '-c' '-mlittle-endian' '-mabi=lp64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_76e25.dir/'
-         as -v -EL -mabi=lp64 -o CMakeFiles/cmTC_76e25.dir/OpenMPTryFlag.c.o /tmp/ccISeeM9.s
+        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-std=gnu99' '-o' 'CMakeFiles/cmTC_599ec.dir/OpenMPTryFlag.c.o' '-c' '-mlittle-endian' '-mabi=lp64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_599ec.dir/'
+         as -v -EL -mabi=lp64 -o CMakeFiles/cmTC_599ec.dir/OpenMPTryFlag.c.o /tmp/cctw11lA.s
         GNU assembler version 2.42 (aarch64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42
         COMPILER_PATH=/usr/libexec/gcc/aarch64-linux-gnu/13/:/usr/libexec/gcc/aarch64-linux-gnu/13/:/usr/libexec/gcc/aarch64-linux-gnu/:/usr/lib/gcc/aarch64-linux-gnu/13/:/usr/lib/gcc/aarch64-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/aarch64-linux-gnu/13/:/usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/:/usr/lib/gcc/aarch64-linux-gnu/13/../../../../lib/:/lib/aarch64-linux-gnu/:/lib/../lib/:/usr/lib/aarch64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/aarch64-linux-gnu/13/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-std=gnu99' '-o' 'CMakeFiles/cmTC_76e25.dir/OpenMPTryFlag.c.o' '-c' '-mlittle-endian' '-mabi=lp64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_76e25.dir/OpenMPTryFlag.c.'
-        Linking C executable cmTC_76e25
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_76e25.dir/link.txt --verbose=1
-        /usr/bin/cc  -fopenmp -v CMakeFiles/cmTC_76e25.dir/OpenMPTryFlag.c.o -o cmTC_76e25  -v 
+        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-std=gnu99' '-o' 'CMakeFiles/cmTC_599ec.dir/OpenMPTryFlag.c.o' '-c' '-mlittle-endian' '-mabi=lp64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_599ec.dir/OpenMPTryFlag.c.'
+        Linking C executable cmTC_599ec
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_599ec.dir/link.txt --verbose=1
+        /usr/bin/cc  -fopenmp -v CMakeFiles/cmTC_599ec.dir/OpenMPTryFlag.c.o -o cmTC_599ec  -v 
         Using built-in specs.
         COLLECT_GCC=/usr/bin/cc
         COLLECT_LTO_WRAPPER=/usr/libexec/gcc/aarch64-linux-gnu/13/lto-wrapper
@@ -610,9 +610,9 @@ events:
         COMPILER_PATH=/usr/libexec/gcc/aarch64-linux-gnu/13/:/usr/libexec/gcc/aarch64-linux-gnu/13/:/usr/libexec/gcc/aarch64-linux-gnu/:/usr/lib/gcc/aarch64-linux-gnu/13/:/usr/lib/gcc/aarch64-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/aarch64-linux-gnu/13/:/usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/:/usr/lib/gcc/aarch64-linux-gnu/13/../../../../lib/:/lib/aarch64-linux-gnu/:/lib/../lib/:/usr/lib/aarch64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/aarch64-linux-gnu/13/../../../:/lib/:/usr/lib/
         Reading specs from /usr/lib/gcc/aarch64-linux-gnu/13/libgomp.spec
-        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'cmTC_76e25' '-v' '-mlittle-endian' '-mabi=lp64' '-pthread' '-dumpdir' 'cmTC_76e25.'
-         /usr/libexec/gcc/aarch64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/aarch64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/aarch64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccmBB1Kk.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr --hash-style=gnu --as-needed -dynamic-linker /lib/ld-linux-aarch64.so.1 -X -EL -maarch64linux --fix-cortex-a53-843419 -pie -z now -z relro -o cmTC_76e25 /usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/Scrt1.o /usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/crti.o /usr/lib/gcc/aarch64-linux-gnu/13/crtbeginS.o /usr/lib/gcc/aarch64-linux-gnu/13/crtoffloadbegin.o -L/usr/lib/gcc/aarch64-linux-gnu/13 -L/usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu -L/usr/lib/gcc/aarch64-linux-gnu/13/../../../../lib -L/lib/aarch64-linux-gnu -L/lib/../lib -L/usr/lib/aarch64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/aarch64-linux-gnu/13/../../.. CMakeFiles/cmTC_76e25.dir/OpenMPTryFlag.c.o -lgomp -lgcc --push-state --as-needed -lgcc_s --pop-state -lpthread -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/aarch64-linux-gnu/13/crtendS.o /usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/crtn.o /usr/lib/gcc/aarch64-linux-gnu/13/crtoffloadend.o
-        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'cmTC_76e25' '-v' '-mlittle-endian' '-mabi=lp64' '-pthread' '-dumpdir' 'cmTC_76e25.'
+        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'cmTC_599ec' '-v' '-mlittle-endian' '-mabi=lp64' '-pthread' '-dumpdir' 'cmTC_599ec.'
+         /usr/libexec/gcc/aarch64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/aarch64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/aarch64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/cc5NDn6k.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr --hash-style=gnu --as-needed -dynamic-linker /lib/ld-linux-aarch64.so.1 -X -EL -maarch64linux --fix-cortex-a53-843419 -pie -z now -z relro -o cmTC_599ec /usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/Scrt1.o /usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/crti.o /usr/lib/gcc/aarch64-linux-gnu/13/crtbeginS.o /usr/lib/gcc/aarch64-linux-gnu/13/crtoffloadbegin.o -L/usr/lib/gcc/aarch64-linux-gnu/13 -L/usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu -L/usr/lib/gcc/aarch64-linux-gnu/13/../../../../lib -L/lib/aarch64-linux-gnu -L/lib/../lib -L/usr/lib/aarch64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/aarch64-linux-gnu/13/../../.. CMakeFiles/cmTC_599ec.dir/OpenMPTryFlag.c.o -lgomp -lgcc --push-state --as-needed -lgcc_s --pop-state -lpthread -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/aarch64-linux-gnu/13/crtendS.o /usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/crtn.o /usr/lib/gcc/aarch64-linux-gnu/13/crtoffloadend.o
+        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'cmTC_599ec' '-v' '-mlittle-endian' '-mabi=lp64' '-pthread' '-dumpdir' 'cmTC_599ec.'
         gmake[1]: Leaving directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeTmp'
         
       exitCode: 0
@@ -642,11 +642,11 @@ events:
       stdout: |
         Change Dir: '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeTmp'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_e5ed2/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_e5ed2.dir/build.make CMakeFiles/cmTC_e5ed2.dir/build
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_0043a/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_0043a.dir/build.make CMakeFiles/cmTC_0043a.dir/build
         gmake[1]: Entering directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeTmp'
-        Building CXX object CMakeFiles/cmTC_e5ed2.dir/OpenMPTryFlag.cpp.o
-        /usr/bin/c++   -fopenmp -v -std=gnu++14 -o CMakeFiles/cmTC_e5ed2.dir/OpenMPTryFlag.cpp.o -c /home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/FindOpenMP/OpenMPTryFlag.cpp
+        Building CXX object CMakeFiles/cmTC_0043a.dir/OpenMPTryFlag.cpp.o
+        /usr/bin/c++   -fopenmp -v -std=gnu++14 -o CMakeFiles/cmTC_0043a.dir/OpenMPTryFlag.cpp.o -c /home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/FindOpenMP/OpenMPTryFlag.cpp
         Using built-in specs.
         COLLECT_GCC=/usr/bin/c++
         OFFLOAD_TARGET_NAMES=nvptx-none
@@ -656,8 +656,8 @@ events:
         Thread model: posix
         Supported LTO compression algorithms: zlib zstd
         gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04) 
-        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-std=gnu++14' '-o' 'CMakeFiles/cmTC_e5ed2.dir/OpenMPTryFlag.cpp.o' '-c' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_e5ed2.dir/'
-         /usr/libexec/gcc/aarch64-linux-gnu/13/cc1plus -quiet -v -imultiarch aarch64-linux-gnu -D_GNU_SOURCE -D_REENTRANT /home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/FindOpenMP/OpenMPTryFlag.cpp -quiet -dumpdir CMakeFiles/cmTC_e5ed2.dir/ -dumpbase OpenMPTryFlag.cpp.cpp -dumpbase-ext .cpp -mlittle-endian -mabi=lp64 -std=gnu++14 -version -fopenmp -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -o /tmp/cciItSGH.s
+        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-std=gnu++14' '-o' 'CMakeFiles/cmTC_0043a.dir/OpenMPTryFlag.cpp.o' '-c' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_0043a.dir/'
+         /usr/libexec/gcc/aarch64-linux-gnu/13/cc1plus -quiet -v -imultiarch aarch64-linux-gnu -D_GNU_SOURCE -D_REENTRANT /home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/FindOpenMP/OpenMPTryFlag.cpp -quiet -dumpdir CMakeFiles/cmTC_0043a.dir/ -dumpbase OpenMPTryFlag.cpp.cpp -dumpbase-ext .cpp -mlittle-endian -mabi=lp64 -std=gnu++14 -version -fopenmp -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -o /tmp/ccMIaLdO.s
         GNU C++14 (Ubuntu 13.3.0-6ubuntu2~24.04) version 13.3.0 (aarch64-linux-gnu)
         	compiled by GNU C version 13.3.0, GMP version 6.3.0, MPFR version 4.2.1, MPC version 1.3.1, isl version isl-0.26-GMP
         
@@ -678,15 +678,15 @@ events:
          /usr/include
         End of search list.
         Compiler executable checksum: e6eff1ab3426b92d3a3bf1dc105bfcb7
-        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-std=gnu++14' '-o' 'CMakeFiles/cmTC_e5ed2.dir/OpenMPTryFlag.cpp.o' '-c' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_e5ed2.dir/'
-         as -v -EL -mabi=lp64 -o CMakeFiles/cmTC_e5ed2.dir/OpenMPTryFlag.cpp.o /tmp/cciItSGH.s
+        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-std=gnu++14' '-o' 'CMakeFiles/cmTC_0043a.dir/OpenMPTryFlag.cpp.o' '-c' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_0043a.dir/'
+         as -v -EL -mabi=lp64 -o CMakeFiles/cmTC_0043a.dir/OpenMPTryFlag.cpp.o /tmp/ccMIaLdO.s
         GNU assembler version 2.42 (aarch64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42
         COMPILER_PATH=/usr/libexec/gcc/aarch64-linux-gnu/13/:/usr/libexec/gcc/aarch64-linux-gnu/13/:/usr/libexec/gcc/aarch64-linux-gnu/:/usr/lib/gcc/aarch64-linux-gnu/13/:/usr/lib/gcc/aarch64-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/aarch64-linux-gnu/13/:/usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/:/usr/lib/gcc/aarch64-linux-gnu/13/../../../../lib/:/lib/aarch64-linux-gnu/:/lib/../lib/:/usr/lib/aarch64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/aarch64-linux-gnu/13/../../../:/lib/:/usr/lib/
-        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-std=gnu++14' '-o' 'CMakeFiles/cmTC_e5ed2.dir/OpenMPTryFlag.cpp.o' '-c' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_e5ed2.dir/OpenMPTryFlag.cpp.'
-        Linking CXX executable cmTC_e5ed2
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e5ed2.dir/link.txt --verbose=1
-        /usr/bin/c++  -fopenmp -v CMakeFiles/cmTC_e5ed2.dir/OpenMPTryFlag.cpp.o -o cmTC_e5ed2  -v 
+        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-std=gnu++14' '-o' 'CMakeFiles/cmTC_0043a.dir/OpenMPTryFlag.cpp.o' '-c' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_0043a.dir/OpenMPTryFlag.cpp.'
+        Linking CXX executable cmTC_0043a
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0043a.dir/link.txt --verbose=1
+        /usr/bin/c++  -fopenmp -v CMakeFiles/cmTC_0043a.dir/OpenMPTryFlag.cpp.o -o cmTC_0043a  -v 
         Using built-in specs.
         COLLECT_GCC=/usr/bin/c++
         COLLECT_LTO_WRAPPER=/usr/libexec/gcc/aarch64-linux-gnu/13/lto-wrapper
@@ -700,9 +700,9 @@ events:
         COMPILER_PATH=/usr/libexec/gcc/aarch64-linux-gnu/13/:/usr/libexec/gcc/aarch64-linux-gnu/13/:/usr/libexec/gcc/aarch64-linux-gnu/:/usr/lib/gcc/aarch64-linux-gnu/13/:/usr/lib/gcc/aarch64-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/aarch64-linux-gnu/13/:/usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/:/usr/lib/gcc/aarch64-linux-gnu/13/../../../../lib/:/lib/aarch64-linux-gnu/:/lib/../lib/:/usr/lib/aarch64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/aarch64-linux-gnu/13/../../../:/lib/:/usr/lib/
         Reading specs from /usr/lib/gcc/aarch64-linux-gnu/13/libgomp.spec
-        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'cmTC_e5ed2' '-v' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-pthread' '-dumpdir' 'cmTC_e5ed2.'
-         /usr/libexec/gcc/aarch64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/aarch64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/aarch64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/cclBRhZp.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu --as-needed -dynamic-linker /lib/ld-linux-aarch64.so.1 -X -EL -maarch64linux --fix-cortex-a53-843419 -pie -z now -z relro -o cmTC_e5ed2 /usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/Scrt1.o /usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/crti.o /usr/lib/gcc/aarch64-linux-gnu/13/crtbeginS.o /usr/lib/gcc/aarch64-linux-gnu/13/crtoffloadbegin.o -L/usr/lib/gcc/aarch64-linux-gnu/13 -L/usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu -L/usr/lib/gcc/aarch64-linux-gnu/13/../../../../lib -L/lib/aarch64-linux-gnu -L/lib/../lib -L/usr/lib/aarch64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/aarch64-linux-gnu/13/../../.. CMakeFiles/cmTC_e5ed2.dir/OpenMPTryFlag.cpp.o -lstdc++ -lm -lgomp -lgcc_s -lgcc -lpthread -lc -lgcc_s -lgcc /usr/lib/gcc/aarch64-linux-gnu/13/crtendS.o /usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/crtn.o /usr/lib/gcc/aarch64-linux-gnu/13/crtoffloadend.o
-        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'cmTC_e5ed2' '-v' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-pthread' '-dumpdir' 'cmTC_e5ed2.'
+        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'cmTC_0043a' '-v' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-pthread' '-dumpdir' 'cmTC_0043a.'
+         /usr/libexec/gcc/aarch64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/aarch64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/aarch64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccUx2Ubs.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr --hash-style=gnu --as-needed -dynamic-linker /lib/ld-linux-aarch64.so.1 -X -EL -maarch64linux --fix-cortex-a53-843419 -pie -z now -z relro -o cmTC_0043a /usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/Scrt1.o /usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/crti.o /usr/lib/gcc/aarch64-linux-gnu/13/crtbeginS.o /usr/lib/gcc/aarch64-linux-gnu/13/crtoffloadbegin.o -L/usr/lib/gcc/aarch64-linux-gnu/13 -L/usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu -L/usr/lib/gcc/aarch64-linux-gnu/13/../../../../lib -L/lib/aarch64-linux-gnu -L/lib/../lib -L/usr/lib/aarch64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/aarch64-linux-gnu/13/../../.. CMakeFiles/cmTC_0043a.dir/OpenMPTryFlag.cpp.o -lstdc++ -lm -lgomp -lgcc_s -lgcc -lpthread -lc -lgcc_s -lgcc /usr/lib/gcc/aarch64-linux-gnu/13/crtendS.o /usr/lib/gcc/aarch64-linux-gnu/13/../../../aarch64-linux-gnu/crtn.o /usr/lib/gcc/aarch64-linux-gnu/13/crtoffloadend.o
+        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'cmTC_0043a' '-v' '-shared-libgcc' '-mlittle-endian' '-mabi=lp64' '-pthread' '-dumpdir' 'cmTC_0043a.'
         gmake[1]: Leaving directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeTmp'
         
       exitCode: 0
@@ -732,14 +732,14 @@ events:
       stdout: |
         Change Dir: '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeTmp'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_a7b89/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_a7b89.dir/build.make CMakeFiles/cmTC_a7b89.dir/build
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_79945/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_79945.dir/build.make CMakeFiles/cmTC_79945.dir/build
         gmake[1]: Entering directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeTmp'
-        Building CXX object CMakeFiles/cmTC_a7b89.dir/OpenMPCheckVersion.cpp.o
-        /usr/bin/c++   -fopenmp -std=gnu++14 -o CMakeFiles/cmTC_a7b89.dir/OpenMPCheckVersion.cpp.o -c /home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/FindOpenMP/OpenMPCheckVersion.cpp
-        Linking CXX executable cmTC_a7b89
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a7b89.dir/link.txt --verbose=1
-        /usr/bin/c++  -fopenmp CMakeFiles/cmTC_a7b89.dir/OpenMPCheckVersion.cpp.o -o cmTC_a7b89 
+        Building CXX object CMakeFiles/cmTC_79945.dir/OpenMPCheckVersion.cpp.o
+        /usr/bin/c++   -fopenmp -std=gnu++14 -o CMakeFiles/cmTC_79945.dir/OpenMPCheckVersion.cpp.o -c /home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/FindOpenMP/OpenMPCheckVersion.cpp
+        Linking CXX executable cmTC_79945
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_79945.dir/link.txt --verbose=1
+        /usr/bin/c++  -fopenmp CMakeFiles/cmTC_79945.dir/OpenMPCheckVersion.cpp.o -o cmTC_79945 
         gmake[1]: Leaving directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeTmp'
         
       exitCode: 0
@@ -761,8 +761,8 @@ events:
       - "/home/smr/workspaces/mini_amr/amrROS2_ws/install/scanmatcher/share/scanmatcher/cmake/scanmatcherConfig.cmake:41 (include)"
       - "CMakeLists.txt:22 (find_package)"
     directories:
-      source: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-vIxSdY"
-      binary: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-vIxSdY"
+      source: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-h24YbO"
+      binary: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-h24YbO"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -772,17 +772,17 @@ events:
       variable: "CMAKE_HAVE_LIBC_PTHREAD"
       cached: true
       stdout: |
-        Change Dir: '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-vIxSdY'
+        Change Dir: '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-h24YbO'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_a2d7b/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_a2d7b.dir/build.make CMakeFiles/cmTC_a2d7b.dir/build
-        gmake[1]: Entering directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-vIxSdY'
-        Building C object CMakeFiles/cmTC_a2d7b.dir/src.c.o
-        /usr/bin/cc -DCMAKE_HAVE_LIBC_PTHREAD  -std=gnu99 -o CMakeFiles/cmTC_a2d7b.dir/src.c.o -c /home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-vIxSdY/src.c
-        Linking C executable cmTC_a2d7b
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a2d7b.dir/link.txt --verbose=1
-        /usr/bin/cc CMakeFiles/cmTC_a2d7b.dir/src.c.o -o cmTC_a2d7b 
-        gmake[1]: Leaving directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-vIxSdY'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_33f04/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_33f04.dir/build.make CMakeFiles/cmTC_33f04.dir/build
+        gmake[1]: Entering directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-h24YbO'
+        Building C object CMakeFiles/cmTC_33f04.dir/src.c.o
+        /usr/bin/cc -DCMAKE_HAVE_LIBC_PTHREAD  -std=gnu99 -o CMakeFiles/cmTC_33f04.dir/src.c.o -c /home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-h24YbO/src.c
+        Linking C executable cmTC_33f04
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_33f04.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_33f04.dir/src.c.o -o cmTC_33f04 
+        gmake[1]: Leaving directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-h24YbO'
         
       exitCode: 0
   -
@@ -803,8 +803,8 @@ events:
       - "CMakeLists.txt:22 (find_package)"
     description: "The MPI test test_mpi for C in mode normal"
     directories:
-      source: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-fxXYaq"
-      binary: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-fxXYaq"
+      source: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-UPob8W"
+      binary: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-UPob8W"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -814,17 +814,17 @@ events:
       variable: "MPI_RESULT_C_test_mpi_normal"
       cached: true
       stdout: |
-        Change Dir: '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-fxXYaq'
+        Change Dir: '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-UPob8W'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_3c42a/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_3c42a.dir/build.make CMakeFiles/cmTC_3c42a.dir/build
-        gmake[1]: Entering directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-fxXYaq'
-        Building C object CMakeFiles/cmTC_3c42a.dir/test_mpi.c.o
-        /usr/bin/cc  -isystem /usr/lib/aarch64-linux-gnu/openmpi/include -isystem /usr/lib/aarch64-linux-gnu/openmpi/include/openmpi -std=gnu99 -o CMakeFiles/cmTC_3c42a.dir/test_mpi.c.o -c /home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-fxXYaq/test_mpi.c
-        Linking C executable cmTC_3c42a
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_3c42a.dir/link.txt --verbose=1
-        /usr/bin/cc -L/usr/lib/aarch64-linux-gnu/openmpi/lib CMakeFiles/cmTC_3c42a.dir/test_mpi.c.o -o cmTC_3c42a  /usr/lib/aarch64-linux-gnu/libmpi.so 
-        gmake[1]: Leaving directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-fxXYaq'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_b0541/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_b0541.dir/build.make CMakeFiles/cmTC_b0541.dir/build
+        gmake[1]: Entering directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-UPob8W'
+        Building C object CMakeFiles/cmTC_b0541.dir/test_mpi.c.o
+        /usr/bin/cc  -isystem /usr/lib/aarch64-linux-gnu/openmpi/include -isystem /usr/lib/aarch64-linux-gnu/openmpi/include/openmpi -std=gnu99 -o CMakeFiles/cmTC_b0541.dir/test_mpi.c.o -c /home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-UPob8W/test_mpi.c
+        Linking C executable cmTC_b0541
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_b0541.dir/link.txt --verbose=1
+        /usr/bin/cc -L/usr/lib/aarch64-linux-gnu/openmpi/lib CMakeFiles/cmTC_b0541.dir/test_mpi.c.o -o cmTC_b0541  /usr/lib/aarch64-linux-gnu/libmpi.so 
+        gmake[1]: Leaving directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-UPob8W'
         
       exitCode: 0
   -
@@ -843,8 +843,8 @@ events:
       - "/home/smr/workspaces/mini_amr/amrROS2_ws/install/scanmatcher/share/scanmatcher/cmake/scanmatcherConfig.cmake:41 (include)"
       - "CMakeLists.txt:22 (find_package)"
     directories:
-      source: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-aIukRy"
-      binary: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-aIukRy"
+      source: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-XQwpfS"
+      binary: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-XQwpfS"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -854,17 +854,17 @@ events:
       variable: "X11_LIB_X11_SOLO"
       cached: true
       stdout: |
-        Change Dir: '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-aIukRy'
+        Change Dir: '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-XQwpfS'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_54390/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_54390.dir/build.make CMakeFiles/cmTC_54390.dir/build
-        gmake[1]: Entering directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-aIukRy'
-        Building C object CMakeFiles/cmTC_54390.dir/CheckFunctionExists.c.o
-        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=XOpenDisplay -std=gnu99 -o CMakeFiles/cmTC_54390.dir/CheckFunctionExists.c.o -c /home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-aIukRy/CheckFunctionExists.c
-        Linking C executable cmTC_54390
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_54390.dir/link.txt --verbose=1
-        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=XOpenDisplay CMakeFiles/cmTC_54390.dir/CheckFunctionExists.c.o -o cmTC_54390  /usr/lib/aarch64-linux-gnu/libX11.so /usr/lib/aarch64-linux-gnu/libXext.so 
-        gmake[1]: Leaving directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-aIukRy'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_45429/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_45429.dir/build.make CMakeFiles/cmTC_45429.dir/build
+        gmake[1]: Entering directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-XQwpfS'
+        Building C object CMakeFiles/cmTC_45429.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=XOpenDisplay -std=gnu99 -o CMakeFiles/cmTC_45429.dir/CheckFunctionExists.c.o -c /home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-XQwpfS/CheckFunctionExists.c
+        Linking C executable cmTC_45429
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_45429.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=XOpenDisplay CMakeFiles/cmTC_45429.dir/CheckFunctionExists.c.o -o cmTC_45429  /usr/lib/aarch64-linux-gnu/libX11.so /usr/lib/aarch64-linux-gnu/libXext.so 
+        gmake[1]: Leaving directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-XQwpfS'
         
       exitCode: 0
   -
@@ -883,8 +883,8 @@ events:
       - "/home/smr/workspaces/mini_amr/amrROS2_ws/install/scanmatcher/share/scanmatcher/cmake/scanmatcherConfig.cmake:41 (include)"
       - "CMakeLists.txt:22 (find_package)"
     directories:
-      source: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-ivO8cJ"
-      binary: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-ivO8cJ"
+      source: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-ckCQmO"
+      binary: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-ckCQmO"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -894,17 +894,17 @@ events:
       variable: "CMAKE_HAVE_GETHOSTBYNAME"
       cached: true
       stdout: |
-        Change Dir: '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-ivO8cJ'
+        Change Dir: '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-ckCQmO'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_3aec0/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_3aec0.dir/build.make CMakeFiles/cmTC_3aec0.dir/build
-        gmake[1]: Entering directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-ivO8cJ'
-        Building C object CMakeFiles/cmTC_3aec0.dir/CheckFunctionExists.c.o
-        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=gethostbyname -std=gnu99 -o CMakeFiles/cmTC_3aec0.dir/CheckFunctionExists.c.o -c /home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-ivO8cJ/CheckFunctionExists.c
-        Linking C executable cmTC_3aec0
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_3aec0.dir/link.txt --verbose=1
-        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=gethostbyname CMakeFiles/cmTC_3aec0.dir/CheckFunctionExists.c.o -o cmTC_3aec0 
-        gmake[1]: Leaving directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-ivO8cJ'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_a65db/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_a65db.dir/build.make CMakeFiles/cmTC_a65db.dir/build
+        gmake[1]: Entering directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-ckCQmO'
+        Building C object CMakeFiles/cmTC_a65db.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=gethostbyname -std=gnu99 -o CMakeFiles/cmTC_a65db.dir/CheckFunctionExists.c.o -c /home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-ckCQmO/CheckFunctionExists.c
+        Linking C executable cmTC_a65db
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a65db.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=gethostbyname CMakeFiles/cmTC_a65db.dir/CheckFunctionExists.c.o -o cmTC_a65db 
+        gmake[1]: Leaving directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-ckCQmO'
         
       exitCode: 0
   -
@@ -923,8 +923,8 @@ events:
       - "/home/smr/workspaces/mini_amr/amrROS2_ws/install/scanmatcher/share/scanmatcher/cmake/scanmatcherConfig.cmake:41 (include)"
       - "CMakeLists.txt:22 (find_package)"
     directories:
-      source: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-dMyKkJ"
-      binary: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-dMyKkJ"
+      source: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-3xkKCA"
+      binary: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-3xkKCA"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -934,17 +934,17 @@ events:
       variable: "CMAKE_HAVE_CONNECT"
       cached: true
       stdout: |
-        Change Dir: '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-dMyKkJ'
+        Change Dir: '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-3xkKCA'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_6d4c3/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_6d4c3.dir/build.make CMakeFiles/cmTC_6d4c3.dir/build
-        gmake[1]: Entering directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-dMyKkJ'
-        Building C object CMakeFiles/cmTC_6d4c3.dir/CheckFunctionExists.c.o
-        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=connect -std=gnu99 -o CMakeFiles/cmTC_6d4c3.dir/CheckFunctionExists.c.o -c /home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-dMyKkJ/CheckFunctionExists.c
-        Linking C executable cmTC_6d4c3
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_6d4c3.dir/link.txt --verbose=1
-        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=connect CMakeFiles/cmTC_6d4c3.dir/CheckFunctionExists.c.o -o cmTC_6d4c3 
-        gmake[1]: Leaving directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-dMyKkJ'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_b859c/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_b859c.dir/build.make CMakeFiles/cmTC_b859c.dir/build
+        gmake[1]: Entering directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-3xkKCA'
+        Building C object CMakeFiles/cmTC_b859c.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=connect -std=gnu99 -o CMakeFiles/cmTC_b859c.dir/CheckFunctionExists.c.o -c /home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-3xkKCA/CheckFunctionExists.c
+        Linking C executable cmTC_b859c
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_b859c.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=connect CMakeFiles/cmTC_b859c.dir/CheckFunctionExists.c.o -o cmTC_b859c 
+        gmake[1]: Leaving directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-3xkKCA'
         
       exitCode: 0
   -
@@ -963,8 +963,8 @@ events:
       - "/home/smr/workspaces/mini_amr/amrROS2_ws/install/scanmatcher/share/scanmatcher/cmake/scanmatcherConfig.cmake:41 (include)"
       - "CMakeLists.txt:22 (find_package)"
     directories:
-      source: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-dQ4cZp"
-      binary: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-dQ4cZp"
+      source: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-86q1aO"
+      binary: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-86q1aO"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -974,17 +974,17 @@ events:
       variable: "CMAKE_HAVE_REMOVE"
       cached: true
       stdout: |
-        Change Dir: '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-dQ4cZp'
+        Change Dir: '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-86q1aO'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_8b6e9/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_8b6e9.dir/build.make CMakeFiles/cmTC_8b6e9.dir/build
-        gmake[1]: Entering directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-dQ4cZp'
-        Building C object CMakeFiles/cmTC_8b6e9.dir/CheckFunctionExists.c.o
-        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=remove -std=gnu99 -o CMakeFiles/cmTC_8b6e9.dir/CheckFunctionExists.c.o -c /home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-dQ4cZp/CheckFunctionExists.c
-        Linking C executable cmTC_8b6e9
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_8b6e9.dir/link.txt --verbose=1
-        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=remove CMakeFiles/cmTC_8b6e9.dir/CheckFunctionExists.c.o -o cmTC_8b6e9 
-        gmake[1]: Leaving directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-dQ4cZp'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_51bfa/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_51bfa.dir/build.make CMakeFiles/cmTC_51bfa.dir/build
+        gmake[1]: Entering directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-86q1aO'
+        Building C object CMakeFiles/cmTC_51bfa.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=remove -std=gnu99 -o CMakeFiles/cmTC_51bfa.dir/CheckFunctionExists.c.o -c /home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-86q1aO/CheckFunctionExists.c
+        Linking C executable cmTC_51bfa
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_51bfa.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=remove CMakeFiles/cmTC_51bfa.dir/CheckFunctionExists.c.o -o cmTC_51bfa 
+        gmake[1]: Leaving directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-86q1aO'
         
       exitCode: 0
   -
@@ -1003,8 +1003,8 @@ events:
       - "/home/smr/workspaces/mini_amr/amrROS2_ws/install/scanmatcher/share/scanmatcher/cmake/scanmatcherConfig.cmake:41 (include)"
       - "CMakeLists.txt:22 (find_package)"
     directories:
-      source: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-xeO90h"
-      binary: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-xeO90h"
+      source: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-sZP7ZU"
+      binary: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-sZP7ZU"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -1014,17 +1014,17 @@ events:
       variable: "CMAKE_HAVE_SHMAT"
       cached: true
       stdout: |
-        Change Dir: '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-xeO90h'
+        Change Dir: '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-sZP7ZU'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_e4b1b/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_e4b1b.dir/build.make CMakeFiles/cmTC_e4b1b.dir/build
-        gmake[1]: Entering directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-xeO90h'
-        Building C object CMakeFiles/cmTC_e4b1b.dir/CheckFunctionExists.c.o
-        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=shmat -std=gnu99 -o CMakeFiles/cmTC_e4b1b.dir/CheckFunctionExists.c.o -c /home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-xeO90h/CheckFunctionExists.c
-        Linking C executable cmTC_e4b1b
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e4b1b.dir/link.txt --verbose=1
-        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=shmat CMakeFiles/cmTC_e4b1b.dir/CheckFunctionExists.c.o -o cmTC_e4b1b 
-        gmake[1]: Leaving directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-xeO90h'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_ce134/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_ce134.dir/build.make CMakeFiles/cmTC_ce134.dir/build
+        gmake[1]: Entering directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-sZP7ZU'
+        Building C object CMakeFiles/cmTC_ce134.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=shmat -std=gnu99 -o CMakeFiles/cmTC_ce134.dir/CheckFunctionExists.c.o -c /home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-sZP7ZU/CheckFunctionExists.c
+        Linking C executable cmTC_ce134
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ce134.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=shmat CMakeFiles/cmTC_ce134.dir/CheckFunctionExists.c.o -o cmTC_ce134 
+        gmake[1]: Leaving directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-sZP7ZU'
         
       exitCode: 0
   -
@@ -1043,8 +1043,8 @@ events:
       - "/home/smr/workspaces/mini_amr/amrROS2_ws/install/scanmatcher/share/scanmatcher/cmake/scanmatcherConfig.cmake:41 (include)"
       - "CMakeLists.txt:22 (find_package)"
     directories:
-      source: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-oBEom8"
-      binary: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-oBEom8"
+      source: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-CyymYw"
+      binary: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-CyymYw"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -1054,17 +1054,17 @@ events:
       variable: "CMAKE_LIB_ICE_HAS_ICECONNECTIONNUMBER"
       cached: true
       stdout: |
-        Change Dir: '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-oBEom8'
+        Change Dir: '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-CyymYw'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_0a494/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_0a494.dir/build.make CMakeFiles/cmTC_0a494.dir/build
-        gmake[1]: Entering directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-oBEom8'
-        Building C object CMakeFiles/cmTC_0a494.dir/CheckFunctionExists.c.o
-        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=IceConnectionNumber -std=gnu99 -o CMakeFiles/cmTC_0a494.dir/CheckFunctionExists.c.o -c /home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-oBEom8/CheckFunctionExists.c
-        Linking C executable cmTC_0a494
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_0a494.dir/link.txt --verbose=1
-        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=IceConnectionNumber CMakeFiles/cmTC_0a494.dir/CheckFunctionExists.c.o -o cmTC_0a494  -lICE 
-        gmake[1]: Leaving directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-oBEom8'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_cec94/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_cec94.dir/build.make CMakeFiles/cmTC_cec94.dir/build
+        gmake[1]: Entering directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-CyymYw'
+        Building C object CMakeFiles/cmTC_cec94.dir/CheckFunctionExists.c.o
+        /usr/bin/cc   -DCHECK_FUNCTION_EXISTS=IceConnectionNumber -std=gnu99 -o CMakeFiles/cmTC_cec94.dir/CheckFunctionExists.c.o -c /home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-CyymYw/CheckFunctionExists.c
+        Linking C executable cmTC_cec94
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_cec94.dir/link.txt --verbose=1
+        /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=IceConnectionNumber CMakeFiles/cmTC_cec94.dir/CheckFunctionExists.c.o -o cmTC_cec94  -lICE 
+        gmake[1]: Leaving directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-CyymYw'
         
       exitCode: 0
   -
@@ -1085,8 +1085,8 @@ events:
       - "CMakeLists.txt:22 (find_package)"
     description: "The MPI test test_mpi for C in mode normal"
     directories:
-      source: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-TbF5WO"
-      binary: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-TbF5WO"
+      source: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-1eufvX"
+      binary: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-1eufvX"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -1096,17 +1096,17 @@ events:
       variable: "MPI_RESULT_C_test_mpi_normal"
       cached: true
       stdout: |
-        Change Dir: '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-TbF5WO'
+        Change Dir: '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-1eufvX'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_de11f/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_de11f.dir/build.make CMakeFiles/cmTC_de11f.dir/build
-        gmake[1]: Entering directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-TbF5WO'
-        Building C object CMakeFiles/cmTC_de11f.dir/test_mpi.c.o
-        /usr/bin/cc  -isystem /usr/lib/aarch64-linux-gnu/openmpi/include -isystem /usr/lib/aarch64-linux-gnu/openmpi/include/openmpi -std=gnu99 -o CMakeFiles/cmTC_de11f.dir/test_mpi.c.o -c /home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-TbF5WO/test_mpi.c
-        Linking C executable cmTC_de11f
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_de11f.dir/link.txt --verbose=1
-        /usr/bin/cc -L/usr/lib/aarch64-linux-gnu/openmpi/lib CMakeFiles/cmTC_de11f.dir/test_mpi.c.o -o cmTC_de11f  /usr/lib/aarch64-linux-gnu/libmpi.so 
-        gmake[1]: Leaving directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-TbF5WO'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_ab4ab/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_ab4ab.dir/build.make CMakeFiles/cmTC_ab4ab.dir/build
+        gmake[1]: Entering directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-1eufvX'
+        Building C object CMakeFiles/cmTC_ab4ab.dir/test_mpi.c.o
+        /usr/bin/cc  -isystem /usr/lib/aarch64-linux-gnu/openmpi/include -isystem /usr/lib/aarch64-linux-gnu/openmpi/include/openmpi -std=gnu99 -o CMakeFiles/cmTC_ab4ab.dir/test_mpi.c.o -c /home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-1eufvX/test_mpi.c
+        Linking C executable cmTC_ab4ab
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ab4ab.dir/link.txt --verbose=1
+        /usr/bin/cc -L/usr/lib/aarch64-linux-gnu/openmpi/lib CMakeFiles/cmTC_ab4ab.dir/test_mpi.c.o -o cmTC_ab4ab  /usr/lib/aarch64-linux-gnu/libmpi.so 
+        gmake[1]: Leaving directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-1eufvX'
         
       exitCode: 0
   -
@@ -1127,8 +1127,8 @@ events:
       - "CMakeLists.txt:22 (find_package)"
     description: "The MPI test test_mpi for C in mode normal"
     directories:
-      source: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-ph0ASZ"
-      binary: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-ph0ASZ"
+      source: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-PGu0Vq"
+      binary: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-PGu0Vq"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -1138,17 +1138,17 @@ events:
       variable: "MPI_RESULT_C_test_mpi_normal"
       cached: true
       stdout: |
-        Change Dir: '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-ph0ASZ'
+        Change Dir: '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-PGu0Vq'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_37aa2/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_37aa2.dir/build.make CMakeFiles/cmTC_37aa2.dir/build
-        gmake[1]: Entering directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-ph0ASZ'
-        Building C object CMakeFiles/cmTC_37aa2.dir/test_mpi.c.o
-        /usr/bin/cc  -isystem /usr/lib/aarch64-linux-gnu/openmpi/include -isystem /usr/lib/aarch64-linux-gnu/openmpi/include/openmpi -std=gnu99 -o CMakeFiles/cmTC_37aa2.dir/test_mpi.c.o -c /home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-ph0ASZ/test_mpi.c
-        Linking C executable cmTC_37aa2
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_37aa2.dir/link.txt --verbose=1
-        /usr/bin/cc -L/usr/lib/aarch64-linux-gnu/openmpi/lib CMakeFiles/cmTC_37aa2.dir/test_mpi.c.o -o cmTC_37aa2  /usr/lib/aarch64-linux-gnu/libmpi.so 
-        gmake[1]: Leaving directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-ph0ASZ'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_83bc2/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_83bc2.dir/build.make CMakeFiles/cmTC_83bc2.dir/build
+        gmake[1]: Entering directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-PGu0Vq'
+        Building C object CMakeFiles/cmTC_83bc2.dir/test_mpi.c.o
+        /usr/bin/cc  -isystem /usr/lib/aarch64-linux-gnu/openmpi/include -isystem /usr/lib/aarch64-linux-gnu/openmpi/include/openmpi -std=gnu99 -o CMakeFiles/cmTC_83bc2.dir/test_mpi.c.o -c /home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-PGu0Vq/test_mpi.c
+        Linking C executable cmTC_83bc2
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_83bc2.dir/link.txt --verbose=1
+        /usr/bin/cc -L/usr/lib/aarch64-linux-gnu/openmpi/lib CMakeFiles/cmTC_83bc2.dir/test_mpi.c.o -o cmTC_83bc2  /usr/lib/aarch64-linux-gnu/libmpi.so 
+        gmake[1]: Leaving directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-PGu0Vq'
         
       exitCode: 0
   -
@@ -1169,8 +1169,8 @@ events:
       - "CMakeLists.txt:22 (find_package)"
     description: "The MPI test test_mpi for C in mode normal"
     directories:
-      source: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-UFF1Ik"
-      binary: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-UFF1Ik"
+      source: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-cEHbxo"
+      binary: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-cEHbxo"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -1180,17 +1180,17 @@ events:
       variable: "MPI_RESULT_C_test_mpi_normal"
       cached: true
       stdout: |
-        Change Dir: '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-UFF1Ik'
+        Change Dir: '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-cEHbxo'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_ead4c/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_ead4c.dir/build.make CMakeFiles/cmTC_ead4c.dir/build
-        gmake[1]: Entering directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-UFF1Ik'
-        Building C object CMakeFiles/cmTC_ead4c.dir/test_mpi.c.o
-        /usr/bin/cc  -isystem /usr/lib/aarch64-linux-gnu/openmpi/include -isystem /usr/lib/aarch64-linux-gnu/openmpi/include/openmpi -std=gnu99 -o CMakeFiles/cmTC_ead4c.dir/test_mpi.c.o -c /home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-UFF1Ik/test_mpi.c
-        Linking C executable cmTC_ead4c
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ead4c.dir/link.txt --verbose=1
-        /usr/bin/cc -L/usr/lib/aarch64-linux-gnu/openmpi/lib CMakeFiles/cmTC_ead4c.dir/test_mpi.c.o -o cmTC_ead4c  /usr/lib/aarch64-linux-gnu/libmpi.so 
-        gmake[1]: Leaving directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-UFF1Ik'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_49758/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_49758.dir/build.make CMakeFiles/cmTC_49758.dir/build
+        gmake[1]: Entering directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-cEHbxo'
+        Building C object CMakeFiles/cmTC_49758.dir/test_mpi.c.o
+        /usr/bin/cc  -isystem /usr/lib/aarch64-linux-gnu/openmpi/include -isystem /usr/lib/aarch64-linux-gnu/openmpi/include/openmpi -std=gnu99 -o CMakeFiles/cmTC_49758.dir/test_mpi.c.o -c /home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-cEHbxo/test_mpi.c
+        Linking C executable cmTC_49758
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_49758.dir/link.txt --verbose=1
+        /usr/bin/cc -L/usr/lib/aarch64-linux-gnu/openmpi/lib CMakeFiles/cmTC_49758.dir/test_mpi.c.o -o cmTC_49758  /usr/lib/aarch64-linux-gnu/libmpi.so 
+        gmake[1]: Leaving directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-cEHbxo'
         
       exitCode: 0
   -
@@ -1211,8 +1211,8 @@ events:
       - "CMakeLists.txt:22 (find_package)"
     description: "The MPI test test_mpi for C in mode normal"
     directories:
-      source: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-1t247Q"
-      binary: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-1t247Q"
+      source: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-msD0BY"
+      binary: "/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-msD0BY"
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -1222,17 +1222,17 @@ events:
       variable: "MPI_RESULT_C_test_mpi_normal"
       cached: true
       stdout: |
-        Change Dir: '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-1t247Q'
+        Change Dir: '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-msD0BY'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_d9155/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_d9155.dir/build.make CMakeFiles/cmTC_d9155.dir/build
-        gmake[1]: Entering directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-1t247Q'
-        Building C object CMakeFiles/cmTC_d9155.dir/test_mpi.c.o
-        /usr/bin/cc  -isystem /usr/lib/aarch64-linux-gnu/openmpi/include -isystem /usr/lib/aarch64-linux-gnu/openmpi/include/openmpi -std=gnu99 -o CMakeFiles/cmTC_d9155.dir/test_mpi.c.o -c /home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-1t247Q/test_mpi.c
-        Linking C executable cmTC_d9155
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d9155.dir/link.txt --verbose=1
-        /usr/bin/cc -L/usr/lib/aarch64-linux-gnu/openmpi/lib CMakeFiles/cmTC_d9155.dir/test_mpi.c.o -o cmTC_d9155  /usr/lib/aarch64-linux-gnu/libmpi.so 
-        gmake[1]: Leaving directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-1t247Q'
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_05c06/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_05c06.dir/build.make CMakeFiles/cmTC_05c06.dir/build
+        gmake[1]: Entering directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-msD0BY'
+        Building C object CMakeFiles/cmTC_05c06.dir/test_mpi.c.o
+        /usr/bin/cc  -isystem /usr/lib/aarch64-linux-gnu/openmpi/include -isystem /usr/lib/aarch64-linux-gnu/openmpi/include/openmpi -std=gnu99 -o CMakeFiles/cmTC_05c06.dir/test_mpi.c.o -c /home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-msD0BY/test_mpi.c
+        Linking C executable cmTC_05c06
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_05c06.dir/link.txt --verbose=1
+        /usr/bin/cc -L/usr/lib/aarch64-linux-gnu/openmpi/lib CMakeFiles/cmTC_05c06.dir/test_mpi.c.o -o cmTC_05c06  /usr/lib/aarch64-linux-gnu/libmpi.so 
+        gmake[1]: Leaving directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeScratch/TryCompile-msD0BY'
         
       exitCode: 0
   -
@@ -1254,14 +1254,14 @@ events:
       stdout: |
         Change Dir: '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeTmp'
         
-        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_47b43/fast
-        /usr/bin/gmake  -f CMakeFiles/cmTC_47b43.dir/build.make CMakeFiles/cmTC_47b43.dir/build
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_dd7a2/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_dd7a2.dir/build.make CMakeFiles/cmTC_dd7a2.dir/build
         gmake[1]: Entering directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeTmp'
-        Building C object CMakeFiles/cmTC_47b43.dir/OpenMPCheckVersion.c.o
-        /usr/bin/cc   -fopenmp -o CMakeFiles/cmTC_47b43.dir/OpenMPCheckVersion.c.o -c /home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/FindOpenMP/OpenMPCheckVersion.c
-        Linking C executable cmTC_47b43
-        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_47b43.dir/link.txt --verbose=1
-        /usr/bin/cc  -fopenmp CMakeFiles/cmTC_47b43.dir/OpenMPCheckVersion.c.o -o cmTC_47b43 
+        Building C object CMakeFiles/cmTC_dd7a2.dir/OpenMPCheckVersion.c.o
+        /usr/bin/cc   -fopenmp -o CMakeFiles/cmTC_dd7a2.dir/OpenMPCheckVersion.c.o -c /home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/FindOpenMP/OpenMPCheckVersion.c
+        Linking C executable cmTC_dd7a2
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_dd7a2.dir/link.txt --verbose=1
+        /usr/bin/cc  -fopenmp CMakeFiles/cmTC_dd7a2.dir/OpenMPCheckVersion.c.o -o cmTC_dd7a2 
         gmake[1]: Leaving directory '/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam/CMakeFiles/CMakeTmp'
         
       exitCode: 0

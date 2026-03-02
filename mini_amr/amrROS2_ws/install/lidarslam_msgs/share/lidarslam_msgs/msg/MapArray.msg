@@ -1,1 +1,5 @@
-/home/smr/workspaces/mini_amr/amrROS2_ws/src/lidarslam_ros2/lidarslam_msgs/msg/MapArray.msg
+std_msgs/Header header
+lidarslam_msgs/SubMap[] submaps
+int8 cloud_coordinate
+int8 LOCAL = 0
+int8 GLOBAL = 1

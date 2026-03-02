@@ -1,0 +1,64 @@
+[0.089s] Invoking command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/dock_lidar': AMENT_PREFIX_PATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy LD_LIBRARY_PATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/smr/workspaces/mini_amr/amrROS2_ws/src/autodock/dock_lidar -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/smr/workspaces/mini_amr/amrROS2_ws/install/dock_lidar
+[0.305s] -- The C compiler identification is GNU 13.3.0
+[0.581s] -- The CXX compiler identification is GNU 13.3.0
+[0.689s] -- Detecting C compiler ABI info
+[1.146s] -- Detecting C compiler ABI info - done
+[1.198s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.200s] -- Detecting C compile features
+[1.203s] -- Detecting C compile features - done
+[1.269s] -- Detecting CXX compiler ABI info
+[1.881s] -- Detecting CXX compiler ABI info - done
+[1.928s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.929s] -- Detecting CXX compile features
+[1.929s] -- Detecting CXX compile features - done
+[1.938s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[2.545s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[2.859s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[3.047s] -- Found geometry_msgs: 5.3.6 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[3.150s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[3.186s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[3.222s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.263s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.356s] -- Found tf2: 0.36.16 (/opt/ros/jazzy/share/tf2/cmake)
+[3.370s] -- Found tf2_ros: 0.36.19 (/opt/ros/jazzy/share/tf2_ros/cmake)
+[3.652s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[3.663s] -- Found rmw_cyclonedds_cpp: 2.2.3 (/opt/ros/jazzy/share/rmw_cyclonedds_cpp/cmake)
+[3.750s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[4.822s] -- Found tf2_geometry_msgs: 0.36.16 (/opt/ros/jazzy/share/tf2_geometry_msgs/cmake)
+[5.049s] -- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)
+[5.063s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[5.064s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[5.107s] -- Found angles: 1.16.1 (/opt/ros/jazzy/share/angles/cmake)
+[5.167s] -- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[5.407s] -- Found rclpy: 7.1.6 (/opt/ros/jazzy/share/rclpy/cmake)
+[5.449s] -- Found nav_msgs: 5.3.6 (/opt/ros/jazzy/share/nav_msgs/cmake)
+[5.752s] -- Found nav2_msgs: 1.3.10 (/opt/ros/jazzy/share/nav2_msgs/cmake)
+[6.462s] -- Found custom_interface: 0.0.0 (/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/share/custom_interface/cmake)
+[6.640s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[7.431s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[7.433s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/smr/workspaces/mini_amr/amrROS2_ws/src/autodock/dock_lidar/include>
+[7.433s] -- Configured cppcheck exclude dirs and/or files: 
+[7.438s] -- Added test 'flake8' to check Python code syntax and style conventions
+[7.439s] -- Configured 'flake8' exclude dirs and/or files: 
+[7.445s] -- Added test 'lint_cmake' to check CMake code style
+[7.450s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[7.460s] -- Added test 'uncrustify' to check C / C++ code style
+[7.460s] -- Configured uncrustify additional arguments: 
+[7.466s] -- Added test 'xmllint' to check XML markup files
+[7.488s] -- Configuring done (7.4s)
+[7.642s] -- Generating done (0.1s)
+[7.689s] -- Build files have been written to: /home/smr/workspaces/mini_amr/amrROS2_ws/build/dock_lidar
+[7.786s] Invoked command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/dock_lidar' returned '0': AMENT_PREFIX_PATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy LD_LIBRARY_PATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/smr/workspaces/mini_amr/amrROS2_ws/src/autodock/dock_lidar -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/smr/workspaces/mini_amr/amrROS2_ws/install/dock_lidar
+[7.788s] Invoking command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/dock_lidar': AMENT_PREFIX_PATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy LD_LIBRARY_PATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/smr/workspaces/mini_amr/amrROS2_ws/build/dock_lidar -- -j8 -l8
+[8.239s] [ 14%] [32mBuilding CXX object CMakeFiles/dock_coordinates.dir/src/dock_coordinates.cpp.o[0m
+[28.201s] [ 28%] [32mBuilding CXX object CMakeFiles/dock_coordinates.dir/src/tf2listener.cpp.o[0m
+[33.743s] [ 42%] [32mBuilding CXX object CMakeFiles/dock_coordinates.dir/src/icp_2d.cpp.o[0m
+[33.744s] [ 71%] [32mBuilding CXX object CMakeFiles/dock_coordinates.dir/src/laser_processor.cpp.o[0m
+[33.744s] [ 71%] [32mBuilding CXX object CMakeFiles/dock_coordinates.dir/src/linear_pose_filter_2d.cpp.o[0m
+[35.338s] [ 85%] [32mBuilding CXX object CMakeFiles/dock_coordinates.dir/src/perception.cpp.o[0m
+[48.753s] gmake[2]: *** Deleting file 'CMakeFiles/dock_coordinates.dir/src/perception.cpp.o'
+[48.753s] gmake[2]: *** Deleting file 'CMakeFiles/dock_coordinates.dir/src/icp_2d.cpp.o'
+[48.755s] gmake[2]: *** [CMakeFiles/dock_coordinates.dir/build.make:90: CMakeFiles/dock_coordinates.dir/src/perception.cpp.o] Interrupt
+[48.756s] gmake[2]: *** [CMakeFiles/dock_coordinates.dir/build.make:132: CMakeFiles/dock_coordinates.dir/src/icp_2d.cpp.o] Interrupt
+[48.757s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/dock_coordinates.dir/all] Interrupt
+[48.758s] gmake: *** [Makefile:146: all] Interrupt

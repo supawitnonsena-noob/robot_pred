@@ -1,0 +1,32 @@
+[0.029s] Invoking command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/modbus_server': AMENT_PREFIX_PATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy LD_LIBRARY_PATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/smr/workspaces/mini_amr/amrROS2_ws/src/modbus_server -DCMAKE_INSTALL_PREFIX=/home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_server
+[0.115s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.560s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.571s] -- Found rclcpp: 28.1.13 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.615s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.628s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.645s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.664s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.750s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.752s] -- Found rmw_cyclonedds_cpp: 2.2.3 (/opt/ros/jazzy/share/rmw_cyclonedds_cpp/cmake)
+[0.787s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[0.867s] -- Found rclcpp_action: 28.1.13 (/opt/ros/jazzy/share/rclcpp_action/cmake)
+[0.921s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[1.006s] [31mCMake Error at CMakeLists.txt:18 (find_package):
+[1.007s]   By not providing "Findlibros2qt.cmake" in CMAKE_MODULE_PATH this project
+[1.007s]   has asked CMake to find a package configuration file provided by
+[1.007s]   "libros2qt", but CMake did not find one.
+[1.007s] 
+[1.007s]   Could not find a package configuration file provided by "libros2qt" with
+[1.007s]   any of the following names:
+[1.007s] 
+[1.007s]     libros2qtConfig.cmake
+[1.007s]     libros2qt-config.cmake
+[1.007s] 
+[1.008s]   Add the installation prefix of "libros2qt" to CMAKE_PREFIX_PATH or set
+[1.008s]   "libros2qt_DIR" to a directory containing one of the above files.  If
+[1.008s]   "libros2qt" provides a separate development package or SDK, be sure it has
+[1.008s]   been installed.
+[1.008s] 
+[1.008s] [0m
+[1.008s] -- Configuring incomplete, errors occurred!
+[1.028s] Invoked command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/modbus_server' returned '1': AMENT_PREFIX_PATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy LD_LIBRARY_PATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/smr/workspaces/mini_amr/amrROS2_ws/src/modbus_server -DCMAKE_INSTALL_PREFIX=/home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_server

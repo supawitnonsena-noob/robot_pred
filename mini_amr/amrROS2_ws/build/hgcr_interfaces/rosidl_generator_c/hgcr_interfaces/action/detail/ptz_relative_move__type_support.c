@@ -4,10 +4,10 @@
 
 #include <string.h>
 
+#include "hgcr_interfaces/action/detail/ptz_relative_move__type_support.h"
+#include "rosidl_typesupport_interface/macros.h"
 #include "hgcr_interfaces/action/detail/ptz_relative_move__struct.h"
 #include "hgcr_interfaces/action/detail/ptz_relative_move__functions.h"
-#include "rosidl_typesupport_interface/macros.h"
-#include "hgcr_interfaces/action/detail/ptz_relative_move__type_support.h"
 
 #ifdef __cplusplus
 extern "C"

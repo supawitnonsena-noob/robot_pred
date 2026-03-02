@@ -4,6 +4,7 @@
 /home/smr/workspaces/mini_amr/amrROS2_ws/install/bringup/share/bringup/launch/camera.launch.py
 /home/smr/workspaces/mini_amr/amrROS2_ws/install/bringup/share/bringup/launch/gazebo.launch.py
 /home/smr/workspaces/mini_amr/amrROS2_ws/install/bringup/share/bringup/launch/myslam_start.py
+/home/smr/workspaces/mini_amr/amrROS2_ws/install/bringup/share/bringup/launch/test_moter.py
 /home/smr/workspaces/mini_amr/amrROS2_ws/install/bringup/share/bringup/config/NOTE_USE_ONLY_bringup.yaml.MD
 /home/smr/workspaces/mini_amr/amrROS2_ws/install/bringup/share/bringup/config/bringup.yaml
 /home/smr/workspaces/mini_amr/amrROS2_ws/install/bringup/share/bringup/config/bringup_map.yaml

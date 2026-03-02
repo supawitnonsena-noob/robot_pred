@@ -1,1 +1,522 @@
-/home/smr/workspaces/mini_amr/amrROS2_ws/build/hgcr_interfaces/rosidl_generator_type_description/hgcr_interfaces/action/GotoPreset.json
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "hgcr_interfaces/action/GotoPreset",
+      "fields": [
+        {
+          "name": "goal",
+          "type": {
+            "type_id": 1,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": "hgcr_interfaces/action/GotoPreset_Goal"
+          },
+          "default_value": ""
+        },
+        {
+          "name": "result",
+          "type": {
+            "type_id": 1,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": "hgcr_interfaces/action/GotoPreset_Result"
+          },
+          "default_value": ""
+        },
+        {
+          "name": "feedback",
+          "type": {
+            "type_id": 1,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": "hgcr_interfaces/action/GotoPreset_Feedback"
+          },
+          "default_value": ""
+        },
+        {
+          "name": "send_goal_service",
+          "type": {
+            "type_id": 1,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": "hgcr_interfaces/action/GotoPreset_SendGoal"
+          },
+          "default_value": ""
+        },
+        {
+          "name": "get_result_service",
+          "type": {
+            "type_id": 1,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": "hgcr_interfaces/action/GotoPreset_GetResult"
+          },
+          "default_value": ""
+        },
+        {
+          "name": "feedback_message",
+          "type": {
+            "type_id": 1,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": "hgcr_interfaces/action/GotoPreset_FeedbackMessage"
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": [
+      {
+        "type_name": "builtin_interfaces/msg/Time",
+        "fields": [
+          {
+            "name": "sec",
+            "type": {
+              "type_id": 6,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          },
+          {
+            "name": "nanosec",
+            "type": {
+              "type_id": 7,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          }
+        ]
+      },
+      {
+        "type_name": "hgcr_interfaces/action/GotoPreset_Feedback",
+        "fields": [
+          {
+            "name": "status",
+            "type": {
+              "type_id": 17,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          }
+        ]
+      },
+      {
+        "type_name": "hgcr_interfaces/action/GotoPreset_FeedbackMessage",
+        "fields": [
+          {
+            "name": "goal_id",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "unique_identifier_msgs/msg/UUID"
+            },
+            "default_value": ""
+          },
+          {
+            "name": "feedback",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "hgcr_interfaces/action/GotoPreset_Feedback"
+            },
+            "default_value": ""
+          }
+        ]
+      },
+      {
+        "type_name": "hgcr_interfaces/action/GotoPreset_GetResult",
+        "fields": [
+          {
+            "name": "request_message",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "hgcr_interfaces/action/GotoPreset_GetResult_Request"
+            },
+            "default_value": ""
+          },
+          {
+            "name": "response_message",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "hgcr_interfaces/action/GotoPreset_GetResult_Response"
+            },
+            "default_value": ""
+          },
+          {
+            "name": "event_message",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "hgcr_interfaces/action/GotoPreset_GetResult_Event"
+            },
+            "default_value": ""
+          }
+        ]
+      },
+      {
+        "type_name": "hgcr_interfaces/action/GotoPreset_GetResult_Event",
+        "fields": [
+          {
+            "name": "info",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "service_msgs/msg/ServiceEventInfo"
+            },
+            "default_value": ""
+          },
+          {
+            "name": "request",
+            "type": {
+              "type_id": 97,
+              "capacity": 1,
+              "string_capacity": 0,
+              "nested_type_name": "hgcr_interfaces/action/GotoPreset_GetResult_Request"
+            },
+            "default_value": ""
+          },
+          {
+            "name": "response",
+            "type": {
+              "type_id": 97,
+              "capacity": 1,
+              "string_capacity": 0,
+              "nested_type_name": "hgcr_interfaces/action/GotoPreset_GetResult_Response"
+            },
+            "default_value": ""
+          }
+        ]
+      },
+      {
+        "type_name": "hgcr_interfaces/action/GotoPreset_GetResult_Request",
+        "fields": [
+          {
+            "name": "goal_id",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "unique_identifier_msgs/msg/UUID"
+            },
+            "default_value": ""
+          }
+        ]
+      },
+      {
+        "type_name": "hgcr_interfaces/action/GotoPreset_GetResult_Response",
+        "fields": [
+          {
+            "name": "status",
+            "type": {
+              "type_id": 2,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          },
+          {
+            "name": "result",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "hgcr_interfaces/action/GotoPreset_Result"
+            },
+            "default_value": ""
+          }
+        ]
+      },
+      {
+        "type_name": "hgcr_interfaces/action/GotoPreset_Goal",
+        "fields": [
+          {
+            "name": "preset_id",
+            "type": {
+              "type_id": 6,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          }
+        ]
+      },
+      {
+        "type_name": "hgcr_interfaces/action/GotoPreset_Result",
+        "fields": [
+          {
+            "name": "result",
+            "type": {
+              "type_id": 17,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          }
+        ]
+      },
+      {
+        "type_name": "hgcr_interfaces/action/GotoPreset_SendGoal",
+        "fields": [
+          {
+            "name": "request_message",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "hgcr_interfaces/action/GotoPreset_SendGoal_Request"
+            },
+            "default_value": ""
+          },
+          {
+            "name": "response_message",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "hgcr_interfaces/action/GotoPreset_SendGoal_Response"
+            },
+            "default_value": ""
+          },
+          {
+            "name": "event_message",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "hgcr_interfaces/action/GotoPreset_SendGoal_Event"
+            },
+            "default_value": ""
+          }
+        ]
+      },
+      {
+        "type_name": "hgcr_interfaces/action/GotoPreset_SendGoal_Event",
+        "fields": [
+          {
+            "name": "info",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "service_msgs/msg/ServiceEventInfo"
+            },
+            "default_value": ""
+          },
+          {
+            "name": "request",
+            "type": {
+              "type_id": 97,
+              "capacity": 1,
+              "string_capacity": 0,
+              "nested_type_name": "hgcr_interfaces/action/GotoPreset_SendGoal_Request"
+            },
+            "default_value": ""
+          },
+          {
+            "name": "response",
+            "type": {
+              "type_id": 97,
+              "capacity": 1,
+              "string_capacity": 0,
+              "nested_type_name": "hgcr_interfaces/action/GotoPreset_SendGoal_Response"
+            },
+            "default_value": ""
+          }
+        ]
+      },
+      {
+        "type_name": "hgcr_interfaces/action/GotoPreset_SendGoal_Request",
+        "fields": [
+          {
+            "name": "goal_id",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "unique_identifier_msgs/msg/UUID"
+            },
+            "default_value": ""
+          },
+          {
+            "name": "goal",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "hgcr_interfaces/action/GotoPreset_Goal"
+            },
+            "default_value": ""
+          }
+        ]
+      },
+      {
+        "type_name": "hgcr_interfaces/action/GotoPreset_SendGoal_Response",
+        "fields": [
+          {
+            "name": "accepted",
+            "type": {
+              "type_id": 15,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          },
+          {
+            "name": "stamp",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "builtin_interfaces/msg/Time"
+            },
+            "default_value": ""
+          }
+        ]
+      },
+      {
+        "type_name": "service_msgs/msg/ServiceEventInfo",
+        "fields": [
+          {
+            "name": "event_type",
+            "type": {
+              "type_id": 3,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          },
+          {
+            "name": "stamp",
+            "type": {
+              "type_id": 1,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": "builtin_interfaces/msg/Time"
+            },
+            "default_value": ""
+          },
+          {
+            "name": "client_gid",
+            "type": {
+              "type_id": 51,
+              "capacity": 16,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          },
+          {
+            "name": "sequence_number",
+            "type": {
+              "type_id": 8,
+              "capacity": 0,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          }
+        ]
+      },
+      {
+        "type_name": "unique_identifier_msgs/msg/UUID",
+        "fields": [
+          {
+            "name": "uuid",
+            "type": {
+              "type_id": 51,
+              "capacity": 16,
+              "string_capacity": 0,
+              "nested_type_name": ""
+            },
+            "default_value": ""
+          }
+        ]
+      }
+    ]
+  },
+  "type_hashes": [
+    {
+      "type_name": "hgcr_interfaces/action/GotoPreset",
+      "hash_string": "RIHS01_84f3a400ab3e2dc4494674dfe8dd0ace922a0183a6b25953f7c1c6dc4c85eb66"
+    },
+    {
+      "type_name": "builtin_interfaces/msg/Time",
+      "hash_string": "RIHS01_b106235e25a4c5ed35098aa0a61a3ee9c9b18d197f398b0e4206cea9acf9c197"
+    },
+    {
+      "type_name": "hgcr_interfaces/action/GotoPreset_Feedback",
+      "hash_string": "RIHS01_61906ac9b526ffcd2e1fafe3f7a0f17deb49d073070c9ace4e743bde7bd833c6"
+    },
+    {
+      "type_name": "hgcr_interfaces/action/GotoPreset_FeedbackMessage",
+      "hash_string": "RIHS01_801f0df5988dc03eb1ff6db410ae73c79e4b5d8e2e4ba75ef330637213600794"
+    },
+    {
+      "type_name": "hgcr_interfaces/action/GotoPreset_GetResult",
+      "hash_string": "RIHS01_af3c9ae5eb9dc1ffa0e3d2a058cf9dc9ee0ed1f11b78bc437e888a965920765a"
+    },
+    {
+      "type_name": "hgcr_interfaces/action/GotoPreset_GetResult_Event",
+      "hash_string": "RIHS01_fc45f5488d846652eb44f8f630d505c5634e91050b67f6b841872c5acd5df19d"
+    },
+    {
+      "type_name": "hgcr_interfaces/action/GotoPreset_GetResult_Request",
+      "hash_string": "RIHS01_97350c3de077d3c6b3a54c1390f6c881df87d95e0eb215706d5803fd158bf4b6"
+    },
+    {
+      "type_name": "hgcr_interfaces/action/GotoPreset_GetResult_Response",
+      "hash_string": "RIHS01_d962c26a7c833c3fb6a439470dda9b3450633b746eed7fcc0e66241eb0b04e15"
+    },
+    {
+      "type_name": "hgcr_interfaces/action/GotoPreset_Goal",
+      "hash_string": "RIHS01_648dbd5d6fa999a9c7a99da3f9459798e12c641eb30be0affbe05d88c2854a90"
+    },
+    {
+      "type_name": "hgcr_interfaces/action/GotoPreset_Result",
+      "hash_string": "RIHS01_1c6756ee2dc8f727dd631270f8ffb2292bdb487f840941b3f530cf53834a9ae2"
+    },
+    {
+      "type_name": "hgcr_interfaces/action/GotoPreset_SendGoal",
+      "hash_string": "RIHS01_108a562f63516da2b0bb01f8aa294db7fcad453052f6c30bbc07d73ceafe7fb4"
+    },
+    {
+      "type_name": "hgcr_interfaces/action/GotoPreset_SendGoal_Event",
+      "hash_string": "RIHS01_4ee7d3e22d61f0e13e0d1ebb6049c393eb3ff61d46a77669ddf210d039949faf"
+    },
+    {
+      "type_name": "hgcr_interfaces/action/GotoPreset_SendGoal_Request",
+      "hash_string": "RIHS01_2f99f12a5614913ced3a6dbcb1b3bae208ea2304a979be48fe53fb12704458df"
+    },
+    {
+      "type_name": "hgcr_interfaces/action/GotoPreset_SendGoal_Response",
+      "hash_string": "RIHS01_a3bae2892e3d801c2494ec9d7cd1857f1958bbfe0b119eebb6331a014d2d3a7d"
+    },
+    {
+      "type_name": "service_msgs/msg/ServiceEventInfo",
+      "hash_string": "RIHS01_41bcbbe07a75c9b52bc96bfd5c24d7f0fc0a08c0cb7921b3373c5732345a6f45"
+    },
+    {
+      "type_name": "unique_identifier_msgs/msg/UUID",
+      "hash_string": "RIHS01_1b8e8aca958cbea28fe6ef60bf6c19b683c97a9ef60bb34752067d0f2f7ab437"
+    }
+  ]
+}

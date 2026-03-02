@@ -27,10 +27,7 @@ def generate_launch_description():
         parameters=[main_param_dir],
         remappings=[
             ('/input_cloud', '/velodyne_points'), 
-            ('/imu', '/imu/data_raw'),
-            # ('/tf', 'tf'),             
-            # ('/tf_static', 'tf_static'),       
-            ('/odom', '/odometry/filtered')],
+            ('/imu', '/imu/data_raw')],
         output='screen'
         )
 
@@ -52,11 +49,11 @@ def generate_launch_description():
         output='screen'
         )
     
-    rviz = launch_ros.actions.Node(
-        package='rviz2',
-        executable='rviz2',
-        arguments=['-d', rviz_param_dir]
-        )
+    # rviz = launch_ros.actions.Node(
+    #     package='rviz2',
+    #     executable='rviz2',
+    #     arguments=['-d', rviz_param_dir]
+    #     )
 
 
     return launch.LaunchDescription([
@@ -67,5 +64,5 @@ def generate_launch_description():
         mapping,
         # tf,
         graphbasedslam,
-        rviz,
+        # rviz,
             ])

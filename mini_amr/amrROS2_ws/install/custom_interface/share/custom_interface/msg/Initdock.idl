@@ -1,1 +1,18 @@
-/home/smr/workspaces/mini_amr/amrROS2_ws/build/custom_interface/rosidl_adapter/custom_interface/msg/Initdock.idl
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from custom_interface/msg/Initdock.msg
+// generated code does not contain a copyright notice
+
+
+module custom_interface {
+  module msg {
+    struct Initdock {
+      double x;
+
+      double y;
+
+      double z;
+
+      double w;
+    };
+  };
+};

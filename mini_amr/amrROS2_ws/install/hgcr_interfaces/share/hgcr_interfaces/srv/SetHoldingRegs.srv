@@ -1,1 +1,4 @@
-/home/smr/workspaces/mini_amr/amrROS2_ws/src/hgcr_interfaces/srv/SetHoldingRegs.srv
+int32 address
+int32 value
+---
+string result

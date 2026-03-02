@@ -1,1 +1,4 @@
-/home/smr/workspaces/mini_amr/amrROS2_ws/src/autodock/custom_interface/msg/Initdock.msg
+float64 x
+float64 y
+float64 z
+float64 w

@@ -1,1 +1,8 @@
-/home/smr/workspaces/mini_amr/amrROS2_ws/src/hgcr_interfaces/action/PTZRelativeMove.action
+int32 pan 
+int32 tilt 
+int32 zoom
+int32 vel 
+---
+string result
+---
+string status 

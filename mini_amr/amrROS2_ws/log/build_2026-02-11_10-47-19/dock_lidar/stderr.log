@@ -1,0 +1,6 @@
+gmake[2]: *** Deleting file 'CMakeFiles/dock_coordinates.dir/src/perception.cpp.o'
+gmake[2]: *** Deleting file 'CMakeFiles/dock_coordinates.dir/src/icp_2d.cpp.o'
+gmake[2]: *** [CMakeFiles/dock_coordinates.dir/build.make:90: CMakeFiles/dock_coordinates.dir/src/perception.cpp.o] Interrupt
+gmake[2]: *** [CMakeFiles/dock_coordinates.dir/build.make:132: CMakeFiles/dock_coordinates.dir/src/icp_2d.cpp.o] Interrupt
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/dock_coordinates.dir/all] Interrupt
+gmake: *** [Makefile:146: all] Interrupt

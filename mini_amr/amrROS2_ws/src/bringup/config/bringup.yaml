@@ -1,7 +1,7 @@
 ekf_filter_node:
     ros__parameters:
-            # frequency: 40.0
-            frequency: 15.0
+            frequency: 20.0
+            # frequency: 15.0
             two_d_mode: true
             publish_tf: true
      
@@ -83,10 +83,10 @@ scan_to_scan_filter_chain:
       type: laser_filters/LaserScanBoxFilter
       params: #[0.24, 0.22], [-0.24, 0.22], [-0.24, -0.22], [0.24, -0.22]
         box_frame: laser
-        min_x: -0.27
-        max_x: 0.27
-        min_y: -0.27
-        max_y: 0.27
+        min_x: -0.40
+        max_x: 0.40
+        min_y: -0.40
+        max_y: 0.40
         min_z: -0.1
         max_z: 0.1
     filter2:

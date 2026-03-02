@@ -1,0 +1,17 @@
+[2.328s] Invoking command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/battery_management': PYTHONPATH=/home/smr/workspaces/mini_amr/amrROS2_ws/build/battery_management/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/smr/workspaces/mini_amr/amrROS2_ws/build/battery_management/build --no-deps symlink_data
+[2.832s] running develop
+[3.121s] running egg_info
+[3.143s] writing battery_management.egg-info/PKG-INFO
+[3.143s] writing dependency_links to battery_management.egg-info/dependency_links.txt
+[3.144s] writing entry points to battery_management.egg-info/entry_points.txt
+[3.145s] writing requirements to battery_management.egg-info/requires.txt
+[3.146s] writing top-level names to battery_management.egg-info/top_level.txt
+[3.194s] reading manifest file 'battery_management.egg-info/SOURCES.txt'
+[3.195s] writing manifest file 'battery_management.egg-info/SOURCES.txt'
+[3.223s] running build_ext
+[3.224s] Creating /home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management/lib/python3.12/site-packages/battery-management.egg-link (link to .)
+[3.224s] Installing battery_manager_node script to /home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management/lib/battery_management
+[3.225s] 
+[3.226s] Installed /home/smr/workspaces/mini_amr/amrROS2_ws/build/battery_management
+[3.226s] running symlink_data
+[3.583s] Invoked command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/battery_management' returned '0': PYTHONPATH=/home/smr/workspaces/mini_amr/amrROS2_ws/build/battery_management/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/smr/workspaces/mini_amr/amrROS2_ws/build/battery_management/build --no-deps symlink_data

@@ -1,1 +1,3 @@
-/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam_msgs/ament_cmake_environment_hooks/pythonpath.sh
+# generated from ament_package/template/environment_hook/pythonpath.sh.in
+
+ament_prepend_unique_value PYTHONPATH "$AMENT_CURRENT_PREFIX/lib/python3.12/site-packages"

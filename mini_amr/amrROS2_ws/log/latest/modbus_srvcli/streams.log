@@ -1,0 +1,17 @@
+[1.387s] Invoking command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/modbus_srvcli': AMENT_PREFIX_PATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/smr/workspaces/mini_amr/amrROS2_ws/build/modbus_srvcli/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_srvcli/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/smr/workspaces/mini_amr/amrROS2_ws/build/modbus_srvcli/build --no-deps symlink_data
+[1.848s] running develop
+[2.120s] running egg_info
+[2.145s] writing modbus_srvcli.egg-info/PKG-INFO
+[2.146s] writing dependency_links to modbus_srvcli.egg-info/dependency_links.txt
+[2.147s] writing entry points to modbus_srvcli.egg-info/entry_points.txt
+[2.147s] writing requirements to modbus_srvcli.egg-info/requires.txt
+[2.148s] writing top-level names to modbus_srvcli.egg-info/top_level.txt
+[2.201s] reading manifest file 'modbus_srvcli.egg-info/SOURCES.txt'
+[2.202s] writing manifest file 'modbus_srvcli.egg-info/SOURCES.txt'
+[2.231s] running build_ext
+[2.232s] Creating /home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_srvcli/lib/python3.12/site-packages/modbus-srvcli.egg-link (link to .)
+[2.232s] Installing client script to /home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_srvcli/lib/modbus_srvcli
+[2.233s] 
+[2.233s] Installed /home/smr/workspaces/mini_amr/amrROS2_ws/build/modbus_srvcli
+[2.234s] running symlink_data
+[2.367s] Invoked command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/modbus_srvcli' returned '0': AMENT_PREFIX_PATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/smr/workspaces/mini_amr/amrROS2_ws/build/modbus_srvcli/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_srvcli/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/smr/workspaces/mini_amr/amrROS2_ws/build/modbus_srvcli/build --no-deps symlink_data

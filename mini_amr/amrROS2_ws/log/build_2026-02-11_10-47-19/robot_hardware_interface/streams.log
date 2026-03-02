@@ -1,0 +1,66 @@
+[0.034s] Invoking command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/robot_hardware_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake /home/smr/workspaces/mini_amr/amrROS2_ws/src/robot_hardware_interface -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_hardware_interface
+[1.235s] -- The C compiler identification is GNU 13.3.0
+[1.235s] -- The CXX compiler identification is GNU 13.3.0
+[1.235s] -- Detecting C compiler ABI info
+[1.236s] -- Detecting C compiler ABI info - done
+[1.243s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.243s] -- Detecting C compile features
+[1.244s] -- Detecting C compile features - done
+[1.269s] -- Detecting CXX compiler ABI info
+[1.744s] -- Detecting CXX compiler ABI info - done
+[1.778s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.779s] -- Detecting CXX compile features
+[1.780s] -- Detecting CXX compile features - done
+[1.804s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[2.337s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[2.565s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.760s] -- Found rclcpp: 28.1.13 (/opt/ros/jazzy/share/rclcpp/cmake)
+[2.981s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[3.038s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[3.113s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.196s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.522s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[3.534s] -- Found rmw_cyclonedds_cpp: 2.2.3 (/opt/ros/jazzy/share/rmw_cyclonedds_cpp/cmake)
+[3.669s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[3.912s] -- Found geometry_msgs: 5.3.6 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[4.022s] -- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[4.082s] -- Found nav_msgs: 5.3.6 (/opt/ros/jazzy/share/nav_msgs/cmake)
+[4.193s] -- Found action_msgs: 2.0.3 (/opt/ros/jazzy/share/action_msgs/cmake)
+[4.338s] -- LibSerial library found: /usr/lib/aarch64-linux-gnu/libserial.so
+[4.352s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[4.798s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[4.798s] -- Configured cppcheck include dirs: /home/smr/workspaces/mini_amr/amrROS2_ws/src/robot_hardware_interface/include
+[4.799s] -- Configured cppcheck exclude dirs and/or files: 
+[4.801s] -- Added test 'lint_cmake' to check CMake code style
+[4.804s] -- Added test 'uncrustify' to check C / C++ code style
+[4.804s] -- Configured uncrustify additional arguments: 
+[4.805s] -- Added test 'xmllint' to check XML markup files
+[4.812s] -- Configuring done (4.8s)
+[4.865s] -- Generating done (0.0s)
+[4.881s] -- Build files have been written to: /home/smr/workspaces/mini_amr/amrROS2_ws/build/robot_hardware_interface
+[4.910s] Invoked command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/robot_hardware_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake /home/smr/workspaces/mini_amr/amrROS2_ws/src/robot_hardware_interface -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_hardware_interface
+[4.911s] Invoking command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/robot_hardware_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake --build /home/smr/workspaces/mini_amr/amrROS2_ws/build/robot_hardware_interface -- -j8 -l8
+[12.013s] [ 33%] [32mBuilding CXX object CMakeFiles/robot_hardware.dir/src/hardware_interface_node.cpp.o[0m
+[12.013s] [ 66%] [32mBuilding CXX object CMakeFiles/robot_hardware.dir/src/robot_hardware_interface.cpp.o[0m
+[60.586s] [100%] [32m[1mLinking CXX executable robot_hardware[0m
+[62.137s] [100%] Built target robot_hardware
+[62.175s] Invoked command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/robot_hardware_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake --build /home/smr/workspaces/mini_amr/amrROS2_ws/build/robot_hardware_interface -- -j8 -l8
+[62.180s] Invoking command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/robot_hardware_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake --install /home/smr/workspaces/mini_amr/amrROS2_ws/build/robot_hardware_interface
+[62.193s] -- Install configuration: ""
+[62.193s] -- Execute custom install script
+[62.194s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_hardware_interface/lib/robot_hardware_interface/robot_hardware
+[62.210s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_hardware_interface/share/ament_index/resource_index/package_run_dependencies/robot_hardware_interface
+[62.241s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_hardware_interface/share/ament_index/resource_index/parent_prefix_path/robot_hardware_interface
+[62.261s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_hardware_interface/share/robot_hardware_interface/environment/ament_prefix_path.sh
+[62.289s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_hardware_interface/share/robot_hardware_interface/environment/ament_prefix_path.dsv
+[62.320s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_hardware_interface/share/robot_hardware_interface/environment/path.sh
+[62.349s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_hardware_interface/share/robot_hardware_interface/environment/path.dsv
+[62.365s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_hardware_interface/share/robot_hardware_interface/local_setup.bash
+[62.396s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_hardware_interface/share/robot_hardware_interface/local_setup.sh
+[62.426s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_hardware_interface/share/robot_hardware_interface/local_setup.zsh
+[62.455s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_hardware_interface/share/robot_hardware_interface/local_setup.dsv
+[62.483s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_hardware_interface/share/robot_hardware_interface/package.dsv
+[62.513s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_hardware_interface/share/ament_index/resource_index/packages/robot_hardware_interface
+[62.529s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_hardware_interface/share/robot_hardware_interface/cmake/robot_hardware_interfaceConfig.cmake
+[62.545s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_hardware_interface/share/robot_hardware_interface/cmake/robot_hardware_interfaceConfig-version.cmake
+[62.560s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_hardware_interface/share/robot_hardware_interface/package.xml

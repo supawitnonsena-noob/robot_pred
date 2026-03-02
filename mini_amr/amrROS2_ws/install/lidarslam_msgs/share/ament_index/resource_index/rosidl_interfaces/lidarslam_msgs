@@ -1,1 +1,4 @@
-/home/smr/workspaces/mini_amr/amrROS2_ws/build/lidarslam_msgs/ament_cmake_index/share/ament_index/resource_index/rosidl_interfaces/lidarslam_msgs
+msg/MapArray.idl
+msg/MapArray.msg
+msg/SubMap.idl
+msg/SubMap.msg

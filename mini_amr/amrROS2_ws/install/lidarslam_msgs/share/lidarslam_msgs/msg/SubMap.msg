@@ -1,1 +1,4 @@
-/home/smr/workspaces/mini_amr/amrROS2_ws/src/lidarslam_ros2/lidarslam_msgs/msg/SubMap.msg
+std_msgs/Header header
+float64 distance
+geometry_msgs/Pose pose
+sensor_msgs/PointCloud2 cloud

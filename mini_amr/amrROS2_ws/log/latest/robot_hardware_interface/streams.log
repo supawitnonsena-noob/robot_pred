@@ -1,0 +1,23 @@
+[0.516s] Invoking command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/robot_hardware_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake --build /home/smr/workspaces/mini_amr/amrROS2_ws/build/robot_hardware_interface -- -j8 -l8
+[0.833s] [100%] Built target robot_hardware
+[1.121s] Invoked command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/robot_hardware_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake --build /home/smr/workspaces/mini_amr/amrROS2_ws/build/robot_hardware_interface -- -j8 -l8
+[1.124s] Invoking command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/robot_hardware_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake --install /home/smr/workspaces/mini_amr/amrROS2_ws/build/robot_hardware_interface
+[1.166s] -- Install configuration: ""
+[1.168s] -- Execute custom install script
+[1.170s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_hardware_interface/lib/robot_hardware_interface/robot_hardware
+[1.171s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_hardware_interface/share/ament_index/resource_index/package_run_dependencies/robot_hardware_interface
+[1.172s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_hardware_interface/share/ament_index/resource_index/parent_prefix_path/robot_hardware_interface
+[1.172s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_hardware_interface/share/robot_hardware_interface/environment/ament_prefix_path.sh
+[1.173s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_hardware_interface/share/robot_hardware_interface/environment/ament_prefix_path.dsv
+[1.178s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_hardware_interface/share/robot_hardware_interface/environment/path.sh
+[1.178s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_hardware_interface/share/robot_hardware_interface/environment/path.dsv
+[1.179s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_hardware_interface/share/robot_hardware_interface/local_setup.bash
+[1.180s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_hardware_interface/share/robot_hardware_interface/local_setup.sh
+[1.181s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_hardware_interface/share/robot_hardware_interface/local_setup.zsh
+[1.182s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_hardware_interface/share/robot_hardware_interface/local_setup.dsv
+[1.182s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_hardware_interface/share/robot_hardware_interface/package.dsv
+[1.203s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_hardware_interface/share/ament_index/resource_index/packages/robot_hardware_interface
+[1.207s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_hardware_interface/share/robot_hardware_interface/cmake/robot_hardware_interfaceConfig.cmake
+[1.209s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_hardware_interface/share/robot_hardware_interface/cmake/robot_hardware_interfaceConfig-version.cmake
+[1.210s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_hardware_interface/share/robot_hardware_interface/package.xml
+[1.257s] Invoked command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/robot_hardware_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake --install /home/smr/workspaces/mini_amr/amrROS2_ws/build/robot_hardware_interface

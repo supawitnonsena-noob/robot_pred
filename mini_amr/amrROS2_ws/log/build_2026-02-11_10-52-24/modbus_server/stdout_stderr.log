@@ -1,0 +1,53 @@
+-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found rclcpp: 28.1.13 (/opt/ros/jazzy/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+-- Found rmw_cyclonedds_cpp: 2.2.3 (/opt/ros/jazzy/share/rmw_cyclonedds_cpp/cmake)
+-- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+-- Found rclcpp_action: 28.1.13 (/opt/ros/jazzy/share/rclcpp_action/cmake)
+-- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+-- Found libros2qt: 0.0.0 (/home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt/share/libros2qt/cmake)
+-- Found hgcr_interfaces: 0.0.0 (/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/share/hgcr_interfaces/cmake)
+[0mFoxy or newer rclcpp detected[0m
+-- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+-- Added test 'cppcheck' to perform static code analysis on C / C++ code
+-- Configured cppcheck include dirs: /home/smr/workspaces/mini_amr/amrROS2_ws/src/modbus_server/include/modbus_server
+-- Configured cppcheck exclude dirs and/or files: 
+-- Added test 'flake8' to check Python code syntax and style conventions
+-- Configured 'flake8' exclude dirs and/or files: 
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+-- Added test 'uncrustify' to check C / C++ code style
+-- Configured uncrustify additional arguments: 
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done (2.2s)
+-- Generating done (0.1s)
+-- Build files have been written to: /home/smr/workspaces/mini_amr/amrROS2_ws/build/modbus_server
+[  0%] Built target modbus_server_autogen_timestamp_deps
+[ 16%] [34m[1mAutomatic MOC and UIC for target modbus_server[0m
+[ 16%] Built target modbus_server_autogen
+[100%] Built target modbus_server
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_server/share/modbus_server/launch/modbus_ui.launch.py
+-- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_server/lib/modbus_server/modbus_server
+-- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_server/share/ament_index/resource_index/package_run_dependencies/modbus_server
+-- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_server/share/ament_index/resource_index/parent_prefix_path/modbus_server
+-- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_server/share/modbus_server/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_server/share/modbus_server/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_server/share/modbus_server/environment/path.sh
+-- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_server/share/modbus_server/environment/path.dsv
+-- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_server/share/modbus_server/local_setup.bash
+-- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_server/share/modbus_server/local_setup.sh
+-- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_server/share/modbus_server/local_setup.zsh
+-- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_server/share/modbus_server/local_setup.dsv
+-- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_server/share/modbus_server/package.dsv
+-- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_server/share/ament_index/resource_index/packages/modbus_server
+-- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_server/share/modbus_server/cmake/ament_cmake_export_definitions-extras.cmake
+-- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_server/share/modbus_server/cmake/modbus_serverConfig.cmake
+-- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_server/share/modbus_server/cmake/modbus_serverConfig-version.cmake
+-- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_server/share/modbus_server/package.xml

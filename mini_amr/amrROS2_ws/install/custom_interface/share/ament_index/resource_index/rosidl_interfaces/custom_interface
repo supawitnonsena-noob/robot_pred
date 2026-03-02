@@ -1,1 +1,4 @@
-/home/smr/workspaces/mini_amr/amrROS2_ws/build/custom_interface/ament_cmake_index/share/ament_index/resource_index/rosidl_interfaces/custom_interface
+action/Autodock.action
+action/Autodock.idl
+msg/Initdock.idl
+msg/Initdock.msg

@@ -2,7 +2,7 @@ import os
 from ament_index_python.packages import get_package_share_directory
 
 from launch import LaunchDescription
-from launch.actions import DeclareLaunchArgument, IncludeLaunchDescription, GroupAction
+from launch.actions import DeclareLaunchArgument, IncludeLaunchDescription, GroupAction, ExecuteProcess
 from launch.substitutions import Command, LaunchConfiguration, EnvironmentVariable
 from launch.conditions import IfCondition
 from launch_ros.actions import Node, PushRosNamespace, SetRemap
@@ -46,6 +46,18 @@ def generate_launch_description():
     robot_description = ParameterValue(Command(["xacro ", LaunchConfiguration("model")]),
                                        value_type=str)
 
+    
+    # ui_node = ExecuteProcess(
+    #     cmd=['python3', '/home/smr/workspaces/ui/robot_face.py'],
+    #     output='screen',
+    #     # 🔥 ระบุตัวแปรสภาพแวดล้อมเพื่อให้เด้งเข้าจอ :0 ของ NoMachine
+    #     additional_env={
+    #         'DISPLAY': ':0',
+    #         'XAUTHORITY': os.path.expanduser('~/.Xauthority')
+    #     }
+    # )
+
+   
     robot_state_publisher_node = Node(
         package="robot_state_publisher",
         executable="robot_state_publisher",
@@ -82,6 +94,7 @@ def generate_launch_description():
                     'model': 'VLP16',
                     'port': 2368,
                     'frame_id': 'velodyne',
+                    'rpm': 1200.0,
                 }],
             ),
             ComposableNode(
@@ -120,30 +133,6 @@ def generate_launch_description():
         arguments=['0.06', '0', '1.425', '0', '0', '0', 'base_link', 'velodyne']
     )
     
-    # scan = IncludeLaunchDescription(os.path.join(
-    #     get_package_share_directory("sllidar_ros2"),
-    #     "launch",
-    #     "sllidar_s2e_launch.py"),
-    #     launch_arguments={
-    #             'serial_port': '/dev/lidar_s3',
-    #     }.items()
-    # ) 
-    
-    # scan = Node(
-    #         package='sllidar_ros2',
-    #         executable='sllidar_node',
-    #         name='sllidar_node',
-    #         parameters=[{'channel_type': 'udp', 
-    #                      'udp_ip': '192.168.11.2',
-    #                      'udp_port': 8089,
-    #                      'frame_id': 'laser',
-    #                      'inverted': False, 
-    #                      'angle_compensate': True,
-    #                      'scan_frequency': 10.0,
-    #                      'scan_mode': 'Sensitivity'}],
-    #         remappings=[("scan", "raw_scan")],
-    #         output='screen')
-    
     scan = Node(
             package='sllidar_ros2',
             executable='sllidar_node',
@@ -155,26 +144,11 @@ def generate_launch_description():
                          'frame_id': 'laser',
                          'inverted': False, 
                          'angle_compensate': True,
-                         'scan_mode': 'DenseBoost'
+                         'scan_mode': 'Standard',
+                         'scan_frequency': 20.0
                         }],
             remappings=[("scan", "raw_scan")],
             output='screen')
-
-    # oak_d = IncludeLaunchDescription(os.path.join(
-    #     get_package_share_directory("depthai_ros_driver"),
-    #     "launch",
-    #     "camera.launch.py"),
-    #     launch_arguments={
-    #             'cam_pos_x': '0.24',
-    #             'cam_pos_y': '0.0',
-    #             'cam_pos_z': '0.12',
-    #             'cam_roll' : '0.0',
-    #             'cam_pitch': '0.0',
-    #             'cam_yaw'  : '0.0',
-    #             'imu_from_descr': 'false',
-    #             'parent_frame': 'base_link',                
-    #     }.items()
-    # ) 
 
     camera = Node(
             package='usb_cam', 
@@ -191,9 +165,6 @@ def generate_launch_description():
                 ('scan_filtered','scan')],
             parameters=[params_file],
         )
-
-
-    
 
     robot_localization = Node(
             package='robot_localization',
@@ -216,14 +187,14 @@ def generate_launch_description():
         }],
     )
 
-
-
-
+    # ================================================================
+    # GROUP ACTION (คุมการ Remap และเริ่มการทำงาน)
+    # ================================================================
     launch_elements = GroupAction(
      actions=[
         SetRemap('/tf','tf'),
         SetRemap('/tf_static','tf_static'),
-       # camera, 
+        # camera, 
         robot_state_publisher_node,
         joint_state_publisher_node,   
         scan,
@@ -234,6 +205,7 @@ def generate_launch_description():
         rviz_node, 
         robot_localization,
         driver_node,
+        # ui_node, 
       ]
    )
 
@@ -243,6 +215,6 @@ def generate_launch_description():
         declare_model_cmd,
         declare_use_sim_time_cmd,
         declare_use_rviz_cmd,
-        #launch all of the bringup nodes
+        # launch all of the bringup nodes
         launch_elements
     ])

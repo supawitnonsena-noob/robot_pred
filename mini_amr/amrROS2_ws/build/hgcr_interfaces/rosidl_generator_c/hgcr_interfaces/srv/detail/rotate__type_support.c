@@ -5,9 +5,9 @@
 #include <string.h>
 
 #include "hgcr_interfaces/srv/detail/rotate__struct.h"
-#include "hgcr_interfaces/srv/detail/rotate__type_support.h"
-#include "rosidl_typesupport_interface/macros.h"
 #include "hgcr_interfaces/srv/detail/rotate__functions.h"
+#include "rosidl_typesupport_interface/macros.h"
+#include "hgcr_interfaces/srv/detail/rotate__type_support.h"
 
 #ifdef __cplusplus
 extern "C"

@@ -1,1 +1,56 @@
-/home/smr/workspaces/mini_amr/amrROS2_ws/build/custom_interface/rosidl_generator_type_description/custom_interface/msg/Initdock.json
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "custom_interface/msg/Initdock",
+      "fields": [
+        {
+          "name": "x",
+          "type": {
+            "type_id": 11,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        },
+        {
+          "name": "y",
+          "type": {
+            "type_id": 11,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        },
+        {
+          "name": "z",
+          "type": {
+            "type_id": 11,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        },
+        {
+          "name": "w",
+          "type": {
+            "type_id": 11,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "custom_interface/msg/Initdock",
+      "hash_string": "RIHS01_f75e077fa68e767c7a14a70788a055350381c283dceb16d6be3843542d3e1c26"
+    }
+  ]
+}

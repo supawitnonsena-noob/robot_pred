@@ -1,0 +1,227 @@
+[0.033s] Invoking command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/graph_based_slam': AMENT_PREFIX_PATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/ndt_omp_ros2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/ndt_omp_ros2:/home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs:/home/smr/workspaces/mini_amr/amrROS2_ws/install/sllidar_ros2:/home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation:/home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt:/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces:/home/smr/workspaces/mini_amr/amrROS2_ws/install/description:/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface:/home/smr/workspaces/mini_amr/amrROS2_ws/install/bringup:/home/smr/workspaces/mini_amr/amrROS2_ws/install/amr_nav2_slam_bringup:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool:/home/smr/workspaces/mini_amr/amrROS2_ws/install/python_pkg:/home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch:/home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_srvcli:/home/smr/workspaces/mini_amr/amrROS2_ws/install/delivery_robot_main_controller:/home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management:/home/smr/workspaces/mini_amr/amrROS2_ws/install/action_autodock:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy PATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/ndt_omp_ros2/bin:${PATH} PYTHONPATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/build/robot_nav_tool:/home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/build/python_pkg:/home/smr/workspaces/mini_amr/amrROS2_ws/install/python_pkg/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/build/nectec_amr_launch:/home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/build/modbus_srvcli:/home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_srvcli/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/build/delivery_robot_main_controller:/home/smr/workspaces/mini_amr/amrROS2_ws/install/delivery_robot_main_controller/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/build/battery_management:/home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/build/action_autodock:/home/smr/workspaces/mini_amr/amrROS2_ws/install/action_autodock/lib/python3.12/site-packages:/home/smr/ros2_ws/build/my_slam_config:/home/smr/ros2_ws/install/my_slam_config/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake /home/smr/workspaces/mini_amr/amrROS2_ws/src/lidarslam_ros2/graph_based_slam -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/smr/workspaces/mini_amr/amrROS2_ws/install/graph_based_slam
+[0.206s] -- The C compiler identification is GNU 13.3.0
+[0.358s] -- The CXX compiler identification is GNU 13.3.0
+[0.406s] -- Detecting C compiler ABI info
+[0.710s] -- Detecting C compiler ABI info - done
+[0.756s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.756s] -- Detecting C compile features
+[0.757s] -- Detecting C compile features - done
+[0.776s] -- Detecting CXX compiler ABI info
+[1.035s] -- Detecting CXX compiler ABI info - done
+[1.051s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.051s] -- Detecting CXX compile features
+[1.052s] -- Detecting CXX compile features - done
+[1.062s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.458s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.586s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.701s] -- Found rclcpp: 28.1.13 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.806s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.841s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.881s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.926s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.091s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[2.101s] -- Found rmw_cyclonedds_cpp: 2.2.3 (/opt/ros/jazzy/share/rmw_cyclonedds_cpp/cmake)
+[2.178s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[2.307s] -- Found rclcpp_components: 28.1.13 (/opt/ros/jazzy/share/rclcpp_components/cmake)
+[2.386s] -- Found geometry_msgs: 5.3.6 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[2.445s] -- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[2.485s] -- Found nav_msgs: 5.3.6 (/opt/ros/jazzy/share/nav_msgs/cmake)
+[2.527s] -- Found std_srvs: 5.3.6 (/opt/ros/jazzy/share/std_srvs/cmake)
+[2.556s] -- Found tf2_ros: 0.36.19 (/opt/ros/jazzy/share/tf2_ros/cmake)
+[2.735s] -- Found tf2_eigen: 0.36.19 (/opt/ros/jazzy/share/tf2_eigen/cmake)
+[2.764s] -- Found tf2_geometry_msgs: 0.36.16 (/opt/ros/jazzy/share/tf2_geometry_msgs/cmake)
+[2.798s] -- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)
+[2.799s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[2.800s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[2.810s] -- Found tf2_sensor_msgs: 0.36.16 (/opt/ros/jazzy/share/tf2_sensor_msgs/cmake)
+[2.823s] -- Found pcl_conversions: 2.6.2 (/opt/ros/jazzy/share/pcl_conversions/cmake)
+[2.975s] [33mCMake Warning (dev) at /usr/lib/aarch64-linux-gnu/cmake/pcl/Modules/FindFLANN.cmake:45 (find_package):
+[2.975s]   Policy CMP0144 is not set: find_package uses upper-case <PACKAGENAME>_ROOT
+[2.976s]   variables.  Run "cmake --help-policy CMP0144" for policy details.  Use the
+[2.976s]   cmake_policy command to set the policy and suppress this warning.
+[2.977s] 
+[2.977s]   CMake variable FLANN_ROOT is set to:
+[2.978s] 
+[2.978s]     /usr
+[2.979s] 
+[2.979s]   For compatibility, find_package is ignoring the variable, but code in a
+[2.979s]   .cmake module might still use it.
+[2.980s] Call Stack (most recent call first):
+[2.980s]   /usr/lib/aarch64-linux-gnu/cmake/pcl/PCLConfig.cmake:261 (find_package)
+[2.981s]   /usr/lib/aarch64-linux-gnu/cmake/pcl/PCLConfig.cmake:306 (find_flann)
+[2.981s]   /usr/lib/aarch64-linux-gnu/cmake/pcl/PCLConfig.cmake:570 (find_external_library)
+[2.982s]   /opt/ros/jazzy/share/pcl_conversions/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[2.982s]   /opt/ros/jazzy/share/pcl_conversions/cmake/pcl_conversionsConfig.cmake:41 (include)
+[2.982s]   CMakeLists.txt:37 (find_package)
+[2.983s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[2.983s] [0m
+[2.984s] -- Found flann version 1.9.2
+[3.905s] -- Found OpenMP_CXX: -fopenmp (found version "4.5") 
+[3.906s] -- Found OpenMP: TRUE (found version "4.5") found components: CXX 
+[7.380s] -- Checking for module 'libusb-1.0'
+[7.424s] --   Found libusb-1.0, version 1.0.27
+[7.538s] -- Found libusb: /usr/lib/aarch64-linux-gnu/libusb-1.0.so  
+[7.539s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[7.720s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/aarch64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[7.726s] -- Found Pcap: /usr/lib/aarch64-linux-gnu/libpcap.so  
+[7.752s] -- Found ZLIB: /usr/lib/aarch64-linux-gnu/libz.so (found version "1.3")  
+[7.784s] -- Found PNG: /usr/lib/aarch64-linux-gnu/libpng.so (found version "1.6.43") 
+[8.728s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[8.745s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/aarch64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[9.749s] -- Found Qhull version 8.0.2
+[10.646s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[11.467s] -- Found PCL_COMMON: /usr/lib/aarch64-linux-gnu/libpcl_common.so  
+[11.469s] -- Found PCL_KDTREE: /usr/lib/aarch64-linux-gnu/libpcl_kdtree.so  
+[11.471s] -- Found PCL_OCTREE: /usr/lib/aarch64-linux-gnu/libpcl_octree.so  
+[11.473s] -- Found PCL_SEARCH: /usr/lib/aarch64-linux-gnu/libpcl_search.so  
+[11.475s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/aarch64-linux-gnu/libpcl_sample_consensus.so  
+[11.476s] -- Found PCL_FILTERS: /usr/lib/aarch64-linux-gnu/libpcl_filters.so  
+[11.477s] -- Found PCL_2D: /usr/include/pcl-1.14  
+[11.478s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.14  
+[11.480s] -- Found PCL_IO: /usr/lib/aarch64-linux-gnu/libpcl_io.so  
+[11.482s] -- Found PCL_FEATURES: /usr/lib/aarch64-linux-gnu/libpcl_features.so  
+[11.484s] -- Found PCL_ML: /usr/lib/aarch64-linux-gnu/libpcl_ml.so  
+[11.485s] -- Found PCL_SEGMENTATION: /usr/lib/aarch64-linux-gnu/libpcl_segmentation.so  
+[11.487s] -- Found PCL_VISUALIZATION: /usr/lib/aarch64-linux-gnu/libpcl_visualization.so  
+[11.489s] -- Found PCL_SURFACE: /usr/lib/aarch64-linux-gnu/libpcl_surface.so  
+[11.491s] -- Found PCL_REGISTRATION: /usr/lib/aarch64-linux-gnu/libpcl_registration.so  
+[11.493s] -- Found PCL_KEYPOINTS: /usr/lib/aarch64-linux-gnu/libpcl_keypoints.so  
+[11.494s] -- Found PCL_TRACKING: /usr/lib/aarch64-linux-gnu/libpcl_tracking.so  
+[11.496s] -- Found PCL_RECOGNITION: /usr/lib/aarch64-linux-gnu/libpcl_recognition.so  
+[11.498s] -- Found PCL_STEREO: /usr/lib/aarch64-linux-gnu/libpcl_stereo.so  
+[11.499s] -- Found PCL_APPS: /usr/lib/aarch64-linux-gnu/libpcl_apps.so  
+[11.501s] -- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.14  
+[11.501s] -- Found PCL_MODELER: /usr/include/pcl-1.14  
+[11.502s] -- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.14  
+[11.504s] -- Found PCL_OUTOFCORE: /usr/lib/aarch64-linux-gnu/libpcl_outofcore.so  
+[11.506s] -- Found PCL_PEOPLE: /usr/lib/aarch64-linux-gnu/libpcl_people.so  
+[11.510s] -- Found lidarslam_msgs: 0.0.0 (/home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/share/lidarslam_msgs/cmake)
+[11.548s] -- Found ndt_omp_ros2: 0.0.0 (/home/smr/workspaces/mini_amr/amrROS2_ws/install/ndt_omp_ros2/share/ndt_omp_ros2/cmake)
+[11.551s] [33mCMake Warning (dev) at CMakeLists.txt:40 (find_package):
+[11.551s]   Policy CMP0074 is not set: find_package uses <PackageName>_ROOT variables.
+[11.551s]   Run "cmake --help-policy CMP0074" for policy details.  Use the cmake_policy
+[11.551s]   command to set the policy and suppress this warning.
+[11.551s] 
+[11.551s]   CMake variable PCL_ROOT is set to:
+[11.551s] 
+[11.551s]     /usr
+[11.551s] 
+[11.552s]   For compatibility, CMake is ignoring the variable.
+[11.552s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[11.552s] [0m
+[11.582s] [33mCMake Warning (dev) at /usr/share/cmake-3.28/Modules/FindOpenGL.cmake:381 (message):
+[11.582s]   Policy CMP0072 is not set: FindOpenGL prefers GLVND by default when
+[11.582s]   available.  Run "cmake --help-policy CMP0072" for policy details.  Use the
+[11.582s]   cmake_policy command to set the policy and suppress this warning.
+[11.582s] 
+[11.582s]   FindOpenGL found both a legacy GL library:
+[11.582s] 
+[11.583s]     OPENGL_gl_LIBRARY: /usr/lib/aarch64-linux-gnu/libGL.so
+[11.583s] 
+[11.583s]   and GLVND libraries for OpenGL and GLX:
+[11.583s] 
+[11.583s]     OPENGL_opengl_LIBRARY: /usr/lib/aarch64-linux-gnu/libOpenGL.so
+[11.583s]     OPENGL_glx_LIBRARY: /usr/lib/aarch64-linux-gnu/libGLX.so
+[11.583s] 
+[11.583s]   OpenGL_GL_PREFERENCE has not been set to "GLVND" or "LEGACY", so for
+[11.583s]   compatibility with CMake 3.10 and below the legacy GL library will be used.
+[11.583s] Call Stack (most recent call first):
+[11.584s]   /usr/share/cmake-3.28/Modules/CMakeFindDependencyMacro.cmake:76 (find_package)
+[11.584s]   /opt/ros/jazzy/lib/cmake/g2o/g2oConfig.cmake:6 (find_dependency)
+[11.584s]   CMakeLists.txt:41 (find_package)
+[11.584s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[11.584s] [0m
+[11.584s] -- Found OpenGL: /usr/lib/aarch64-linux-gnu/libOpenGL.so   
+[11.837s] -- Found OpenMP_C: -fopenmp (found version "4.5") 
+[11.838s] -- Found OpenMP: TRUE (found version "4.5")  
+[11.847s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[12.151s] -- Added test 'copyright' to check source files copyright and LICENSE
+[12.154s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[12.155s] -- Configured cppcheck include dirs: /home/smr/workspaces/mini_amr/amrROS2_ws/src/lidarslam_ros2/graph_based_slam/include
+[12.156s] -- Configured cppcheck exclude dirs and/or files: 
+[12.157s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[12.158s] -- Configured cpplint exclude dirs and/or files: 
+[12.160s] -- Added test 'flake8' to check Python code syntax and style conventions
+[12.160s] -- Configured 'flake8' exclude dirs and/or files: 
+[12.162s] -- Added test 'lint_cmake' to check CMake code style
+[12.164s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[12.166s] -- Added test 'uncrustify' to check C / C++ code style
+[12.167s] -- Configured uncrustify additional arguments: 
+[12.168s] -- Added test 'xmllint' to check XML markup files
+[12.175s] -- Configuring done (12.1s)
+[12.301s] -- Generating done (0.1s)
+[12.319s] -- Build files have been written to: /home/smr/workspaces/mini_amr/amrROS2_ws/build/graph_based_slam
+[12.374s] Invoked command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/graph_based_slam' returned '0': AMENT_PREFIX_PATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/ndt_omp_ros2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/ndt_omp_ros2:/home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs:/home/smr/workspaces/mini_amr/amrROS2_ws/install/sllidar_ros2:/home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation:/home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt:/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces:/home/smr/workspaces/mini_amr/amrROS2_ws/install/description:/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface:/home/smr/workspaces/mini_amr/amrROS2_ws/install/bringup:/home/smr/workspaces/mini_amr/amrROS2_ws/install/amr_nav2_slam_bringup:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool:/home/smr/workspaces/mini_amr/amrROS2_ws/install/python_pkg:/home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch:/home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_srvcli:/home/smr/workspaces/mini_amr/amrROS2_ws/install/delivery_robot_main_controller:/home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management:/home/smr/workspaces/mini_amr/amrROS2_ws/install/action_autodock:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy PATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/ndt_omp_ros2/bin:${PATH} PYTHONPATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/build/robot_nav_tool:/home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/build/python_pkg:/home/smr/workspaces/mini_amr/amrROS2_ws/install/python_pkg/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/build/nectec_amr_launch:/home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/build/modbus_srvcli:/home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_srvcli/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/build/delivery_robot_main_controller:/home/smr/workspaces/mini_amr/amrROS2_ws/install/delivery_robot_main_controller/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/build/battery_management:/home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/build/action_autodock:/home/smr/workspaces/mini_amr/amrROS2_ws/install/action_autodock/lib/python3.12/site-packages:/home/smr/ros2_ws/build/my_slam_config:/home/smr/ros2_ws/install/my_slam_config/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake /home/smr/workspaces/mini_amr/amrROS2_ws/src/lidarslam_ros2/graph_based_slam -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/smr/workspaces/mini_amr/amrROS2_ws/install/graph_based_slam
+[12.380s] Invoking command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/graph_based_slam': AMENT_PREFIX_PATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/ndt_omp_ros2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/ndt_omp_ros2:/home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs:/home/smr/workspaces/mini_amr/amrROS2_ws/install/sllidar_ros2:/home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation:/home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt:/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces:/home/smr/workspaces/mini_amr/amrROS2_ws/install/description:/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface:/home/smr/workspaces/mini_amr/amrROS2_ws/install/bringup:/home/smr/workspaces/mini_amr/amrROS2_ws/install/amr_nav2_slam_bringup:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool:/home/smr/workspaces/mini_amr/amrROS2_ws/install/python_pkg:/home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch:/home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_srvcli:/home/smr/workspaces/mini_amr/amrROS2_ws/install/delivery_robot_main_controller:/home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management:/home/smr/workspaces/mini_amr/amrROS2_ws/install/action_autodock:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy PATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/ndt_omp_ros2/bin:${PATH} PYTHONPATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/build/robot_nav_tool:/home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/build/python_pkg:/home/smr/workspaces/mini_amr/amrROS2_ws/install/python_pkg/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/build/nectec_amr_launch:/home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/build/modbus_srvcli:/home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_srvcli/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/build/delivery_robot_main_controller:/home/smr/workspaces/mini_amr/amrROS2_ws/install/delivery_robot_main_controller/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/build/battery_management:/home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/build/action_autodock:/home/smr/workspaces/mini_amr/amrROS2_ws/install/action_autodock/lib/python3.12/site-packages:/home/smr/ros2_ws/build/my_slam_config:/home/smr/ros2_ws/install/my_slam_config/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/smr/workspaces/mini_amr/amrROS2_ws/build/graph_based_slam -- -j8 -l8
+[12.516s] [ 25%] [32mBuilding CXX object CMakeFiles/graph_based_slam_component.dir/src/graph_based_slam_component.cpp.o[0m
+[25.983s] In file included from [01m[K/usr/include/boost/preprocessor/control/if.hpp:18[m[K,
+[25.983s]                  from [01m[K/usr/include/boost/preprocessor/punctuation/comma_if.hpp:18[m[K,
+[25.984s]                  from [01m[K/usr/include/boost/preprocessor/comma_if.hpp:15[m[K,
+[25.984s]                  from [01m[K/usr/include/boost/mpl/aux_/preprocessor/params.hpp:49[m[K,
+[25.984s]                  from [01m[K/usr/include/boost/mpl/aux_/na_spec.hpp:26[m[K,
+[25.985s]                  from [01m[K/usr/include/boost/mpl/not.hpp:20[m[K,
+[25.985s]                  from [01m[K/usr/include/boost/mpl/assert.hpp:17[m[K,
+[25.986s]                  from [01m[K/usr/include/pcl-1.14/pcl/point_struct_traits.h:40[m[K,
+[25.986s]                  from [01m[K/usr/include/pcl-1.14/pcl/type_traits.h:40[m[K,
+[25.987s]                  from [01m[K/usr/include/pcl-1.14/pcl/memory.h:46[m[K,
+[25.987s]                  from [01m[K/usr/include/pcl-1.14/pcl/PCLPointField.h:3[m[K,
+[25.987s]                  from [01m[K/usr/include/pcl-1.14/pcl/conversions.h:46[m[K,
+[25.988s]                  from [01m[K/opt/ros/jazzy/include/pcl_conversions/pcl_conversions/pcl_conversions.h:47[m[K,
+[25.988s]                  from [01m[K/home/smr/workspaces/mini_amr/amrROS2_ws/src/lidarslam_ros2/graph_based_slam/include/graph_based_slam/graph_based_slam_component.h:61[m[K,
+[25.989s]                  from [01m[K/home/smr/workspaces/mini_amr/amrROS2_ws/src/lidarslam_ros2/graph_based_slam/src/graph_based_slam_component.cpp:1[m[K:
+[25.989s] [01m[K/usr/include/pcl-1.14/pcl/filters/boost.h:46:1:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: This header is deprecated. Please include the needed boost headers directly. (It will be removed in PCL 1.15)[m[K’
+[25.990s]    46 | [01;36m[KPCL_DEPRECATED_HEADER[m[K(1, 15, "Please include the needed boost headers directly.")
+[25.990s]       | [01;36m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[128.716s] [ 50%] [32m[1mLinking CXX shared library libgraph_based_slam_component.so[0m
+[131.499s] [ 50%] Built target graph_based_slam_component
+[131.577s] [ 75%] [32mBuilding CXX object CMakeFiles/graph_based_slam_node.dir/src/graph_based_slam_node.cpp.o[0m
+[145.073s] In file included from [01m[K/usr/include/boost/preprocessor/control/if.hpp:18[m[K,
+[145.073s]                  from [01m[K/usr/include/boost/preprocessor/punctuation/comma_if.hpp:18[m[K,
+[145.073s]                  from [01m[K/usr/include/boost/preprocessor/comma_if.hpp:15[m[K,
+[145.073s]                  from [01m[K/usr/include/boost/mpl/aux_/preprocessor/params.hpp:49[m[K,
+[145.073s]                  from [01m[K/usr/include/boost/mpl/aux_/na_spec.hpp:26[m[K,
+[145.073s]                  from [01m[K/usr/include/boost/mpl/not.hpp:20[m[K,
+[145.073s]                  from [01m[K/usr/include/boost/mpl/assert.hpp:17[m[K,
+[145.073s]                  from [01m[K/usr/include/pcl-1.14/pcl/point_struct_traits.h:40[m[K,
+[145.074s]                  from [01m[K/usr/include/pcl-1.14/pcl/type_traits.h:40[m[K,
+[145.074s]                  from [01m[K/usr/include/pcl-1.14/pcl/memory.h:46[m[K,
+[145.074s]                  from [01m[K/usr/include/pcl-1.14/pcl/PCLPointField.h:3[m[K,
+[145.074s]                  from [01m[K/usr/include/pcl-1.14/pcl/conversions.h:46[m[K,
+[145.074s]                  from [01m[K/opt/ros/jazzy/include/pcl_conversions/pcl_conversions/pcl_conversions.h:47[m[K,
+[145.074s]                  from [01m[K/home/smr/workspaces/mini_amr/amrROS2_ws/src/lidarslam_ros2/graph_based_slam/include/graph_based_slam/graph_based_slam_component.h:61[m[K,
+[145.074s]                  from [01m[K/home/smr/workspaces/mini_amr/amrROS2_ws/src/lidarslam_ros2/graph_based_slam/src/graph_based_slam_node.cpp:1[m[K:
+[145.074s] [01m[K/usr/include/pcl-1.14/pcl/filters/boost.h:46:1:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: This header is deprecated. Please include the needed boost headers directly. (It will be removed in PCL 1.15)[m[K’
+[145.074s]    46 | [01;36m[KPCL_DEPRECATED_HEADER[m[K(1, 15, "Please include the needed boost headers directly.")
+[145.075s]       | [01;36m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[160.746s] [100%] [32m[1mLinking CXX executable graph_based_slam_node[0m
+[162.121s] [100%] Built target graph_based_slam_node
+[162.152s] Invoked command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/graph_based_slam' returned '0': AMENT_PREFIX_PATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/ndt_omp_ros2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/ndt_omp_ros2:/home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs:/home/smr/workspaces/mini_amr/amrROS2_ws/install/sllidar_ros2:/home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation:/home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt:/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces:/home/smr/workspaces/mini_amr/amrROS2_ws/install/description:/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface:/home/smr/workspaces/mini_amr/amrROS2_ws/install/bringup:/home/smr/workspaces/mini_amr/amrROS2_ws/install/amr_nav2_slam_bringup:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool:/home/smr/workspaces/mini_amr/amrROS2_ws/install/python_pkg:/home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch:/home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_srvcli:/home/smr/workspaces/mini_amr/amrROS2_ws/install/delivery_robot_main_controller:/home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management:/home/smr/workspaces/mini_amr/amrROS2_ws/install/action_autodock:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy PATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/ndt_omp_ros2/bin:${PATH} PYTHONPATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/build/robot_nav_tool:/home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/build/python_pkg:/home/smr/workspaces/mini_amr/amrROS2_ws/install/python_pkg/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/build/nectec_amr_launch:/home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/build/modbus_srvcli:/home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_srvcli/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/build/delivery_robot_main_controller:/home/smr/workspaces/mini_amr/amrROS2_ws/install/delivery_robot_main_controller/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/build/battery_management:/home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/build/action_autodock:/home/smr/workspaces/mini_amr/amrROS2_ws/install/action_autodock/lib/python3.12/site-packages:/home/smr/ros2_ws/build/my_slam_config:/home/smr/ros2_ws/install/my_slam_config/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/smr/workspaces/mini_amr/amrROS2_ws/build/graph_based_slam -- -j8 -l8
+[162.278s] Invoking command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/graph_based_slam': AMENT_PREFIX_PATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/ndt_omp_ros2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/ndt_omp_ros2:/home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs:/home/smr/workspaces/mini_amr/amrROS2_ws/install/sllidar_ros2:/home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation:/home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt:/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces:/home/smr/workspaces/mini_amr/amrROS2_ws/install/description:/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface:/home/smr/workspaces/mini_amr/amrROS2_ws/install/bringup:/home/smr/workspaces/mini_amr/amrROS2_ws/install/amr_nav2_slam_bringup:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool:/home/smr/workspaces/mini_amr/amrROS2_ws/install/python_pkg:/home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch:/home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_srvcli:/home/smr/workspaces/mini_amr/amrROS2_ws/install/delivery_robot_main_controller:/home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management:/home/smr/workspaces/mini_amr/amrROS2_ws/install/action_autodock:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy PATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/ndt_omp_ros2/bin:${PATH} PYTHONPATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/build/robot_nav_tool:/home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/build/python_pkg:/home/smr/workspaces/mini_amr/amrROS2_ws/install/python_pkg/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/build/nectec_amr_launch:/home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/build/modbus_srvcli:/home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_srvcli/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/build/delivery_robot_main_controller:/home/smr/workspaces/mini_amr/amrROS2_ws/install/delivery_robot_main_controller/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/build/battery_management:/home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/build/action_autodock:/home/smr/workspaces/mini_amr/amrROS2_ws/install/action_autodock/lib/python3.12/site-packages:/home/smr/ros2_ws/build/my_slam_config:/home/smr/ros2_ws/install/my_slam_config/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --install /home/smr/workspaces/mini_amr/amrROS2_ws/build/graph_based_slam
+[162.301s] -- Install configuration: ""
+[162.403s] -- Execute custom install script
+[162.404s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/graph_based_slam/share/graph_based_slam/environment/library_path.sh
+[162.476s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/graph_based_slam/share/graph_based_slam/environment/library_path.dsv
+[162.510s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/graph_based_slam/include/graph_based_slam/graph_based_slam_component.h
+[162.564s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/graph_based_slam/share/graph_based_slam/launch/graphbasedslam.launch.py
+[162.615s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/graph_based_slam/share/graph_based_slam/param/graphbasedslam.yaml
+[162.654s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/graph_based_slam/lib/libgraph_based_slam_component.so
+[162.726s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/graph_based_slam/lib/graph_based_slam/graph_based_slam_node
+[162.856s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/graph_based_slam/share/ament_index/resource_index/package_run_dependencies/graph_based_slam
+[162.929s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/graph_based_slam/share/ament_index/resource_index/parent_prefix_path/graph_based_slam
+[162.963s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/graph_based_slam/share/graph_based_slam/environment/ament_prefix_path.sh
+[162.985s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/graph_based_slam/share/graph_based_slam/environment/ament_prefix_path.dsv
+[163.006s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/graph_based_slam/share/graph_based_slam/environment/path.sh
+[163.027s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/graph_based_slam/share/graph_based_slam/environment/path.dsv
+[163.048s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/graph_based_slam/share/graph_based_slam/local_setup.bash
+[163.071s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/graph_based_slam/share/graph_based_slam/local_setup.sh
+[163.094s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/graph_based_slam/share/graph_based_slam/local_setup.zsh
+[163.117s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/graph_based_slam/share/graph_based_slam/local_setup.dsv
+[163.141s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/graph_based_slam/share/graph_based_slam/package.dsv
+[163.210s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/graph_based_slam/share/ament_index/resource_index/packages/graph_based_slam
+[163.306s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/graph_based_slam/share/ament_index/resource_index/rclcpp_components/graph_based_slam
+[163.364s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/graph_based_slam/share/graph_based_slam/cmake/ament_cmake_export_libraries-extras.cmake
+[163.408s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/graph_based_slam/share/graph_based_slam/cmake/ament_cmake_export_include_directories-extras.cmake
+[163.432s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/graph_based_slam/share/graph_based_slam/cmake/graph_based_slamConfig.cmake
+[163.454s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/graph_based_slam/share/graph_based_slam/cmake/graph_based_slamConfig-version.cmake
+[163.486s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/graph_based_slam/share/graph_based_slam/package.xml
+[163.517s] Invoked command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/graph_based_slam' returned '0': AMENT_PREFIX_PATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/ndt_omp_ros2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/ndt_omp_ros2:/home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs:/home/smr/workspaces/mini_amr/amrROS2_ws/install/sllidar_ros2:/home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation:/home/smr/workspaces/mini_amr/amrROS2_ws/install/libros2qt:/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces:/home/smr/workspaces/mini_amr/amrROS2_ws/install/description:/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface:/home/smr/workspaces/mini_amr/amrROS2_ws/install/bringup:/home/smr/workspaces/mini_amr/amrROS2_ws/install/amr_nav2_slam_bringup:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool:/home/smr/workspaces/mini_amr/amrROS2_ws/install/python_pkg:/home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch:/home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_srvcli:/home/smr/workspaces/mini_amr/amrROS2_ws/install/delivery_robot_main_controller:/home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management:/home/smr/workspaces/mini_amr/amrROS2_ws/install/action_autodock:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy PATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/ndt_omp_ros2/bin:${PATH} PYTHONPATH=/home/smr/workspaces/mini_amr/amrROS2_ws/install/lidarslam_msgs/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/build/robot_nav_tool:/home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/build/python_pkg:/home/smr/workspaces/mini_amr/amrROS2_ws/install/python_pkg/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/build/nectec_amr_launch:/home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/build/modbus_srvcli:/home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_srvcli/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/install/hgcr_interfaces/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/build/delivery_robot_main_controller:/home/smr/workspaces/mini_amr/amrROS2_ws/install/delivery_robot_main_controller/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/install/custom_interface/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/build/battery_management:/home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management/lib/python3.12/site-packages:/home/smr/workspaces/mini_amr/amrROS2_ws/build/action_autodock:/home/smr/workspaces/mini_amr/amrROS2_ws/install/action_autodock/lib/python3.12/site-packages:/home/smr/ros2_ws/build/my_slam_config:/home/smr/ros2_ws/install/my_slam_config/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --install /home/smr/workspaces/mini_amr/amrROS2_ws/build/graph_based_slam

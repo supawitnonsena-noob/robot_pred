@@ -1,0 +1,179 @@
+[0.058s] Invoking command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/ndt_omp_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake /home/smr/workspaces/mini_amr/amrROS2_ws/src/lidarslam_ros2/Thirdparty/ndt_omp_ros2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/smr/workspaces/mini_amr/amrROS2_ws/install/ndt_omp_ros2
+[0.780s] -- The C compiler identification is GNU 13.3.0
+[0.780s] -- The CXX compiler identification is GNU 13.3.0
+[0.781s] -- Detecting C compiler ABI info
+[0.799s] -- Detecting C compiler ABI info - done
+[0.815s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.816s] -- Detecting C compile features
+[0.816s] -- Detecting C compile features - done
+[0.853s] -- Detecting CXX compiler ABI info
+[1.264s] -- Detecting CXX compiler ABI info - done
+[1.323s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.325s] -- Detecting CXX compile features
+[1.327s] -- Detecting CXX compile features - done
+[1.353s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.810s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.946s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.133s] -- Found rclcpp: 28.1.13 (/opt/ros/jazzy/share/rclcpp/cmake)
+[2.490s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[2.594s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[2.657s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.698s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.964s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[2.973s] -- Found rmw_cyclonedds_cpp: 2.2.3 (/opt/ros/jazzy/share/rmw_cyclonedds_cpp/cmake)
+[3.078s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[3.240s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[3.440s] -- Found Boost: /usr/lib/aarch64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found suitable version "1.83.0", minimum required is "1.65.0") found components: system filesystem iostreams serialization 
+[3.448s] [33mCMake Warning (dev) at /usr/lib/aarch64-linux-gnu/cmake/pcl/Modules/FindFLANN.cmake:45 (find_package):
+[3.449s]   Policy CMP0144 is not set: find_package uses upper-case <PACKAGENAME>_ROOT
+[3.449s]   variables.  Run "cmake --help-policy CMP0144" for policy details.  Use the
+[3.450s]   cmake_policy command to set the policy and suppress this warning.
+[3.450s] 
+[3.450s]   CMake variable FLANN_ROOT is set to:
+[3.451s] 
+[3.451s]     /usr
+[3.452s] 
+[3.453s]   For compatibility, find_package is ignoring the variable, but code in a
+[3.453s]   .cmake module might still use it.
+[3.454s] Call Stack (most recent call first):
+[3.454s]   /usr/lib/aarch64-linux-gnu/cmake/pcl/PCLConfig.cmake:261 (find_package)
+[3.455s]   /usr/lib/aarch64-linux-gnu/cmake/pcl/PCLConfig.cmake:306 (find_flann)
+[3.455s]   /usr/lib/aarch64-linux-gnu/cmake/pcl/PCLConfig.cmake:570 (find_external_library)
+[3.456s]   CMakeLists.txt:23 (find_package)
+[3.456s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[3.457s] [0m
+[3.462s] -- Found flann version 1.9.2
+[4.629s] -- Found OpenMP_CXX: -fopenmp (found version "4.5") 
+[4.630s] -- Found OpenMP: TRUE (found version "4.5") found components: CXX 
+[4.784s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[5.155s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[5.158s] -- Found Threads: TRUE  
+[5.171s] -- Found GLEW: /usr/lib/aarch64-linux-gnu/libGLEW.so  
+[5.212s] -- Found OpenGL: /usr/lib/aarch64-linux-gnu/libOpenGL.so  found components: OpenGL GLX 
+[5.925s] -- Found MPI_C: /usr/lib/aarch64-linux-gnu/libmpi.so (found version "3.1") 
+[5.927s] -- Found MPI: TRUE (found version "3.1") found components: C 
+[5.945s] -- Found JsonCpp: /usr/lib/aarch64-linux-gnu/libjsoncpp.so (found suitable version "1.9.5", minimum required is "0.7.0") 
+[6.009s] -- Found ZLIB: /usr/lib/aarch64-linux-gnu/libz.so (found version "1.3")  
+[6.051s] -- Found PNG: /usr/lib/aarch64-linux-gnu/libpng.so (found version "1.6.43") 
+[6.162s] -- Found Eigen3: /usr/include/eigen3 (found version "3.4.0") 
+[6.686s] -- Found X11: /usr/include   
+[6.690s] -- Looking for XOpenDisplay in /usr/lib/aarch64-linux-gnu/libX11.so;/usr/lib/aarch64-linux-gnu/libXext.so
+[7.010s] -- Looking for XOpenDisplay in /usr/lib/aarch64-linux-gnu/libX11.so;/usr/lib/aarch64-linux-gnu/libXext.so - found
+[7.011s] -- Looking for gethostbyname
+[7.438s] -- Looking for gethostbyname - found
+[7.438s] -- Looking for connect
+[7.745s] -- Looking for connect - found
+[7.746s] -- Looking for remove
+[8.026s] -- Looking for remove - found
+[8.026s] -- Looking for shmat
+[8.315s] -- Looking for shmat - found
+[8.322s] -- Looking for IceConnectionNumber in ICE
+[8.830s] -- Looking for IceConnectionNumber in ICE - found
+[9.324s] -- Found EXPAT: /usr/lib/aarch64-linux-gnu/libexpat.so (found version "2.6.1") 
+[9.348s] -- Found double-conversion: /usr/lib/aarch64-linux-gnu/libdouble-conversion.so  
+[9.363s] -- Found LZ4: /usr/lib/aarch64-linux-gnu/liblz4.so (found version "1.9.4") 
+[9.374s] -- Found LZMA: /usr/lib/aarch64-linux-gnu/liblzma.so (found version "5.4.5") 
+[9.583s] -- Found JPEG: /usr/lib/aarch64-linux-gnu/libjpeg.so (found version "80") 
+[9.702s] -- Found TIFF: /usr/lib/aarch64-linux-gnu/libtiff.so (found version "4.5.1")  
+[9.730s] -- Found Freetype: /usr/lib/aarch64-linux-gnu/libfreetype.so (found version "2.13.2") 
+[9.796s] -- Found utf8cpp: /usr/include/utf8cpp  
+[10.521s] -- Checking for module 'libusb-1.0'
+[10.634s] --   Found libusb-1.0, version 1.0.27
+[10.974s] -- Found libusb: /usr/lib/aarch64-linux-gnu/libusb-1.0.so  
+[10.977s] -- Found OpenNI: /usr/lib/libOpenNI.so;libusb::libusb (found version "1.5.4.0") 
+[10.977s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[11.425s] -- Found OpenNI2: /usr/lib/aarch64-linux-gnu/libOpenNI2.so;libusb::libusb (found version "2.2.0.33") 
+[11.425s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/aarch64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[11.432s] -- Found Pcap: /usr/lib/aarch64-linux-gnu/libpcap.so  
+[14.162s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[14.189s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/aarch64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[17.099s] -- Found Qhull version 8.0.2
+[21.281s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[25.345s] -- looking for PCL_COMMON
+[25.348s] -- Found PCL_COMMON: /usr/lib/aarch64-linux-gnu/libpcl_common.so  
+[25.349s] -- looking for PCL_KDTREE
+[25.355s] -- Found PCL_KDTREE: /usr/lib/aarch64-linux-gnu/libpcl_kdtree.so  
+[25.358s] -- looking for PCL_OCTREE
+[25.366s] -- Found PCL_OCTREE: /usr/lib/aarch64-linux-gnu/libpcl_octree.so  
+[25.367s] -- looking for PCL_SEARCH
+[25.373s] -- Found PCL_SEARCH: /usr/lib/aarch64-linux-gnu/libpcl_search.so  
+[25.374s] -- looking for PCL_SAMPLE_CONSENSUS
+[25.377s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/aarch64-linux-gnu/libpcl_sample_consensus.so  
+[25.379s] -- looking for PCL_FILTERS
+[25.386s] -- Found PCL_FILTERS: /usr/lib/aarch64-linux-gnu/libpcl_filters.so  
+[25.391s] -- looking for PCL_2D
+[25.392s] -- Found PCL_2D: /usr/include/pcl-1.14  
+[25.394s] -- looking for PCL_GEOMETRY
+[25.395s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.14  
+[25.396s] -- looking for PCL_IO
+[25.404s] -- Found PCL_IO: /usr/lib/aarch64-linux-gnu/libpcl_io.so  
+[25.406s] -- looking for PCL_FEATURES
+[25.412s] -- Found PCL_FEATURES: /usr/lib/aarch64-linux-gnu/libpcl_features.so  
+[25.418s] -- looking for PCL_ML
+[25.421s] -- Found PCL_ML: /usr/lib/aarch64-linux-gnu/libpcl_ml.so  
+[25.422s] -- looking for PCL_SEGMENTATION
+[25.429s] -- Found PCL_SEGMENTATION: /usr/lib/aarch64-linux-gnu/libpcl_segmentation.so  
+[25.430s] -- looking for PCL_VISUALIZATION
+[25.433s] -- Found PCL_VISUALIZATION: /usr/lib/aarch64-linux-gnu/libpcl_visualization.so  
+[25.433s] -- looking for PCL_SURFACE
+[25.444s] -- Found PCL_SURFACE: /usr/lib/aarch64-linux-gnu/libpcl_surface.so  
+[25.446s] -- looking for PCL_REGISTRATION
+[25.451s] -- Found PCL_REGISTRATION: /usr/lib/aarch64-linux-gnu/libpcl_registration.so  
+[25.454s] -- looking for PCL_KEYPOINTS
+[25.460s] -- Found PCL_KEYPOINTS: /usr/lib/aarch64-linux-gnu/libpcl_keypoints.so  
+[25.463s] -- looking for PCL_TRACKING
+[25.467s] -- Found PCL_TRACKING: /usr/lib/aarch64-linux-gnu/libpcl_tracking.so  
+[25.470s] -- looking for PCL_RECOGNITION
+[25.478s] -- Found PCL_RECOGNITION: /usr/lib/aarch64-linux-gnu/libpcl_recognition.so  
+[25.479s] -- looking for PCL_STEREO
+[25.486s] -- Found PCL_STEREO: /usr/lib/aarch64-linux-gnu/libpcl_stereo.so  
+[25.495s] -- looking for PCL_APPS
+[25.498s] -- Found PCL_APPS: /usr/lib/aarch64-linux-gnu/libpcl_apps.so  
+[25.501s] -- looking for PCL_IN_HAND_SCANNER
+[25.504s] -- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.14  
+[25.505s] -- looking for PCL_MODELER
+[25.506s] -- Found PCL_MODELER: /usr/include/pcl-1.14  
+[25.512s] -- looking for PCL_POINT_CLOUD_EDITOR
+[25.518s] -- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.14  
+[25.519s] -- looking for PCL_OUTOFCORE
+[25.522s] -- Found PCL_OUTOFCORE: /usr/lib/aarch64-linux-gnu/libpcl_outofcore.so  
+[25.523s] -- looking for PCL_PEOPLE
+[25.527s] -- Found PCL_PEOPLE: /usr/lib/aarch64-linux-gnu/libpcl_people.so  
+[25.535s] -- Found PCL: pcl_common;pcl_kdtree;pcl_octree;pcl_search;pcl_sample_consensus;pcl_filters;pcl_io;pcl_features;pcl_ml;pcl_segmentation;pcl_visualization;pcl_surface;pcl_registration;pcl_keypoints;pcl_tracking;pcl_recognition;pcl_stereo;pcl_apps;pcl_outofcore;pcl_people;Boost::system;Boost::filesystem;Boost::iostreams;Boost::serialization;/usr/lib/libOpenNI.so;libusb::libusb;/usr/lib/aarch64-linux-gnu/libOpenNI2.so;libusb::libusb;VTK::ChartsCore;VTK::CommonColor;VTK::CommonComputationalGeometry;VTK::CommonCore;VTK::CommonDataModel;VTK::CommonExecutionModel;VTK::CommonMath;VTK::CommonMisc;VTK::CommonTransforms;VTK::FiltersCore;VTK::FiltersExtraction;VTK::FiltersGeneral;VTK::FiltersGeometry;VTK::FiltersModeling;VTK::FiltersSources;VTK::ImagingCore;VTK::ImagingSources;VTK::InteractionImage;VTK::InteractionStyle;VTK::InteractionWidgets;VTK::IOCore;VTK::IOGeometry;VTK::IOImage;VTK::IOLegacy;VTK::IOPLY;VTK::RenderingAnnotation;VTK::RenderingCore;VTK::RenderingContext2D;VTK::RenderingLOD;VTK::RenderingFreeType;VTK::ViewsCore;VTK::ViewsContext2D;VTK::RenderingOpenGL2;VTK::RenderingContextOpenGL2;VTK::GUISupportQt;FLANN::FLANN;QHULL::QHULL (Required is at least version "1.12") 
+[25.535s] -- PCL_INCLUDE_DIRS:/usr/include/pcl-1.14/usr/include/eigen3/usr/include/usr/include/ni/usr/include/openni2
+[25.535s] -- PCL_LIBRARY_DIRS:/usr/lib/aarch64-linux-gnu
+[25.535s] -- PCL_DEFINITIONS:-DEIGEN_HAS_CXX17_OVERALIGN=0
+[26.214s] -- Found OpenMP_C: -fopenmp (found version "4.5") 
+[26.215s] -- Found OpenMP: TRUE (found version "4.5")  
+[26.819s] -- Configuring done (26.7s)
+[27.145s] -- Generating done (0.2s)
+[27.204s] -- Build files have been written to: /home/smr/workspaces/mini_amr/amrROS2_ws/build/ndt_omp_ros2
+[27.406s] Invoked command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/ndt_omp_ros2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake /home/smr/workspaces/mini_amr/amrROS2_ws/src/lidarslam_ros2/Thirdparty/ndt_omp_ros2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/smr/workspaces/mini_amr/amrROS2_ws/install/ndt_omp_ros2
+[27.406s] Invoking command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/ndt_omp_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake --build /home/smr/workspaces/mini_amr/amrROS2_ws/build/ndt_omp_ros2 -- -j8 -l8
+[29.448s] [ 33%] [32mBuilding CXX object CMakeFiles/ndt_omp.dir/src/pclomp/gicp_omp.cpp.o[0m
+[29.448s] [ 33%] [32mBuilding CXX object CMakeFiles/ndt_omp.dir/src/pclomp/ndt_omp.cpp.o[0m
+[29.448s] [ 50%] [32mBuilding CXX object CMakeFiles/ndt_omp.dir/src/pclomp/voxel_grid_covariance_omp.cpp.o[0m
+[41.988s] In file included from [01m[K/usr/include/boost/preprocessor/control/if.hpp:18[m[K,
+[41.988s]                  from [01m[K/usr/include/boost/preprocessor/punctuation/comma_if.hpp:18[m[K,
+[41.988s]                  from [01m[K/usr/include/boost/preprocessor/comma_if.hpp:15[m[K,
+[41.988s]                  from [01m[K/usr/include/boost/mpl/aux_/preprocessor/params.hpp:49[m[K,
+[41.988s]                  from [01m[K/usr/include/boost/mpl/aux_/na_spec.hpp:26[m[K,
+[41.988s]                  from [01m[K/usr/include/boost/mpl/not.hpp:20[m[K,
+[41.989s]                  from [01m[K/usr/include/boost/mpl/assert.hpp:17[m[K,
+[41.989s]                  from [01m[K/usr/include/pcl-1.14/pcl/point_struct_traits.h:40[m[K,
+[41.989s]                  from [01m[K/usr/include/pcl-1.14/pcl/type_traits.h:40[m[K,
+[41.989s]                  from [01m[K/usr/include/pcl-1.14/pcl/memory.h:46[m[K,
+[41.989s]                  from [01m[K/usr/include/pcl-1.14/pcl/pcl_base.h:46[m[K,
+[41.989s]                  from [01m[K/usr/include/pcl-1.14/pcl/filters/filter.h:42[m[K,
+[41.989s]                  from [01m[K/usr/include/pcl-1.14/pcl/filters/voxel_grid.h:42[m[K,
+[41.989s]                  from [01m[K/home/smr/workspaces/mini_amr/amrROS2_ws/src/lidarslam_ros2/Thirdparty/ndt_omp_ros2/include/pclomp/voxel_grid_covariance_omp.h:42[m[K,
+[41.989s]                  from [01m[K/home/smr/workspaces/mini_amr/amrROS2_ws/src/lidarslam_ros2/Thirdparty/ndt_omp_ros2/src/pclomp/voxel_grid_covariance_omp.cpp:1[m[K:
+[41.989s] [01m[K/usr/include/pcl-1.14/pcl/filters/boost.h:46:1:[m[K [01;36m[Knote: [m[K‘[01m[K#pragma message: This header is deprecated. Please include the needed boost headers directly. (It will be removed in PCL 1.15)[m[K’
+[41.989s]    46 | [01;36m[KPCL_DEPRECATED_HEADER[m[K(1, 15, "Please include the needed boost headers directly.")
+[41.990s]       | [01;36m[K^~~~~~~~~~~~~~~~~~~~~[m[K
+[57.556s] [ 66%] [32m[1mLinking CXX static library libndt_omp.a[0m
+[58.112s] [ 66%] Built target ndt_omp
+[58.167s] [ 83%] [32mBuilding CXX object CMakeFiles/align.dir/apps/align.cpp.o[0m
+[91.304s] gmake[2]: *** [CMakeFiles/align.dir/build.make:76: CMakeFiles/align.dir/apps/align.cpp.o] Interrupt
+[91.305s] gmake[1]: *** [CMakeFiles/Makefile2:165: CMakeFiles/align.dir/all] Interrupt
+[91.308s] gmake: *** [Makefile:146: all] Interrupt

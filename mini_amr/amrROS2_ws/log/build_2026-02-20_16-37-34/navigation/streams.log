@@ -1,0 +1,55 @@
+[0.114s] Invoking command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool:/home/smr/workspaces/mini_amr/amrROS2_ws/install/python_pkg:/home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch:/home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_srvcli:/home/smr/workspaces/mini_amr/amrROS2_ws/install/delivery_robot_main_controller:/home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management:/home/smr/workspaces/mini_amr/amrROS2_ws/install/action_autodock:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake --build /home/smr/workspaces/mini_amr/amrROS2_ws/build/navigation -- -j8 -l8
+[0.716s] Invoked command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool:/home/smr/workspaces/mini_amr/amrROS2_ws/install/python_pkg:/home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch:/home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_srvcli:/home/smr/workspaces/mini_amr/amrROS2_ws/install/delivery_robot_main_controller:/home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management:/home/smr/workspaces/mini_amr/amrROS2_ws/install/action_autodock:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake --build /home/smr/workspaces/mini_amr/amrROS2_ws/build/navigation -- -j8 -l8
+[0.718s] Invoking command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool:/home/smr/workspaces/mini_amr/amrROS2_ws/install/python_pkg:/home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch:/home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_srvcli:/home/smr/workspaces/mini_amr/amrROS2_ws/install/delivery_robot_main_controller:/home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management:/home/smr/workspaces/mini_amr/amrROS2_ws/install/action_autodock:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake --install /home/smr/workspaces/mini_amr/amrROS2_ws/build/navigation
+[0.766s] -- Install configuration: ""
+[0.768s] -- Execute custom install script
+[0.774s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/launch/__pycache__/navigation_amcl.launch.cpython-312.pyc
+[0.775s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/launch/__pycache__/navigation_launch.cpython-312.pyc
+[0.775s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/launch/amcl_localization_launch.py
+[0.775s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/launch/collision_monitor_node.launch.py
+[0.776s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/launch/navigation.launch.py
+[0.776s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/launch/navigation_amcl.launch.py
+[0.777s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/launch/navigation_launch.py
+[0.778s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/launch/navigation_slam.launch.py
+[0.778s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/launch/rviz_launch.py
+[0.779s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/launch/rviz_nav.launch.py
+[0.779s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/launch/slam.launch.py
+[0.780s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/launch/slam_localization_launch.py
+[0.781s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/launch/slam_toolbox_launch.py
+[0.783s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/config/collision_monitor_params.yaml
+[0.783s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/config/mapper_params_online_async.yaml
+[0.784s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/config/nav2_params bu_14_8.yaml
+[0.785s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/config/nav2_params.yaml
+[0.786s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/config/nav2_params_adj.yaml
+[0.786s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/config/nav2_params_as14_10_2568.yaml
+[0.786s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/config/nav2_params_cp.yaml
+[0.787s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/config/nav2_params_no_keepout.yaml
+[0.788s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/config/navigation.yaml
+[0.788s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/config/slam_localization.yaml
+[0.790s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/rviz/mapping.rviz
+[0.791s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/rviz/nav2_default_view.rviz
+[0.791s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/rviz/nav2_namespaced_view.rviz
+[0.792s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/rviz/navigation.rviz
+[0.793s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/rviz/rviz_map.rviz
+[0.794s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/rviz/rviz_nav.rviz
+[0.794s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/rviz/rviz_nav_bu.rviz
+[0.795s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/rviz/rviz_nav_namespace.rviz
+[0.795s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/rviz/slam.rviz
+[0.797s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/maps/Turtlebot_Arena_map.pgm
+[0.797s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/maps/Turtlebot_Arena_map.yaml
+[0.799s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/ament_index/resource_index/package_run_dependencies/navigation
+[0.801s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/ament_index/resource_index/parent_prefix_path/navigation
+[0.803s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/environment/ament_prefix_path.sh
+[0.812s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/environment/ament_prefix_path.dsv
+[0.814s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/environment/path.sh
+[0.817s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/environment/path.dsv
+[0.817s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/local_setup.bash
+[0.817s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/local_setup.sh
+[0.818s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/local_setup.zsh
+[0.819s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/local_setup.dsv
+[0.820s] -- Symlinking: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/package.dsv
+[0.888s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/ament_index/resource_index/packages/navigation
+[0.888s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/cmake/navigationConfig.cmake
+[0.889s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/cmake/navigationConfig-version.cmake
+[0.891s] -- Up-to-date symlink: /home/smr/workspaces/mini_amr/amrROS2_ws/install/navigation/share/navigation/package.xml
+[1.001s] Invoked command in '/home/smr/workspaces/mini_amr/amrROS2_ws/build/navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/smr/workspaces/mini_amr/amrROS2_ws/install/robot_nav_tool:/home/smr/workspaces/mini_amr/amrROS2_ws/install/python_pkg:/home/smr/workspaces/mini_amr/amrROS2_ws/install/nectec_amr_launch:/home/smr/workspaces/mini_amr/amrROS2_ws/install/modbus_srvcli:/home/smr/workspaces/mini_amr/amrROS2_ws/install/delivery_robot_main_controller:/home/smr/workspaces/mini_amr/amrROS2_ws/install/battery_management:/home/smr/workspaces/mini_amr/amrROS2_ws/install/action_autodock:/home/smr/ros2_ws/install/my_slam_config:/opt/ros/jazzy /usr/bin/cmake --install /home/smr/workspaces/mini_amr/amrROS2_ws/build/navigation

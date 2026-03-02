@@ -5,9 +5,9 @@
 #include <string.h>
 
 #include "rosidl_typesupport_interface/macros.h"
+#include "custom_interface/action/detail/autodock__functions.h"
 #include "custom_interface/action/detail/autodock__type_support.h"
 #include "custom_interface/action/detail/autodock__struct.h"
-#include "custom_interface/action/detail/autodock__functions.h"
 
 #ifdef __cplusplus
 extern "C"

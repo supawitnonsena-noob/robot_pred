@@ -1144,6 +1144,11 @@ CMakeFiles/scanmatcher_component.dir/src/scanmatcher_component.cpp.o: \
  /usr/include/kdl/utilities/kdl-config.h /usr/include/kdl/frames.inl \
  /opt/ros/jazzy/include/tf2/tf2/LinearMath/Transform.hpp \
  /opt/ros/jazzy/include/tf2_eigen/tf2_eigen/tf2_eigen.hpp \
+ /opt/ros/jazzy/include/geometry_msgs/geometry_msgs/msg/accel.hpp \
+ /opt/ros/jazzy/include/geometry_msgs/geometry_msgs/msg/detail/accel__struct.hpp \
+ /opt/ros/jazzy/include/geometry_msgs/geometry_msgs/msg/detail/accel__builder.hpp \
+ /opt/ros/jazzy/include/geometry_msgs/geometry_msgs/msg/detail/accel__traits.hpp \
+ /opt/ros/jazzy/include/geometry_msgs/geometry_msgs/msg/detail/accel__type_support.hpp \
  /opt/ros/jazzy/include/geometry_msgs/geometry_msgs/msg/quaternion.hpp \
  /opt/ros/jazzy/include/geometry_msgs/geometry_msgs/msg/detail/quaternion__builder.hpp \
  /opt/ros/jazzy/include/geometry_msgs/geometry_msgs/msg/detail/quaternion__type_support.hpp \

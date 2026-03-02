@@ -1,1 +1,19 @@
-/home/smr/workspaces/mini_amr/amrROS2_ws/build/hgcr_interfaces/rosidl_adapter/hgcr_interfaces/msg/ModbusHoldingRegs.idl
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from hgcr_interfaces/msg/ModbusHoldingRegs.msg
+// generated code does not contain a copyright notice
+
+
+module hgcr_interfaces {
+  module msg {
+    struct ModbusHoldingRegs {
+      @default (value=0)
+      uint8 address;
+
+      @default (value=0)
+      uint16 size;
+
+      @default (value="(0,)")
+      sequence<uint16> data;
+    };
+  };
+};

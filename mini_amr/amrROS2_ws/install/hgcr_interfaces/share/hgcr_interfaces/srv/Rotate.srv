@@ -1,1 +1,4 @@
-/home/smr/workspaces/mini_amr/amrROS2_ws/src/hgcr_interfaces/srv/Rotate.srv
+int32 pose
+int32 direction 
+---
+string result

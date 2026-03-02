@@ -1,1 +1,17 @@
-/home/smr/workspaces/mini_amr/amrROS2_ws/build/hgcr_interfaces/rosidl_adapter/hgcr_interfaces/srv/SetPreset.idl
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from hgcr_interfaces/srv/SetPreset.srv
+// generated code does not contain a copyright notice
+
+
+module hgcr_interfaces {
+  module srv {
+    struct SetPreset_Request {
+      int32 preset_id;
+
+      string name;
+    };
+    struct SetPreset_Response {
+      string result;
+    };
+  };
+};
